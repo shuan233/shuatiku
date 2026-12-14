@@ -1,0 +1,372 @@
+{
+  "chapter": {
+    "id": "c05",
+    "title": "现在进行时与过去进行时",
+    "subtitle": "分清此刻正在与经常如此，是时态题分水岭",
+    "summary": "进行时和一般时最容易混：一个强调某一刻正在发生，一个强调平时就这样。本章讲清 am/is/are doing 与 was/were doing 的构成和 -ing 变化，再说明状态动词为什么不能用进行时，帮你用时间点和频率两把尺子做题。",
+    "examNote": "常考 Look、Listen、now 与过去时间状语的搭配，也用 when、while 从句考进行时与一般过去时的配合，状态动词几乎每套卷都会出现。",
+    "knowledgePoints": [
+      {
+        "id": "k0501",
+        "title": "进行时的构成与使用场景",
+        "oneLiner": "be 加 doing 的构成、-ing 拼写，以及进行时的四类常见场景",
+        "content": {
+          "core": [
+            "进行时的构成是 be 动词加动词的 -ing 形式：现在进行时用 am/is/are doing，过去进行时用 was/were doing，be 动词随人称和数变化。",
+            "现在进行时表示说话时正在发生的动作，常与 now、at the moment、Look!、Listen! 这类提示词连用。",
+            "过去进行时表示过去某一时刻正在进行的动作，常与 at eight last night、this time yesterday、then 以及 when、while 从句连用。",
+            "现在进行时可以表示已经安排好的将来事情，多与 come、go、leave、arrive、fly、meet、have 等动词和将来时间连用。",
+            "过去进行时常和一般过去时配合：长动作作背景用进行时，短动作突然打断用一般过去时，两者由 when 或 while 连接。"
+          ],
+          "structure": [
+            { "pattern": "主语 + am/is/are + doing + 其他", "note": "现在进行时，表示此刻正在进行，或已经安排好的将来事情" },
+            { "pattern": "主语 + was/were + doing + 其他", "note": "过去进行时，表示过去某一时刻正在进行的动作" },
+            { "pattern": "when + 一般过去时（短动作），主语 + 过去进行时（长动作）", "note": "when 引出突然发生的动作，主句是正在进行的背景动作" },
+            { "pattern": "while + 主语 + was/were doing，主语 + 一般过去时或过去进行时", "note": "while 后面接延续性动作，多用进行时" }
+          ],
+          "usage": [
+            "描述眼前正在发生的动作：Look! The children are playing football on the playground。",
+            "描述过去某一时刻正在发生的事：At nine last night I was reading in my room。",
+            "表示已经安排好的将来行程：We are leaving for Guangzhou tomorrow morning。",
+            "为故事交代背景：It was raining when we arrived at the station。"
+          ],
+          "changes": [
+            "一般情况直接加 -ing：work 变 working，read 变 reading。",
+            "以不发音的 e 结尾，去掉 e 再加 -ing：write 变 writing，make 变 making，但 see 变 seeing。",
+            "重读闭音节结尾且末尾只有一个辅音字母，双写这个字母再加 -ing：run 变 running，sit 变 sitting。",
+            "以 ie 结尾，把 ie 变成 y 再加 -ing：lie 变 lying，die 变 dying。"
+          ],
+          "pitfalls": [
+            "漏掉 be 动词：错在把分词当谓语，正确说法是 He is reading a book now。",
+            "be 动词后接原形或过去式：错在谓语形式不完整，正确说法是 She is reading，be 后面必须是 doing。",
+            "重读闭音节忘记双写：写成 runing、siting 都不对，正确的是 running、sitting。",
+            "把进行时和表示频率的状语放一起：错在时态与习惯性时间冲突，正确说法是 I go to school by bike every day。",
+            "when 从句用进行时表示突然发生的短动作：错在忽略动作性质，正确说法是 I was reading when the phone rang。"
+          ],
+          "examples": [
+            { "en": "Look! A little girl is dancing in the middle of the square.", "cn": "看！一个小女孩正在广场中间跳舞。", "note": "Look 提示动作此刻正在发生，用现在进行时。" },
+            { "en": "We are meeting the manager at ten tomorrow morning.", "cn": "我们明天上午十点和经理见面。", "note": "时间已定、安排好了，用现在进行时表将来。" },
+            { "en": "I was walking home when it began to rain.", "cn": "我正走回家的时候开始下雨了。", "note": "走路是背景长动作，下雨是突然发生的短动作。" }
+          ],
+          "contrast": [
+            { "a": "现在进行时：He is reading a book.", "b": "一般现在时：He reads every day.", "diff": "前者说此刻正在做，后者说经常或习惯性地做。" },
+            { "a": "过去进行时：I was cooking at six.", "b": "一般过去时：I cooked at six.", "diff": "前者只说那个时刻在做饭，后者强调六点做了饭并已经做完。" }
+          ]
+        }
+      },
+      {
+        "id": "k0502",
+        "title": "进行时与一般时的区别、状态动词",
+        "oneLiner": "正在做和经常做的区别，以及状态动词为什么不能用进行时",
+        "content": {
+          "core": [
+            "进行时强调动作在某一时刻正在进行，一般时强调动作经常发生或是一种习惯，判断的关键是有没有具体的时间点。",
+            "状态动词表示心理状态、情感、感官和所属关系，例如 know、like、love、want、believe、understand、belong、own，通常不用进行时。",
+            "have 表示拥有时是状态动词，用一般现在时；表示吃、喝、度过等动作时可以用进行时，例如 is having lunch。",
+            "感官动词 see、hear 用一般时表示看见、听见的结果，强调正在看或正在听要用 look at、listen to 的进行时。",
+            "be、seem、look 表示身份或状态时通常不用进行时；be 偶尔用进行时表示某次临时的表现，例如 You are being rude today。"
+          ],
+          "structure": [
+            { "pattern": "主语 + be + doing（此刻或某时刻正在进行）", "note": "强调动作进行中，常与 now、right now、at the moment 连用" },
+            { "pattern": "主语 + 一般现在时 + 频率状语（every day/often/usually）", "note": "表示经常性、习惯性动作" },
+            { "pattern": "主语 + know/like/belong/have(拥有) + 其他", "note": "状态动词用一般时，不能加 -ing" }
+          ],
+          "usage": [
+            "对比同一主语的两件事：She is singing in the next room now 与 She sings every morning。",
+            "区分 have 的两种含义：I have two brothers 表拥有，I am having breakfast 表正在吃。",
+            "区分感官动词：I hear a bird 是听见，I am listening to music 是正在听。",
+            "做题时看到 now、Look 优先考虑进行时，看到 every day、usually 优先考虑一般时，但要先检查动词是否是状态动词。"
+          ],
+          "changes": [
+            "have 作拥有讲时不用进行时，作吃、喝、度过讲时可以用：I have a bike 与 I am having dinner。",
+            "感官动词 see、hear 用一般时表示结果，要表达正在进行的动作时改用 look at、listen to 的进行时。",
+            "be 表临时表现时可以用进行时：You are being rude today；表一贯性格用一般时：You are polite。"
+          ],
+          "pitfalls": [
+            "看到 now 就用进行时，忽略状态动词：错在只看时间不看动词，正确说法是 I want a cup of tea，want 不用进行时。",
+            "把表拥有的 have 写成进行时：错在混淆 have 的两种含义，正确说法是 He has a new bike。",
+            "用进行时搭配频率状语：错在时态与频率冲突，正确说法是 She goes to work by bus every day。",
+            "把 see 加 -ing 表示正在看见：错在误会感官动词，正确说法是 I see a bird in the tree，要强调过程就说 I am looking at a bird。"
+          ],
+          "examples": [
+            { "en": "He is having lunch with his classmates in the dining hall.", "cn": "他正在食堂和同学一起吃午饭。", "note": "have 表示吃这个动作，可以用进行时。" },
+            { "en": "This book belongs to the school library, so you cannot take it home.", "cn": "这本书属于学校图书馆，所以你不能带回家。", "note": "belong 是状态动词，只用一般现在时。" },
+            { "en": "My sister usually walks to school, but today she is taking a bus.", "cn": "我妹妹通常走路上学，但今天她坐公交。", "note": "usually 配一般时，today 的临时情况配进行时。" }
+          ],
+          "contrast": [
+            { "a": "进行时：She is having dinner.", "b": "一般时：She has dinner at six every day.", "diff": "前者指此刻正在吃，后者指每天的习惯。" },
+            { "a": "状态动词：I know him.", "b": "动作动词：I am talking to him.", "diff": "状态动词表示状态，没有正在的说法；动作动词才可以进行。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q050101",
+      "chapterId": "c05",
+      "kpId": "k0501",
+      "type": "single",
+      "stem": "Listen! Someone ______ at the door.",
+      "options": [
+        { "key": "A", "text": "knock" },
+        { "key": "B", "text": "is knocking" },
+        { "key": "C", "text": "knocks" },
+        { "key": "D", "text": "knocked" }
+      ],
+      "answer": "B",
+      "explanation": "Listen! 提示动作此刻正在发生，要用现在进行时 be 加 doing，主语 someone 视为单数，be 动词用 is，所以选 B。A 项和 C 项是一般现在时，表示经常如此，与 Listen 制造的现场感不符；D 项是过去时，与此刻正在发生的动作矛盾。",
+      "difficulty": "easy",
+      "errorTypes": ["be_verb", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050102",
+      "chapterId": "c05",
+      "kpId": "k0501",
+      "type": "single",
+      "stem": "At nine last night, I ______ TV with my family.",
+      "options": [
+        { "key": "A", "text": "watch" },
+        { "key": "B", "text": "was watching" },
+        { "key": "C", "text": "am watching" },
+        { "key": "D", "text": "watches" }
+      ],
+      "answer": "B",
+      "explanation": "at nine last night 是过去的一个具体时刻，表示那时正在进行的动作要用过去进行时，主语 I 后面用 was watching，所以选 B。A 项和 D 项是一般现在时；C 项现在进行时不能与过去的时间状语连用。",
+      "difficulty": "easy",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050103",
+      "chapterId": "c05",
+      "kpId": "k0501",
+      "type": "single",
+      "stem": "Look! The boys ______ in the river near the village.",
+      "options": [
+        { "key": "A", "text": "are swimming" },
+        { "key": "B", "text": "is swimming" },
+        { "key": "C", "text": "are swiming" },
+        { "key": "D", "text": "are swim" }
+      ],
+      "answer": "A",
+      "explanation": "swim 是重读闭音节结尾、末尾只有一个辅音字母，要双写 m 再加 -ing，即 swimming；主语 the boys 是复数，be 动词用 are，所以选 A。B 项 be 动词与复数主语不一致；C 项漏了双写；D 项 be 动词后面不能接动词原形。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050104",
+      "chapterId": "c05",
+      "kpId": "k0501",
+      "type": "single",
+      "stem": "We ______ dinner when the lights suddenly went out.",
+      "options": [
+        { "key": "A", "text": "have" },
+        { "key": "B", "text": "were having" },
+        { "key": "C", "text": "are having" },
+        { "key": "D", "text": "had" }
+      ],
+      "answer": "B",
+      "explanation": "when 从句里的 went out 是突然发生的短动作，主句应当是当时正在进行的背景动作，用过去进行时 were having，所以选 B。A 项和 C 项是现在时，与过去语境冲突；D 项 had 会让两个动作都变成已经完成的短动作，失去动作正在进行的意思。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050105",
+      "chapterId": "c05",
+      "kpId": "k0501",
+      "type": "single",
+      "stem": "— What are you doing this weekend? — I ______ my grandparents in Shenzhen.",
+      "options": [
+        { "key": "A", "text": "visit" },
+        { "key": "B", "text": "am visiting" },
+        { "key": "C", "text": "visited" },
+        { "key": "D", "text": "have visited" }
+      ],
+      "answer": "B",
+      "explanation": "问句用现在进行时询问周末的安排，答句回答的是已经定好的行程，也要用现在进行时表将来，所以选 B。A 项一般现在时表示经常探访，与 this weekend 这个具体安排不符；C 项是过去时；D 项现在完成时表示已经完成，与将来的周末矛盾。",
+      "difficulty": "medium",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q050106",
+      "chapterId": "c05",
+      "kpId": "k0501",
+      "type": "single",
+      "stem": "While I ______ my homework, my brother was playing computer games.",
+      "options": [
+        { "key": "A", "text": "do" },
+        { "key": "B", "text": "did" },
+        { "key": "C", "text": "was doing" },
+        { "key": "D", "text": "am doing" }
+      ],
+      "answer": "C",
+      "explanation": "while 后面接延续性动作，主句 was playing 也是过去进行时，两个同时进行的动作都要用过去进行时，所以选 C。A 项和 D 项是现在时，与 was playing 的过去语境冲突；B 项一般过去时会把写作业变成先完成的短动作，与 while 强调的同时性矛盾。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050107",
+      "chapterId": "c05",
+      "kpId": "k0501",
+      "type": "single",
+      "stem": "选出下列使用过去进行时的句子中语法正确的一项。",
+      "options": [
+        { "key": "A", "text": "The children are playing games at this time yesterday." },
+        { "key": "B", "text": "The children were playing games at this time yesterday." },
+        { "key": "C", "text": "The children was playing games at this time yesterday." },
+        { "key": "D", "text": "The children were play games at this time yesterday." }
+      ],
+      "answer": "B",
+      "explanation": "at this time yesterday 指过去某一时刻，要用过去进行时；主语 the children 是复数，be 动词用 were，所以 B 项正确。A 项用现在进行时与过去时间矛盾；C 项 was 与复数主语不一致；D 项 were 后面误接了动词原形 play。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q050201",
+      "chapterId": "c05",
+      "kpId": "k0502",
+      "type": "single",
+      "stem": "I ______ the answer to this question.",
+      "options": [
+        { "key": "A", "text": "am knowing" },
+        { "key": "B", "text": "know" },
+        { "key": "C", "text": "knows" },
+        { "key": "D", "text": "am know" }
+      ],
+      "answer": "B",
+      "explanation": "know 表示心理状态，是状态动词，通常不用进行时；主语 I 后面接动词原形 know，所以选 B。A 项把状态动词放进了进行时结构；C 项 knows 用于第三人称单数，与 I 不一致；D 项 be 动词和实义动词混用，结构不成立。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050202",
+      "chapterId": "c05",
+      "kpId": "k0502",
+      "type": "single",
+      "stem": "She ______ a new bike, so she rides it to school every day.",
+      "options": [
+        { "key": "A", "text": "is having" },
+        { "key": "B", "text": "has" },
+        { "key": "C", "text": "have" },
+        { "key": "D", "text": "is have" }
+      ],
+      "answer": "B",
+      "explanation": "have 表示拥有时是状态动词，不能用进行时；主语 she 是第三人称单数，用 has，所以选 B。A 项 is having 表示正在吃或正在度过，与拥有一辆自行车的意思不符；C 项 have 与主语不一致；D 项 be 动词后面不能接动词原形。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050203",
+      "chapterId": "c05",
+      "kpId": "k0502",
+      "type": "single",
+      "stem": "Don't make any noise. My father ______ a rest in the bedroom.",
+      "options": [
+        { "key": "A", "text": "has" },
+        { "key": "B", "text": "is having" },
+        { "key": "C", "text": "have" },
+        { "key": "D", "text": "is have" }
+      ],
+      "answer": "B",
+      "explanation": "have a rest 表示休息这个动作，不是拥有，所以可以用进行时；Don't make any noise 说明动作正在进行，用 is having，选 B。A 项一般现在时表示经常休息，与别出声的现场提醒不符；C 项与单数主语不一致；D 项结构错误。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050204",
+      "chapterId": "c05",
+      "kpId": "k0502",
+      "type": "single",
+      "stem": "My mother usually ______ to work by bus, but today she is walking.",
+      "options": [
+        { "key": "A", "text": "goes" },
+        { "key": "B", "text": "is going" },
+        { "key": "C", "text": "went" },
+        { "key": "D", "text": "go" }
+      ],
+      "answer": "A",
+      "explanation": "usually 表示经常性的习惯，要用一般现在时；主语 my mother 是第三人称单数，动词加 -es 变成 goes，所以选 A。B 项现在进行时表示此刻或临时情况，与 usually 的经常性冲突；C 项是过去时，与 today 的对比语境不符；D 项与主语不一致。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050205",
+      "chapterId": "c05",
+      "kpId": "k0502",
+      "type": "single",
+      "stem": "This dictionary ______ to my cousin, so you should ask him first.",
+      "options": [
+        { "key": "A", "text": "is belonging" },
+        { "key": "B", "text": "belongs" },
+        { "key": "C", "text": "belong" },
+        { "key": "D", "text": "is belonged" }
+      ],
+      "answer": "B",
+      "explanation": "belong to 表示所属关系，既是状态动词也是不及物动词，既不能用进行时，也不能用被动；主语 this dictionary 是单数，用 belongs，所以选 B。A 项用了进行时；D 项把不及物动词 belong 写成了被动；C 项与单数主语不一致。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050206",
+      "chapterId": "c05",
+      "kpId": "k0502",
+      "type": "single",
+      "stem": "My brother usually plays basketball twice a week, but this week he ______ for the exams.",
+      "options": [
+        { "key": "A", "text": "studies" },
+        { "key": "B", "text": "is studying" },
+        { "key": "C", "text": "studied" },
+        { "key": "D", "text": "has studied" }
+      ],
+      "answer": "B",
+      "explanation": "but this week 表示本周的临时情况，与前面的 usually 形成对比，现阶段正在做的事用现在进行时，所以选 B。A 项一般现在时只讲经常性，读不出临时改变；C 项是过去时，与 this week 不符；D 项现在完成时强调已经完成的结果，不能表达这些天一直在准备的状态。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q050207",
+      "chapterId": "c05",
+      "kpId": "k0502",
+      "type": "single",
+      "stem": "选出下列含 like 的句子中语法正确的一项。",
+      "options": [
+        { "key": "A", "text": "I am liking this song very much." },
+        { "key": "B", "text": "I like this song very much." },
+        { "key": "C", "text": "I am like this song very much." },
+        { "key": "D", "text": "I likes this song very much." }
+      ],
+      "answer": "B",
+      "explanation": "like 表示心理上的喜好，是状态动词，要用一般现在时；主语 I 后面接动词原形 like，所以 B 项正确。A 项把状态动词放进了进行时；C 项 be 动词与实义动词连用，结构不成立；D 项 likes 与主语 I 不一致。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "be_verb"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

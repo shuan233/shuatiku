@@ -1,0 +1,1004 @@
+{
+  "chapter": {
+    "id": "c19",
+    "title": "状语从句",
+    "subtitle": "按逻辑关系选对状语从句引导词",
+    "summary": "本章把状语从句按逻辑关系分成时间、地点、条件、让步、原因、结果、目的、方式八类，重点是连词的选择与「主将从现」。做题时先判断两个分句之间是时间、条件还是因果，再选连词，比背单词表可靠得多，也是单选题里最稳的得分点之一。",
+    "examNote": "常考 when、while、as 的辨析，「主将从现」，让步从句不能与 but 连用，以及 so 与 such 的选择。",
+    "knowledgePoints": [
+      {
+        "id": "k1901",
+        "title": "时间与地点状语从句",
+        "oneLiner": "用 when、while、as、until 交代动作发生的时间，并遵守主将从现",
+        "content": {
+          "core": [
+            "时间状语从句由 when、while、as、before、after、until、as soon as 等连词引导，从句一律用陈述语序。",
+            "when 表示「当……的时候」，从句动词可以是延续性的，也可以是短暂性的；while 强调「在……期间」，从句动词必须是延续性的。",
+            "as 强调两个动作同时进行或「随着」，常译为「一边……一边」或「随着」，while 则强调两件事在同一段时间内并行。",
+            "主句用一般将来时，时间状语从句要用一般现在时，这叫「主将从现」，如 as soon as he comes back。",
+            "until 表示「一直到」，主句动词必须是延续性的；not…until 表示「直到……才」，主句用短暂动词的否定式。",
+            "地点状语从句由 where、wherever 引导，where 前面不能再加 in、at 这类介词。"
+          ],
+          "structure": [
+            {
+              "pattern": "主句（将来时）＋ as soon as / when / before / after ＋ 从句（一般现在时）",
+              "note": "表达将来发生的时间关系时，从句一律不用 will。"
+            },
+            {
+              "pattern": "not ＋ 短暂动词 ＋ until ＋ 从句",
+              "note": "「直到……才」，主句否定、从句用肯定式。"
+            },
+            {
+              "pattern": "主句（延续性动词）＋ until ＋ 从句",
+              "note": "主句是 stay、wait、work 这类延续动词时，才能用肯定式 until。"
+            },
+            {
+              "pattern": "主句 ＋ where / wherever ＋ 从句",
+              "note": "where 引导地点状语从句，前面不加介词，也不需要先行词。"
+            }
+          ],
+          "usage": [
+            "说明主句动作发生在什么时候，如见面、出发、回家的时间点。",
+            "说明主句动作一直持续到某个时间点，如等到、睡到、工作到。",
+            "说明主句动作发生的地点，如把东西放在某处、待在某地。",
+            "表达「一……就……」时用 as soon as，后面接一般现在时。"
+          ],
+          "changes": [
+            "主将从现：主句用 will do，从句用一般现在时，主语是第三人称单数时动词加 -s。",
+            "从句在过去的语境里用一般过去时，如 until he came back。",
+            "not until 置于句首时主句要部分倒装，如 Not until he came back did I leave。"
+          ],
+          "pitfalls": [
+            "错：I will call you when I will arrive. 对：I will call you when I arrive. 时间状语从句表达将来时不能用 will。",
+            "错：Please wait here while I come back. 对：Please wait here until I come back. come back 是短暂动作，while 要求从句动作延续。",
+            "错：He put the book in where he found it. 对：He put the book where he found it. 地点状语从句的 where 前面不加介词。",
+            "错：Not until he left I realized the truth. 对：Not until he left did I realize the truth. not until 置于句首时主句要部分倒装。"
+          ],
+          "examples": [
+            {
+              "en": "I will text you as soon as the train arrives at the station.",
+              "cn": "火车一到站我就给你发消息。",
+              "note": "主句用 will text，从句用一般现在时 arrives，符合主将从现。"
+            },
+            {
+              "en": "She kept working until the last light in the office went out.",
+              "cn": "她一直工作到办公室里最后一盏灯熄灭。",
+              "note": "kept working 是延续性动作，所以 until 可以用肯定式。"
+            },
+            {
+              "en": "He did not go to bed until he finished the whole report.",
+              "cn": "他直到写完整个报告才去睡觉。",
+              "note": "not 与 until 分开使用，表示「直到……才」。"
+            },
+            {
+              "en": "Stay where I can see you, and do not move.",
+              "cn": "待在我看得见的地方，别动。",
+              "note": "where 引导地点状语从句，前面没有介词。"
+            },
+            {
+              "en": "While my mother was cooking, I was setting the table.",
+              "cn": "妈妈做饭的时候，我在摆餐具。",
+              "note": "两个延续动作同时进行，用 while 最自然。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "when ＋ 短暂动词",
+              "b": "while ＋ 延续动词",
+              "diff": "when 可以接短暂动作（when he arrived），while 只能接延续动作（while he was reading）。"
+            },
+            {
+              "a": "until（肯定句）",
+              "b": "not…until（否定句）",
+              "diff": "前者表示动作一直持续到某时，后者表示「直到某时才发生」，所以主句动词一个是延续性、一个是短暂性。"
+            },
+            {
+              "a": "where 引导地点状语从句",
+              "b": "where 引导定语从句",
+              "diff": "状语从句的 where 前面没有先行词，定语从句的 where 前面必须有表示地点的名词。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k1902",
+        "title": "条件与让步状语从句",
+        "oneLiner": "用 if、unless、although 表达条件与让步，让步从句里不能再加 but",
+        "content": {
+          "core": [
+            "条件状语从句由 if、unless、as long as、provided that 等引导，说明主句动作成立的条件。",
+            "unless 等于 if not，表示「除非」，从句本身不能再加否定词。",
+            "as long as 表示「只要」，用来提出一个必须满足的条件，语气比 if 更强。",
+            "让步状语从句由 although、though、even if、even though、no matter how 等引导，表示「虽然、即使」。",
+            "although 与 but 不能同时出现，中文的「虽然……但是……」在英语里只能保留一个连接词。",
+            "however 后面必须紧跟形容词或副词，意思等于 no matter how 加形容词或副词。"
+          ],
+          "structure": [
+            {
+              "pattern": "If / Unless ＋ 从句（一般现在时），主句（一般将来时）",
+              "note": "条件从句同样遵守「主将从现」。"
+            },
+            {
+              "pattern": "Although / Though ＋ 从句，主句",
+              "note": "主句前不能再加 but，也不能加 however。"
+            },
+            {
+              "pattern": "No matter how / However ＋ 形容词或副词 ＋ 主语 ＋ 谓语",
+              "note": "however 后紧跟形容词或副词，主谓不倒装。"
+            },
+            {
+              "pattern": "as long as ＋ 从句",
+              "note": "表示「只要」，用于提出条件。"
+            }
+          ],
+          "usage": [
+            "提出某个条件成立时会出现什么结果，如「如果你来我就去」。",
+            "表达「除非」这种唯一的例外条件，如「除非你道歉，否则我不理你」。",
+            "承认一个不利事实但主句结论不变，如「虽然很累他还是继续干」。",
+            "表达「无论多么……」的强让步，如 however hard he tried。"
+          ],
+          "changes": [
+            "条件从句表达将来时用一般现在时，主句用 will 或情态动词。",
+            "让步从句位于句首时，主句前用逗号隔开，但绝不能加 but。",
+            "although 引导的从句可以把表语提前构成倒装，如 Tired as he was。"
+          ],
+          "pitfalls": [
+            "错：Although it was late, but we kept working. 对：Although it was late, we kept working. although 与 but 只能用一个。",
+            "错：Unless you do not hurry, you will be late. 对：Unless you hurry, you will be late. unless 本身已含否定，从句不再加 not。",
+            "错：However he tried hard, he failed. 对：However hard he tried, he failed. however 后面必须紧跟形容词或副词。",
+            "错：If it will rain tomorrow, we will stay at home. 对：If it rains tomorrow, we will stay at home. 条件从句不能用 will 表将来。"
+          ],
+          "examples": [
+            {
+              "en": "If you finish the work today, you can leave early tomorrow.",
+              "cn": "如果你今天完成工作，明天可以早点走。",
+              "note": "条件从句用一般现在时，主句用情态动词 can。"
+            },
+            {
+              "en": "Unless you practise every day, you will never speak English well.",
+              "cn": "除非你每天练习，否则永远说不好英语。",
+              "note": "unless 引出唯一的例外条件，从句不再加 not。"
+            },
+            {
+              "en": "Although the exam was difficult, most students passed it.",
+              "cn": "虽然考试很难，大多数学生还是通过了。",
+              "note": "although 之后不再出现 but。"
+            },
+            {
+              "en": "However tired she was, she never gave up her dream.",
+              "cn": "无论多累，她都没有放弃梦想。",
+              "note": "however 后紧跟形容词 tired，再接主谓。"
+            },
+            {
+              "en": "You can stay here as long as you keep the room clean.",
+              "cn": "只要你保持房间干净，就可以待在这里。",
+              "note": "as long as 表示「只要」。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "although / though",
+              "b": "even if",
+              "diff": "although 承认的是已经发生的事实，even if 假设的是一种可能，译为「即使」。"
+            },
+            {
+              "a": "if（如果）",
+              "b": "unless（除非）",
+              "diff": "if 是肯定条件，unless 是否定条件，等于 if not。"
+            },
+            {
+              "a": "however ＋ 形容词",
+              "b": "no matter how ＋ 形容词",
+              "diff": "两者意思和用法相同，however 更书面，注意 however 后不倒装。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k1903",
+        "title": "原因、结果、目的、方式状语从句",
+        "oneLiner": "用 because、so that、as if 说明原因、结果、目的与方式",
+        "content": {
+          "core": [
+            "原因状语从句由 because、since、as 引导，because 语气最强、用来回答 why；since 和 as 表示双方已知的原因。",
+            "结果状语从句由 so…that、such…that 引导：so 修饰形容词或副词，such 修饰名词短语。",
+            "so many、so much、so few、so little 是固定搭配，即使后面跟名词也用 so。",
+            "目的状语从句由 so that、in order that 引导，从句通常带 can、could、may 等情态动词。",
+            "方式状语从句由 as、as if、as though 引导，as if 常用虚拟语气表示与事实不符。",
+            "because 引导的从句不能与 so 连用，中文的「因为……所以……」在英语里只能留一个。"
+          ],
+          "structure": [
+            {
+              "pattern": "主句 ＋ because / since / as ＋ 从句",
+              "note": "because 回答 why，位置可前可后；since、as 多放句首。"
+            },
+            {
+              "pattern": "主语 ＋ 系动词 ＋ so ＋ 形容词 ＋ that ＋ 从句",
+              "note": "so 后面直接跟形容词或副词，表示程度。"
+            },
+            {
+              "pattern": "主语 ＋ 系动词 ＋ such ＋（a/an）＋ 形容词 ＋ 名词 ＋ that ＋ 从句",
+              "note": "such 修饰名词短语，注意冠词的位置。"
+            },
+            {
+              "pattern": "主句 ＋ so that ＋ 从句（can / could / may）",
+              "note": "表示目的，从句一般带情态动词。"
+            }
+          ],
+          "usage": [
+            "回答「为什么」，说明事情发生的原因。",
+            "说明某种程度带来了什么结果，如「太累了走不动」。",
+            "说明做某件事的目的，如「早点起床为了赶车」。",
+            "描述动作的方式或状态，如「好像见过我」。"
+          ],
+          "changes": [
+            "so…that 与 such…that 可以互换，但要看 that 前面跟的是形容词还是名词短语。",
+            "so that 引导的目的从句，否定式常用 so that 加 not，而不是在从句里直接用 do not。",
+            "as if 从句表示与现在事实相反时用一般过去时，be 动词用 were。"
+          ],
+          "pitfalls": [
+            "错：Because he was ill, so he did not come. 对：Because he was ill, he did not come. because 与 so 不能连用。",
+            "错：It was so beautiful weather that we went out. 对：It was such beautiful weather that we went out. weather 是名词，要用 such 修饰。",
+            "错：There were such many people that we could not get in. 对：There were so many people that we could not get in. many 前只能用 so。",
+            "错：He stayed at home because of it was raining. 对：He stayed at home because it was raining. because of 是介词短语，后面只能接名词或动名词。"
+          ],
+          "examples": [
+            {
+              "en": "He did not come to the meeting because he was ill.",
+              "cn": "他没来开会，因为他病了。",
+              "note": "because 从句说明原因，主句前不再加 so。"
+            },
+            {
+              "en": "The lecture was so boring that half of the students fell asleep.",
+              "cn": "讲座太无聊了，一半学生都睡着了。",
+              "note": "so 修饰形容词 boring。"
+            },
+            {
+              "en": "It was such a good film that we watched it twice.",
+              "cn": "这部电影太好了，我们看了两遍。",
+              "note": "such 修饰 a good film 这个名词短语。"
+            },
+            {
+              "en": "She spoke slowly so that everyone could follow her.",
+              "cn": "她说得很慢，以便每个人都能跟上。",
+              "note": "so that 引导目的从句，从句带 could。"
+            },
+            {
+              "en": "He looked at me as if he had never seen me before.",
+              "cn": "他看着我，好像从没见过我一样。",
+              "note": "as if 后用 had done 表示与过去事实不符。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "so ＋ 形容词 ＋ that",
+              "b": "such ＋ 名词 ＋ that",
+              "diff": "so 修饰形容词或副词，such 修饰名词短语，判断时看 that 前面最后一个词是什么词性。"
+            },
+            {
+              "a": "because",
+              "b": "because of",
+              "diff": "because 后接完整句子，because of 后接名词或动名词。"
+            },
+            {
+              "a": "so that（目的）",
+              "b": "so…that（结果）",
+              "diff": "so that 两个词连在一起表示目的；so 与 that 之间夹着形容词或副词时表示结果。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q190101",
+      "chapterId": "c19",
+      "kpId": "k1901",
+      "type": "single",
+      "stem": "I will call you as soon as I ______ at the airport.",
+      "options": [
+        {
+          "key": "A",
+          "text": "will arrive"
+        },
+        {
+          "key": "B",
+          "text": "arrived"
+        },
+        {
+          "key": "C",
+          "text": "arrive"
+        },
+        {
+          "key": "D",
+          "text": "am arriving"
+        }
+      ],
+      "answer": "C",
+      "explanation": "主句用一般将来时 will call，as soon as 引导的时间状语从句要用一般现在时表示将来的动作，主语 I 后面用动词原形 arrive。A 项在从句里用了 will，违反「主将从现」；B 项用过去式，与将来的语境不符。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "tense",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190102",
+      "chapterId": "c19",
+      "kpId": "k1901",
+      "type": "single",
+      "stem": "Please stay here ______ I get back from the supermarket.",
+      "options": [
+        {
+          "key": "A",
+          "text": "until"
+        },
+        {
+          "key": "B",
+          "text": "since"
+        },
+        {
+          "key": "C",
+          "text": "during"
+        },
+        {
+          "key": "D",
+          "text": "while"
+        }
+      ],
+      "answer": "A",
+      "explanation": "主句的 stay 是延续性动作，until 表示「一直等到……」，与延续动作正好搭配。C 项 during 是介词，后面不能接 I get back 这样的句子；D 项 while 要求从句动作延续，而 get back 是短暂动作；B 项 since 表示「自从」，主句时态和语义都不符。正确答案是 A。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190103",
+      "chapterId": "c19",
+      "kpId": "k1901",
+      "type": "single",
+      "stem": "______ I was doing my homework, my brother was watching TV in the living room.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Until"
+        },
+        {
+          "key": "B",
+          "text": "Since"
+        },
+        {
+          "key": "C",
+          "text": "As soon as"
+        },
+        {
+          "key": "D",
+          "text": "While"
+        }
+      ],
+      "answer": "D",
+      "explanation": "两个动作同时进行，从句和主句都用过去进行时，表示「在……期间」要用 while。A 项 until 表示「直到」，与两个动作同时进行的语境不符；B 项 since 引导时间状语从句时表示「自从」，主句通常用现在完成时；C 项 as soon as 表示「一……就」，无法表达两件事并行。正确答案是 D。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190104",
+      "chapterId": "c19",
+      "kpId": "k1901",
+      "type": "single",
+      "stem": "The children did not stop playing until their mother ______ them for dinner.",
+      "options": [
+        {
+          "key": "A",
+          "text": "calls"
+        },
+        {
+          "key": "B",
+          "text": "called"
+        },
+        {
+          "key": "C",
+          "text": "will call"
+        },
+        {
+          "key": "D",
+          "text": "is calling"
+        }
+      ],
+      "answer": "B",
+      "explanation": "主句用的是过去时 did not stop，until 从句要与它保持时态呼应，用一般过去时 called。A 项用现在时，与主句的过去时冲突；C 项用将来时，既不符合时态呼应，也不是在说将来的事；D 项用进行时，与「叫他们吃饭」这个短暂动作不搭。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "tense",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190105",
+      "chapterId": "c19",
+      "kpId": "k1901",
+      "type": "single",
+      "stem": "Put the medicine ______ children cannot reach it.",
+      "options": [
+        {
+          "key": "A",
+          "text": "where"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "in where"
+        },
+        {
+          "key": "D",
+          "text": "that"
+        }
+      ],
+      "answer": "A",
+      "explanation": "空处引导的是地点状语从句，意思是「放在孩子们够不到的地方」，用 where，前面不加介词。C 项把介词 in 与 where 叠在一起，是中国学生最常见的错误；B 项 which 和 D 项 that 是关系代词，只能引导定语从句，而这里前面并没有先行词。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190106",
+      "chapterId": "c19",
+      "kpId": "k1901",
+      "type": "single",
+      "stem": "下列句子中，语法和语义都正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "It will be three years since we meet again."
+        },
+        {
+          "key": "B",
+          "text": "It will be three years when we meet again."
+        },
+        {
+          "key": "C",
+          "text": "It will be three years after we meet again."
+        },
+        {
+          "key": "D",
+          "text": "It will be three years before we meet again."
+        }
+      ],
+      "answer": "D",
+      "explanation": "「It will be ＋ 时间段 ＋ before ＋ 从句」表示「要过多久才……」，从句用一般现在时表将来，D 项结构正确。A 项 since 后面通常接过去时，与 will be 搭配时意思相反；B 项 when 不能表示「过多久才」；C 项 after 表示「在……之后」，与「三年后才能再见」的意思不符。正确答案是 D。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q190107",
+      "chapterId": "c19",
+      "kpId": "k1901",
+      "type": "single",
+      "stem": "______ you go in China, you will find people drinking tea in the afternoon.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Whatever"
+        },
+        {
+          "key": "B",
+          "text": "Wherever"
+        },
+        {
+          "key": "C",
+          "text": "However"
+        },
+        {
+          "key": "D",
+          "text": "Whenever"
+        }
+      ],
+      "answer": "B",
+      "explanation": "空处要在从句中作地点状语，和后面的 in China 呼应，用 wherever，意思是「无论你去中国的什么地方」。A 项 whatever 只能作主语或宾语；C 项 however 后面必须紧跟形容词或副词；D 项 whenever 表时间，不能与「去哪里」这种地点含义搭配。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190201",
+      "chapterId": "c19",
+      "kpId": "k1902",
+      "type": "single",
+      "stem": "You will miss the last bus ______ you leave right now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "because"
+        },
+        {
+          "key": "B",
+          "text": "if"
+        },
+        {
+          "key": "C",
+          "text": "unless"
+        },
+        {
+          "key": "D",
+          "text": "although"
+        }
+      ],
+      "answer": "C",
+      "explanation": "前半句说「你会错过末班车」，只有「除非你现在就走」才讲得通，所以用 unless 表示唯一的例外条件。B 项 if 会把句子变成「如果你现在就走，你会错过车」，与实际语义相反；A 项 because 表原因，D 项 although 表让步，都无法表达这里的条件关系。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190202",
+      "chapterId": "c19",
+      "kpId": "k1902",
+      "type": "single",
+      "stem": "______ he is only eleven years old, he can already write computer programs.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Although"
+        },
+        {
+          "key": "B",
+          "text": "Because"
+        },
+        {
+          "key": "C",
+          "text": "If"
+        },
+        {
+          "key": "D",
+          "text": "Unless"
+        }
+      ],
+      "answer": "A",
+      "explanation": "前后两句是「虽然……却……」的让步关系：年龄小与会写程序形成对比，用 Although 引导让步状语从句。B 项 Because 会把「十一岁」当成会写程序的原因，逻辑不通；C 项 If 和 D 项 Unless 分别是条件与否定条件，无法表达这里的对比。正确答案是 A。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190203",
+      "chapterId": "c19",
+      "kpId": "k1902",
+      "type": "single",
+      "stem": "下列句子中，让步连词使用正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "Although he was very tired, but he kept on working."
+        },
+        {
+          "key": "B",
+          "text": "Although he was very tired, he kept on working."
+        },
+        {
+          "key": "C",
+          "text": "Although he was very tired, and he kept on working."
+        },
+        {
+          "key": "D",
+          "text": "Although he was very tired, however he kept on working."
+        }
+      ],
+      "answer": "B",
+      "explanation": "although 已经表达了让步关系，主句前不能再加 but、and 或 however，B 项只保留一个连接词，主从关系最清楚。A 项的 but 与 although 重复；C 项的 and 使两句变成并列关系，失去主从结构；D 项的 however 与 although 同样重复。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q190204",
+      "chapterId": "c19",
+      "kpId": "k1902",
+      "type": "single",
+      "stem": "______ hard he tried, he could not open the heavy door.",
+      "options": [
+        {
+          "key": "A",
+          "text": "No matter"
+        },
+        {
+          "key": "B",
+          "text": "Whatever"
+        },
+        {
+          "key": "C",
+          "text": "Although"
+        },
+        {
+          "key": "D",
+          "text": "However"
+        }
+      ],
+      "answer": "D",
+      "explanation": "空后直接跟形容词 hard，再接主谓 he tried，只有 however 的用法是「however 加形容词或副词加主谓」。A 项 No matter 后面必须再加 how 才能接形容词；B 项 Whatever 只能修饰名词；C 项 Although 后面要接完整的句子，不能直接跟 hard。正确答案是 D。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190205",
+      "chapterId": "c19",
+      "kpId": "k1902",
+      "type": "single",
+      "stem": "— Can I borrow your car this weekend? — Sure, ______ you fill the tank before you return it.",
+      "options": [
+        {
+          "key": "A",
+          "text": "as long as"
+        },
+        {
+          "key": "B",
+          "text": "as soon as"
+        },
+        {
+          "key": "C",
+          "text": "as if"
+        },
+        {
+          "key": "D",
+          "text": "so that"
+        }
+      ],
+      "answer": "A",
+      "explanation": "答语的意思是「只要你先把油加满就可以借」，as long as 表示「只要」，用来提出必须满足的条件。B 项 as soon as 表示时间「一……就」，与借车的条件关系不符；C 项 as if 表示方式「好像」；D 项 so that 表示目的，三者都不能引出这里的条件。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q190206",
+      "chapterId": "c19",
+      "kpId": "k1902",
+      "type": "single",
+      "stem": "______ that you arrive before nine, you will get a seat in the front row.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Unless"
+        },
+        {
+          "key": "B",
+          "text": "Although"
+        },
+        {
+          "key": "C",
+          "text": "Provided"
+        },
+        {
+          "key": "D",
+          "text": "Because"
+        }
+      ],
+      "answer": "C",
+      "explanation": "provided that 是固定搭配，意思是「条件是、只要」，引导条件状语从句，与后半句「你就能坐到前排」正好衔接。A 项 unless 表否定条件，与语义相反；B 项 Although 引导让步，后面不能接 that；D 项 Because 虽然可以接 that，但表达的是原因，与句子的条件逻辑不符。正确答案是 C。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190207",
+      "chapterId": "c19",
+      "kpId": "k1902",
+      "type": "single",
+      "stem": "下列条件状语从句中，时态和主谓一致都正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "If it will snow tomorrow, we will stay at home."
+        },
+        {
+          "key": "B",
+          "text": "If it snows tomorrow, we will stay at home."
+        },
+        {
+          "key": "C",
+          "text": "If it snowed tomorrow, we will stay at home."
+        },
+        {
+          "key": "D",
+          "text": "If it snow tomorrow, we will stay at home."
+        }
+      ],
+      "answer": "B",
+      "explanation": "条件状语从句同样遵守「主将从现」：主句用 will stay，从句用一般现在时；主语 it 是第三人称单数，动词要加 -s 变成 snows。A 项在从句里用了 will；C 项的 snowed 与主句 will stay 时态不呼应；D 项的 snow 没有加 -s，主谓不一致。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "tense",
+        "agreement"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q190301",
+      "chapterId": "c19",
+      "kpId": "k1903",
+      "type": "single",
+      "stem": "He did not come to the party ______ he had to look after his sick mother.",
+      "options": [
+        {
+          "key": "A",
+          "text": "because"
+        },
+        {
+          "key": "B",
+          "text": "so"
+        },
+        {
+          "key": "C",
+          "text": "although"
+        },
+        {
+          "key": "D",
+          "text": "unless"
+        }
+      ],
+      "answer": "A",
+      "explanation": "后半句说明「没来参加聚会」的原因，用 because 引导原因状语从句。B 项 so 表结果，会把照顾母亲说成结果，因果方向正好相反；C 项 although 表让步，与句子的因果关系不符；D 项 unless 表否定条件，这里并没有条件关系。正确答案是 A。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190302",
+      "chapterId": "c19",
+      "kpId": "k1903",
+      "type": "single",
+      "stem": "The box was ______ heavy that nobody could move it.",
+      "options": [
+        {
+          "key": "A",
+          "text": "such"
+        },
+        {
+          "key": "B",
+          "text": "very"
+        },
+        {
+          "key": "C",
+          "text": "too"
+        },
+        {
+          "key": "D",
+          "text": "so"
+        }
+      ],
+      "answer": "D",
+      "explanation": "空后紧跟形容词 heavy，后面又有 that 从句，要用 so…that 结构表示「如此……以至于」。A 项 such 只能修饰名词短语，不能直接修饰 heavy；B 项 very 后面不能接 that 从句；C 项 too 表示「太……而不能」，与 that 从句的结构不搭配。正确答案是 D。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190303",
+      "chapterId": "c19",
+      "kpId": "k1903",
+      "type": "single",
+      "stem": "It was ______ a wonderful concert that we stayed until the very end.",
+      "options": [
+        {
+          "key": "A",
+          "text": "so"
+        },
+        {
+          "key": "B",
+          "text": "very"
+        },
+        {
+          "key": "C",
+          "text": "such"
+        },
+        {
+          "key": "D",
+          "text": "too"
+        }
+      ],
+      "answer": "C",
+      "explanation": "空后面是「a 加形容词加单数可数名词」的名词短语，要用 such…that 修饰，所以选 such。A 项 so 放在 a 前面语序不成立，正确说法应是 so wonderful a concert；B 项 very 和 D 项 too 都不能与 that 从句构成这个结果结构。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190304",
+      "chapterId": "c19",
+      "kpId": "k1903",
+      "type": "single",
+      "stem": "— Why did she get up so early this morning? — ______ she could catch the first bus to the airport.",
+      "options": [
+        {
+          "key": "A",
+          "text": "In order to"
+        },
+        {
+          "key": "B",
+          "text": "So that"
+        },
+        {
+          "key": "C",
+          "text": "Because of"
+        },
+        {
+          "key": "D",
+          "text": "As if"
+        }
+      ],
+      "answer": "B",
+      "explanation": "答语要说明「早起」的目的，后面是从句 she could catch，只能用 so that 引导目的状语从句，从句带情态动词 could。A 项 in order to 后面接动词原形，不能接从句；C 项 because of 是介词短语，后面只能接名词或动名词；D 项 as if 表方式，与目的不符。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q190305",
+      "chapterId": "c19",
+      "kpId": "k1903",
+      "type": "single",
+      "stem": "He looked at me ______ he had never seen me before.",
+      "options": [
+        {
+          "key": "A",
+          "text": "even if"
+        },
+        {
+          "key": "B",
+          "text": "so that"
+        },
+        {
+          "key": "C",
+          "text": "as long as"
+        },
+        {
+          "key": "D",
+          "text": "as if"
+        }
+      ],
+      "answer": "D",
+      "explanation": "从句用 had never seen 表示与过去事实相反的情况，「好像从来没见过我」用 as if 引导方式状语从句。A 项 even if 表让步，会使句子变成「即使他从没见过我」，语义不通；B 项 so that 表目的；C 项 as long as 表条件，都无法表达「好像」的意思。正确答案是 D。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q190306",
+      "chapterId": "c19",
+      "kpId": "k1903",
+      "type": "single",
+      "stem": "下列句子中，原因状语从句表达正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because it was raining hard, we stayed at home all day."
+        },
+        {
+          "key": "B",
+          "text": "Because it was raining hard, so we stayed at home all day."
+        },
+        {
+          "key": "C",
+          "text": "Because it was raining hard, and we stayed at home all day."
+        },
+        {
+          "key": "D",
+          "text": "Because of it was raining hard, we stayed at home all day."
+        }
+      ],
+      "answer": "A",
+      "explanation": "because 已经明确表示原因，主句前不能再加 so 或 and，A 项只保留一个连接词，主从关系清楚。B 项的 so 与 because 重复，是中文「因为……所以」带来的典型错误；C 项的 and 是并列连词，使句子失去主从结构；D 项的 because of 是介词短语，后面不能接 it was raining 这样的完整句子。正确答案是 A。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q190307",
+      "chapterId": "c19",
+      "kpId": "k1903",
+      "type": "single",
+      "stem": "There were ______ many people waiting outside the stadium that the police had to close the gate.",
+      "options": [
+        {
+          "key": "A",
+          "text": "such"
+        },
+        {
+          "key": "B",
+          "text": "very"
+        },
+        {
+          "key": "C",
+          "text": "so"
+        },
+        {
+          "key": "D",
+          "text": "too"
+        }
+      ],
+      "answer": "C",
+      "explanation": "many 前面要用 so，构成 so many 加复数名词加 that 的固定搭配，表示人数多到产生了后面的结果。A 项 such 不能直接修饰 many，只能说 such a crowd；B 项 very many 后面不能接 that 从句表示结果；D 项 too many 表示「太多而不能」，与这里的 that 从句结构不搭配。正确答案是 C。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "chapter": {
+    "id": "c18",
+    "title": "名词性从句",
+    "subtitle": "从句当名词用，语序永远是陈述句",
+    "summary": "本章讲名词性从句：主语、宾语、表语和同位语从句。所有名词性从句都用陈述语序，这是最容易失分的地方。连接词分两类：that、whether、if 不作成分，what、which、who 等在从句中作成分。学会这个划分，连接词选择变成看从句缺什么。",
+    "examNote": "单选题常考连接词选择和语序，whether 与 if、that 与 what 的辨析出现频率最高，同位语从句中还常考 that 不能省去。",
+    "knowledgePoints": [
+      {
+        "id": "k1801",
+        "title": "主语从句与宾语从句",
+        "oneLiner": "主语从句当单数看，宾语从句一律用陈述语序",
+        "content": {
+          "core": [
+            "主语从句在句中作主语，谓语动词一般用单数：What he said is true. / Whether they will come remains a question.",
+            "主语从句常用 it 作形式主语，把从句放到后面：It is important that we protect the environment.",
+            "宾语从句在及物动词或介词后作宾语，必须用陈述语序：主语在前，谓语在后，不能倒装。",
+            "宾语从句的 that 在口语中常可省去；主语从句的 that 不能省去。",
+            "宾语从句的时态要与主句呼应：主句是过去时，从句一般用相应的过去时；但从句讲客观真理时仍用一般现在时。"
+          ],
+          "structure": [
+            { "pattern": "What/Whether/That + 从句 + 谓语(单数)", "note": "主语从句作主语，谓语按单数处理。" },
+            { "pattern": "It is + 形容词/名词 + that + 从句", "note": "it 是形式主语，真正的主语是 that 从句。" },
+            { "pattern": "主语 + 动词 + that/whether/what + 陈述语序", "note": "宾语从句必须用陈述语序。" },
+            { "pattern": "主语 + 动词 + 宾语 + that 从句", "note": "tell、remind 等可以先接人，再接从句。" }
+          ],
+          "usage": [
+            "想表达「……这件事」作主语时，用主语从句。",
+            "主句太长、头重脚轻时，用 it 作形式主语，把从句后置。",
+            "转述别人的话或想法时，用宾语从句。",
+            "表达「是否」时，宾语从句可以用 whether 或 if，主语从句只能用 whether。"
+          ],
+          "changes": [
+            "疑问句改成宾语从句时，去掉助动词 do、does、did，谓语动词还原：Where does he live? → I don't know where he lives.",
+            "主句是过去时，从句时态相应后退：He said he was busy.",
+            "从句表示客观真理时仍用一般现在时：The teacher said the earth moves around the sun."
+          ],
+          "pitfalls": [
+            "错：Whether he will come are still unknown. 对：Whether he will come is still unknown. 主语从句视为一个整体，谓语用单数。",
+            "错：I don't know where does he live. 对：I don't know where he lives. 宾语从句用陈述语序，不能保留疑问句的倒装。",
+            "错：If he will come is still unknown. 对：Whether he will come is still unknown. 主语从句不用 if 引导。",
+            "错：That he is honest are known to us. 对：That he is honest is known to us. 主语从句作主语，谓语用单数。",
+            "错：He told me that where he lived. 对：He told me where he lived. 连接词只能用一个，that 和 where 不能叠用。"
+          ],
+          "examples": [
+            { "en": "What he said at the meeting surprised everyone.", "cn": "他在会上说的话让所有人都很吃惊。", "note": "what 引导主语从句，并在从句中作 said 的宾语。" },
+            { "en": "It is important that students should read every day.", "cn": "学生每天阅读是很重要的。", "note": "it 是形式主语，that 从句是真正的主语。" },
+            { "en": "I don't know whether he will join us tomorrow.", "cn": "我不知道他明天是否会加入我们。", "note": "whether 引导宾语从句，表示「是否」。" },
+            { "en": "She told me that she had finished the report.", "cn": "她告诉我她已经完成了报告。", "note": "宾语从句用陈述语序，that 可以省去。" },
+            { "en": "Whether we can finish the work on time depends on you.", "cn": "我们能否按时完成工作取决于你。", "note": "whether 引导的主语从句作整句主语。" }
+          ],
+          "contrast": [
+            { "a": "主语从句：That he passed the exam is true.", "b": "宾语从句：I know that he passed the exam.", "diff": "that 在主语从句中不能省去，在宾语从句中常可省去。" },
+            { "a": "It is clear that he is right.", "b": "That he is right is clear.", "diff": "两种说法意思相同，it 作形式主语可以避免主语太长。" },
+            { "a": "宾语从句：I don't know where he lives.", "b": "疑问句：Where does he live?", "diff": "从句用陈述语序，疑问句才把助动词提到主语前面。" }
+          ]
+        }
+      },
+      {
+        "id": "k1802",
+        "title": "表语从句与同位语从句",
+        "oneLiner": "一个在系动词后说明主语，一个在抽象名词后解释内容",
+        "content": {
+          "core": [
+            "表语从句放在系动词（be、look、seem、sound 等）之后，说明主语是什么，如 The problem is that we have no time.",
+            "同位语从句跟在 news、fact、idea、belief、hope、doubt 等抽象名词后面，解释这个名词的具体内容。",
+            "同位语从句用 that 连接时，that 只起连接作用，在从句中不作成分，而且不能省去。",
+            "表语从句的 that 一般也不省去，从句一律用陈述语序。",
+            "判断同位语从句还是定语从句，看 that 是否在从句中作成分：作成分是定语从句，不作成分是同位语从句。"
+          ],
+          "structure": [
+            { "pattern": "主语 + be + that/whether/what + 从句", "note": "表语从句位于系动词后。" },
+            { "pattern": "抽象名词 + that + 完整从句", "note": "同位语从句解释名词内容，that 不作成分。" },
+            { "pattern": "The reason is that + 从句", "note": "reason 作主语时，表语从句用 that，不用 because。" }
+          ],
+          "usage": [
+            "说明主语的身份、性质或内容时用表语从句。",
+            "用 fact、news、idea 等名词引出具体内容时用同位语从句。",
+            "回答「原因是什么」时，用 The reason is that 结构。",
+            "表达「毫无疑问」时，用 There is no doubt that 结构。"
+          ],
+          "changes": [
+            "同位语从句的 that 不能换成 which，也不能省去。",
+            "表语从句要用陈述语序：The question is where we should go.",
+            "reason 作主语时，后面的表语从句用 that，不用 because。"
+          ],
+          "pitfalls": [
+            "错：The reason is because he was ill. 对：The reason is that he was ill. reason 与 because 不能在同一句里重复表示原因。",
+            "错：The news which our team won the game excited us. 对：The news that our team won the game excited us. 解释内容要用同位语从句，that 不作成分。",
+            "错：The fact he is honest is known to all. 对：The fact that he is honest is known to all. 同位语从句的 that 不能省去。",
+            "错：The question is where should we go. 对：The question is where we should go. 表语从句用陈述语序。"
+          ],
+          "examples": [
+            { "en": "The problem is that we don't have enough time.", "cn": "问题是我们没有足够的时间。", "note": "that 从句在 is 后作表语。" },
+            { "en": "The news that our team had won excited everyone.", "cn": "我们队获胜的消息让大家都很兴奋。", "note": "that 从句解释 news 的内容，是同位语从句。" },
+            { "en": "The fact that he lied to us surprised nobody.", "cn": "他对我们撒谎这件事没有人感到意外。", "note": "that 在从句中不作成分，不能省去。" },
+            { "en": "My idea is that we should start earlier.", "cn": "我的想法是我们应该早点出发。", "note": "表语从句说明 idea 的具体内容。" },
+            { "en": "There is no doubt that he will succeed.", "cn": "毫无疑问他会成功。", "note": "doubt 后的同位语从句用 that 引导。" }
+          ],
+          "contrast": [
+            { "a": "同位语从句：The news that our team won the game is true.", "b": "定语从句：The news that he told me is true.", "diff": "前者 that 不作成分，解释 news 的内容；后者 that 作 told 的宾语，修饰 news。" },
+            { "a": "表语从句：The reason is that he was late.", "b": "原因状语从句：He was late because the bus broke down.", "diff": "reason 作主语时表语从句用 that，because 只能引导原因状语从句。" },
+            { "a": "that", "b": "whether", "diff": "同位语从句表示确定内容用 that，表示「是否」用 whether。" }
+          ]
+        }
+      },
+      {
+        "id": "k1803",
+        "title": "连接词选择与语序",
+        "oneLiner": "先看从句缺不缺成分，再决定用 that、whether 还是 what",
+        "content": {
+          "core": [
+            "连接词分两类：that、whether、if 只起连接作用，不在从句中作成分；what、which、who、whom、whose、when、where、why、how 既连接又在从句中作成分。",
+            "从句成分完整、意思确定用 that；表示「是否」用 whether，主语从句、表语从句、同位语从句和介词后都用 whether。",
+            "在名词性从句中，if 一般只引导宾语从句，不能放在句首引导主语从句，也不能直接跟在介词后面。",
+            "what 相当于「the thing(s) that」，在从句中作主语、宾语或表语；which 表示在一定范围内的「哪一个」。",
+            "所有名词性从句一律用陈述语序：连接词 + 主语 + 谓语。"
+          ],
+          "structure": [
+            { "pattern": "动词/形容词 + whether + 主语 + 谓语 (or not)", "note": "表示「是否」，后面用陈述语序。" },
+            { "pattern": "主语 + 动词 + what + 主语 + 谓语", "note": "what 在从句中作主语或宾语。" },
+            { "pattern": "It depends on whether + 从句", "note": "介词后表示「是否」用 whether，不用 if。" },
+            { "pattern": "It is not clear + whether/wh- + 从句", "note": "it 作形式主语，真正的主语是后面的从句。" }
+          ],
+          "usage": [
+            "转述疑问内容时，用 whether 或疑问词引导从句。",
+            "从句缺主语、宾语或表语时，用 what、which、who 等连接代词。",
+            "从句意思完整、只是陈述一件事时，用 that。",
+            "表示「是否」且前面是介词或句首时，用 whether。"
+          ],
+          "changes": [
+            "疑问句改宾语从句：Where did he go? → I wonder where he went.",
+            "whether 可以与 or not 连用：whether he comes or not；也可以写成 whether or not he comes.",
+            "what 和 that 互换会改变句子结构：that 不作成分，what 必须作成分。"
+          ],
+          "pitfalls": [
+            "错：I don't know what is he doing. 对：I don't know what he is doing. 从句用陈述语序。",
+            "错：It depends on if he agrees. 对：It depends on whether he agrees. 介词后不用 if。",
+            "错：That he said made us laugh. 对：What he said made us laugh. said 缺宾语，要用 what。",
+            "错：He asked me that where I lived. 对：He asked me where I lived. 连接词只能用一个。"
+          ],
+          "examples": [
+            { "en": "I wonder whether he has finished his homework.", "cn": "我想知道他是否完成了作业。", "note": "whether 引导宾语从句，表示「是否」。" },
+            { "en": "What she wants is a chance to try again.", "cn": "她想要的是一次再试的机会。", "note": "what 在主语从句中作 wants 的宾语。" },
+            { "en": "It depends on whether the weather is fine.", "cn": "这取决于天气是否晴朗。", "note": "介词 on 后表示「是否」用 whether。" },
+            { "en": "Do you know which bus goes to the railway station?", "cn": "你知道哪路公交车去火车站吗？", "note": "which 表示在一定范围内选择。" },
+            { "en": "He asked me how long I had been waiting.", "cn": "他问我等了多久。", "note": "宾语从句用陈述语序，how long 作状语。" }
+          ],
+          "contrast": [
+            { "a": "that：He told me that he was busy.", "b": "what：He told me what he had done.", "diff": "that 不作成分，从句完整；what 作 done 的宾语。" },
+            { "a": "whether", "b": "if", "diff": "whether 可用于主语从句、表语从句和介词后；if 在名词性从句中一般只用于宾语从句。" },
+            { "a": "宾语从句：I don't know where he lives.", "b": "疑问句：Where does he live?", "diff": "从句用陈述语序，疑问句用倒装语序。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q180101",
+      "chapterId": "c18",
+      "kpId": "k1801",
+      "type": "single",
+      "stem": "I don't know ______ he will come or not.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "whether" },
+        { "key": "C", "text": "what" },
+        { "key": "D", "text": "which" }
+      ],
+      "answer": "B",
+      "explanation": "空格后的 or not 表示「是还是不是」，whether 与 or not 搭配表示「是否」；know 后接表示疑问的宾语从句时用 whether。A that 引导宾语从句时不表示疑问；C what 和 D which 都必须在从句中作主语或宾语，而本句成分完整。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180102",
+      "chapterId": "c18",
+      "kpId": "k1801",
+      "type": "single",
+      "stem": "______ she wants is a chance to try again.",
+      "options": [
+        { "key": "A", "text": "That" },
+        { "key": "B", "text": "What" },
+        { "key": "C", "text": "Which" },
+        { "key": "D", "text": "Whether" }
+      ],
+      "answer": "B",
+      "explanation": "从句中 wants 缺宾语，需要一个既能连接从句又能作宾语的连接代词，用 what，意思是「她想要的东西」。A that 不作成分，wants 会缺宾语；C which 需要在一定范围内选择，单看这句没有范围；D whether 表示「是否」，意思不通。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180103",
+      "chapterId": "c18",
+      "kpId": "k1801",
+      "type": "single",
+      "stem": "______ he will come to the meeting is still unknown.",
+      "options": [
+        { "key": "A", "text": "If" },
+        { "key": "B", "text": "That" },
+        { "key": "C", "text": "Whether" },
+        { "key": "D", "text": "What" }
+      ],
+      "answer": "C",
+      "explanation": "句首是主语从句，表示「他是否会来」还不确定，用 whether；主语从句不能用 if 引导。B that 表示确定的事实，与 still unknown 矛盾；D what 在从句中要作成分，而本句成分完整。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180104",
+      "chapterId": "c18",
+      "kpId": "k1801",
+      "type": "single",
+      "stem": "下列句子中，宾语从句语序正确的是",
+      "options": [
+        { "key": "A", "text": "I don't know where does he live." },
+        { "key": "B", "text": "I don't know where he lives." },
+        { "key": "C", "text": "I don't know where he live." },
+        { "key": "D", "text": "I don't know where is he living." }
+      ],
+      "answer": "B",
+      "explanation": "宾语从句要用陈述语序，即「连接词 + 主语 + 谓语」，所以用 where he lives。A 把 does 提到了主语前，是疑问句语序；C 主谓不一致，he 后面应该用 lives；D 把 is 放在主语前，也是倒装语序。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "agreement"],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q180105",
+      "chapterId": "c18",
+      "kpId": "k1801",
+      "type": "single",
+      "stem": "It is a pity ______ you missed such a good chance.",
+      "options": [
+        { "key": "A", "text": "what" },
+        { "key": "B", "text": "that" },
+        { "key": "C", "text": "which" },
+        { "key": "D", "text": "whether" }
+      ],
+      "answer": "B",
+      "explanation": "It 是形式主语，真正的主语是后面的从句；从句 you missed such a good chance 成分完整，用 that 连接。A what 必须在从句中作成分，本句不缺；C which 需要先行词和选择范围；D whether 表示「是否」，与「可惜」的意思不搭。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180106",
+      "chapterId": "c18",
+      "kpId": "k1801",
+      "type": "single",
+      "stem": "Our teacher told us that light ______ faster than sound.",
+      "options": [
+        { "key": "A", "text": "travels" },
+        { "key": "B", "text": "travelled" },
+        { "key": "C", "text": "will travel" },
+        { "key": "D", "text": "had travelled" }
+      ],
+      "answer": "A",
+      "explanation": "宾语从句的主句是过去时 told，从句通常要相应后退，但从句说的是客观真理，仍用一般现在时，所以选 travels。B 把客观规律改成过去时，与事实不符；D 过去完成时缺少另一个过去的时间参照。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180107",
+      "chapterId": "c18",
+      "kpId": "k1801",
+      "type": "single",
+      "stem": "What the students need most ______ a quiet place to study.",
+      "options": [
+        { "key": "A", "text": "are" },
+        { "key": "B", "text": "is" },
+        { "key": "C", "text": "were" },
+        { "key": "D", "text": "be" }
+      ],
+      "answer": "B",
+      "explanation": "what 引导的主语从句表示一个整体概念，谓语用单数，所以用 is。A are 把从句当成复数，主谓不一致；D be 没有时态和人称变化，不能单独作谓语；C were 是过去时，与整句的一般现在时语气不符。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": ["agreement", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180201",
+      "chapterId": "c18",
+      "kpId": "k1802",
+      "type": "single",
+      "stem": "The problem is ______ we don't have enough time.",
+      "options": [
+        { "key": "A", "text": "what" },
+        { "key": "B", "text": "that" },
+        { "key": "C", "text": "whether" },
+        { "key": "D", "text": "which" }
+      ],
+      "answer": "B",
+      "explanation": "系动词 is 后面是表语从句，从句 we don't have enough time 成分完整，不缺主语或宾语，用 that 连接。A what 和 D which 必须在从句中作成分；C whether 表示「是否」，与确定的问题内容不符。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180202",
+      "chapterId": "c18",
+      "kpId": "k1802",
+      "type": "single",
+      "stem": "The news ______ our team had won the game excited everyone.",
+      "options": [
+        { "key": "A", "text": "which" },
+        { "key": "B", "text": "what" },
+        { "key": "C", "text": "that" },
+        { "key": "D", "text": "where" }
+      ],
+      "answer": "C",
+      "explanation": "从句 our team had won the game 成分完整，解释 news 的具体内容，是同位语从句，用 that 连接，that 在从句中不作成分。A which 要在从句中作主语或宾语；B what 不能引导同位语从句；D where 指地点。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180203",
+      "chapterId": "c18",
+      "kpId": "k1802",
+      "type": "single",
+      "stem": "The fact ______ he lied to us surprised nobody.",
+      "options": [
+        { "key": "A", "text": "which" },
+        { "key": "B", "text": "that" },
+        { "key": "C", "text": "what" },
+        { "key": "D", "text": "whether" }
+      ],
+      "answer": "B",
+      "explanation": "fact 后面的从句说明事实的具体内容，是同位语从句，用 that 引导，且 that 不能省去。A which 在从句中要作成分，本句不缺成分；C what 不能引导同位语从句；D whether 表示「是否」，与确定的事实不符。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180204",
+      "chapterId": "c18",
+      "kpId": "k1802",
+      "type": "single",
+      "stem": "The reason why he was absent is ______ he had to look after his sick mother.",
+      "options": [
+        { "key": "A", "text": "because" },
+        { "key": "B", "text": "that" },
+        { "key": "C", "text": "why" },
+        { "key": "D", "text": "what" }
+      ],
+      "answer": "B",
+      "explanation": "reason 作主语时，后面的表语从句用 that 引导，不能再用 because，否则一句话里重复表示原因。A because 是学生最常见的误选；C why 指原因，与 is 后面的内容重复；D what 要在从句中作成分，本句成分完整。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180205",
+      "chapterId": "c18",
+      "kpId": "k1802",
+      "type": "single",
+      "stem": "下列句子中，同位语从句使用正确的是",
+      "options": [
+        { "key": "A", "text": "The idea what we should work together was accepted." },
+        { "key": "B", "text": "The idea that we should work together was accepted." },
+        { "key": "C", "text": "The idea which we should work together was accepted." },
+        { "key": "D", "text": "The idea where we should work together was accepted." }
+      ],
+      "answer": "B",
+      "explanation": "B 中 that 只连接从句、不作成分，从句解释 idea 的内容，是同位语从句。A what 不能引导同位语从句；C which 必须在从句中作主语或宾语，而从句 we should work together 成分完整；D where 指地点，与内容不符。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "error_spot"
+    },
+    {
+      "id": "q180206",
+      "chapterId": "c18",
+      "kpId": "k1802",
+      "type": "single",
+      "stem": "There is no doubt ______ he will pass the final exam.",
+      "options": [
+        { "key": "A", "text": "which" },
+        { "key": "B", "text": "what" },
+        { "key": "C", "text": "that" },
+        { "key": "D", "text": "whether" }
+      ],
+      "answer": "C",
+      "explanation": "doubt 后接同位语从句，说明「怀疑」的内容；there is no doubt 表示确信，用 that 引导。A which 要在从句中作成分；B what 不能引导同位语从句；D whether 表示「是否」，与 no doubt 的确定语气矛盾。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180207",
+      "chapterId": "c18",
+      "kpId": "k1802",
+      "type": "single",
+      "stem": "The news ______ he told me turned out to be false.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "what" },
+        { "key": "C", "text": "whether" },
+        { "key": "D", "text": "where" }
+      ],
+      "answer": "A",
+      "explanation": "从句 he told me 中 told 缺直接宾语，that 在从句中作 told 的宾语，所以这是修饰 news 的定语从句，不是同位语从句。B what 不能引导定语从句；C whether 表示「是否」，但 told 仍然缺宾语；D where 指地点，无法作 told 的宾语。正确答案是 A。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180301",
+      "chapterId": "c18",
+      "kpId": "k1803",
+      "type": "single",
+      "stem": "I wonder ______ he has finished his homework or not.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "whether" },
+        { "key": "C", "text": "what" },
+        { "key": "D", "text": "which" }
+      ],
+      "answer": "B",
+      "explanation": "or not 表示「是否」，用 whether 与它搭配；wonder 后接表示疑问的宾语从句。A that 引导宾语从句时不表示「是否」，与 or not 不搭配；C what 和 D which 必须在从句中作成分，本句成分完整。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180302",
+      "chapterId": "c18",
+      "kpId": "k1803",
+      "type": "single",
+      "stem": "Could you tell me ______ you are looking for?",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "what" },
+        { "key": "C", "text": "whether" },
+        { "key": "D", "text": "which" }
+      ],
+      "answer": "B",
+      "explanation": "look for 后面缺宾语，用连接代词 what 引出宾语从句，what 在从句中作 looking for 的宾语，意思是「你在找什么」。A that 不作成分，从句会缺宾语；C whether 表示「是否」，但 looking for 仍缺宾语；D which 需要在一定范围内选择，本句没有给出范围。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180303",
+      "chapterId": "c18",
+      "kpId": "k1803",
+      "type": "single",
+      "stem": "It depends on ______ the weather will be fine tomorrow.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "if" },
+        { "key": "C", "text": "whether" },
+        { "key": "D", "text": "what" }
+      ],
+      "answer": "C",
+      "explanation": "介词 on 后表示「是否」，只能用 whether，不能用 if，所以用 on whether。B if 是学生常见的错误选择，它一般不能直接跟在介词后；A that 不表示疑问；D what 要在从句中作成分，本句成分完整。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180304",
+      "chapterId": "c18",
+      "kpId": "k1803",
+      "type": "single",
+      "stem": "下列句子中，名词性从句语序正确的是",
+      "options": [
+        { "key": "A", "text": "I don't know what is he doing." },
+        { "key": "B", "text": "I don't know what he is doing." },
+        { "key": "C", "text": "I don't know what does he do." },
+        { "key": "D", "text": "I don't know what he does doing." }
+      ],
+      "answer": "B",
+      "explanation": "名词性从句要用陈述语序，即「连接词 + 主语 + 谓语」，所以用 what he is doing。A 把 is 放到主语前，是疑问句语序；C 多用了助动词 does，从句中不需要；D 中 does 与 doing 不能这样搭配，结构混乱。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q180305",
+      "chapterId": "c18",
+      "kpId": "k1803",
+      "type": "single",
+      "stem": "Could you tell me ______ of these two books is better for beginners?",
+      "options": [
+        { "key": "A", "text": "what" },
+        { "key": "B", "text": "that" },
+        { "key": "C", "text": "which" },
+        { "key": "D", "text": "whether" }
+      ],
+      "answer": "C",
+      "explanation": "从句后有 of these two books 表示范围，用 which 表示「哪一本」，which 在从句中作主语。A what 不能表示范围内的选择；B that 不作成分且不表示疑问；D whether 表示「是否」，与后面的 better 不搭配。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180306",
+      "chapterId": "c18",
+      "kpId": "k1803",
+      "type": "single",
+      "stem": "He asked me ______ I had bought for the party.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "what" },
+        { "key": "C", "text": "whether" },
+        { "key": "D", "text": "how" }
+      ],
+      "answer": "B",
+      "explanation": "bought 缺宾语，要用能作宾语的连接代词 what，意思是「买了什么」。A that 不作成分，从句会缺宾语；C whether 表示「是否」，从句仍然缺宾语；D how 是方式副词，不能作 bought 的宾语。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q180307",
+      "chapterId": "c18",
+      "kpId": "k1803",
+      "type": "single",
+      "stem": "The company is not interested in ______ you are but in what you can do.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "who" },
+        { "key": "C", "text": "which" },
+        { "key": "D", "text": "whether" }
+      ],
+      "answer": "B",
+      "explanation": "介词 in 后接宾语从句，从句 you are 缺表语，用 who 连接并在从句中作表语，意思是「你是谁」。A that 不作成分，从句会缺表语；C which 需要在一定范围内选择；D whether 表示「是否」，与后面的 but 结构不搭。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

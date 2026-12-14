@@ -1,0 +1,379 @@
+{
+  "chapter": {
+    "id": "c16",
+    "title": "被动语态",
+    "subtitle": "先看主语是动作的发出者还是承受者",
+    "summary": "本章讲被动语态。核心公式是 be + 过去分词，时态变化都落在 be 上，掌握它就能写出八个时态的被动。除公式外，还要掌握双宾语变被动、It is said that、主动形式表被动，以及 happen 等不能用被动的动词。",
+    "examNote": "单选题常考各时态被动的构成，尤其在时间状语提示下判断 be 的形式；主动形式表被动和不及物动词误用被动也是常见陷阱。",
+    "knowledgePoints": [
+      {
+        "id": "k1601",
+        "title": "被动语态的构成与各时态被动",
+        "oneLiner": "被动语态的总公式是 be + 过去分词，时态变化全部落在 be 上",
+        "content": {
+          "core": [
+            "被动语态的基本公式是 be + 过去分词，be 负责体现时态和人称，过去分词负责体现「被……」的意思。",
+            "八个常用时态都有被动：一般现在 is done、一般过去 was done、一般将来 will be done、现在进行 is being done、过去进行 was being done、现在完成 has been done、过去完成 had been done、将来完成 will have been done。",
+            "含情态动词时用「情态动词 + be + 过去分词」，情态动词后面永远是 be，不能换成 am、is、are、was、were。",
+            "非谓语也有被动形式：不定式用 to be done，动名词用 being done，它们在句中不单独作谓语。",
+            "被动句的否定把 not 放在第一个助动词后面，疑问句把第一个助动词提到主语前面。"
+          ],
+          "structure": [
+            { "pattern": "主语 + be + 过去分词 (+ by + 动作发出者)", "note": "最基础的结构，be 随主语和时态变化。" },
+            { "pattern": "情态动词 + be + 过去分词", "note": "must、can、should 等后面统一用 be。" },
+            { "pattern": "have/has/had + been + 过去分词", "note": "完成时被动，been 不能丢。" },
+            { "pattern": "be + being + 过去分词", "note": "进行时被动，表示「正在被……」。" }
+          ],
+          "usage": [
+            "不知道动作是谁做的，或不必说出是谁做的，用被动。",
+            "想强调动作的承受者，把它提到句首作主语。",
+            "科技说明、新闻报道等正式文体用被动，使语气客观。",
+            "by 短语只在需要点明动作发出者时才加，否则不写。"
+          ],
+          "changes": [
+            "be 要随主语的人称和数变化：The room is cleaned. / The rooms are cleaned.",
+            "过去分词按动词变化：规则动词加 -ed，不规则动词要单独记，如 write → written、take → taken。",
+            "否定句在第一个助动词后加 not：has not been finished；疑问句把助动词提前：Was the work finished?",
+            "将来时被动是 will be + 过去分词，be 不能丢：will be built。"
+          ],
+          "pitfalls": [
+            "错：The problem was solving by him. 对：The problem was solved by him. 被动要用过去分词，不能用现在分词。",
+            "错：The bridge will built next year. 对：The bridge will be built next year. 将来时被动必须有 be。",
+            "错：The report has finished. 对：The report has been finished. 完成时被动不能丢 been。",
+            "错：The work must finished today. 对：The work must be finished today. 情态动词后要接 be + 过去分词。",
+            "错：The meeting is going to held tomorrow. 对：The meeting is going to be held tomorrow. be going to 后面也要有 be。"
+          ],
+          "examples": [
+            { "en": "The classroom is cleaned every morning by the students.", "cn": "教室每天早上由学生打扫。", "note": "一般现在时被动，every morning 说明是经常性动作。" },
+            { "en": "A new library will be built in our town next year.", "cn": "我们镇上明年将建成一座新图书馆。", "note": "一般将来时被动 will be done。" },
+            { "en": "The project has been finished ahead of time.", "cn": "这个项目已经提前完成了。", "note": "现在完成时被动 has been done。" },
+            { "en": "The road is being repaired at the moment.", "cn": "这条路此刻正在维修。", "note": "现在进行时被动 is being done。" },
+            { "en": "All the forms must be handed in before Friday.", "cn": "所有表格必须在周五之前交上来。", "note": "情态动词被动 must be done。" }
+          ],
+          "contrast": [
+            { "a": "主动：The students cleaned the classroom.", "b": "被动：The classroom was cleaned by the students.", "diff": "主动句主语是动作发出者，被动句主语是动作承受者，时态由 be 体现。" },
+            { "a": "一般过去被动：The letter was written yesterday.", "b": "现在完成被动：The letter has been written.", "diff": "前者只说明过去发生，后者强调对现在的影响，be 的形式不同。" }
+          ]
+        }
+      },
+      {
+        "id": "k1602",
+        "title": "被动语态的特殊用法与不用被动的情形",
+        "oneLiner": "特殊被动、主动表被动和不能用被动的动词，是这一节的三个考点",
+        "content": {
+          "core": [
+            "带双宾语的动词变被动时，可以把间接宾语（人）提前，也可以把直接宾语（物）提前：He gave me a book. → I was given a book. / A book was given to me.",
+            "「据说、据报道」有两种写法：It is said/reported that + 从句，或 sb/sth is said/reported to do，两者意思相同。",
+            "sell、wash、write、read、open 等动词与 well、easily、smoothly 等副词连用时，用主动形式表达被动意义，如 This pen writes smoothly.",
+            "need、want、require 后接动名词时，主动形式表示被动：The bike needs repairing 等于 The bike needs to be repaired.",
+            "happen、appear、belong、arrive、rise 等不及物动词没有被动语态，不能说 was happened。"
+          ],
+          "structure": [
+            { "pattern": "主语(人) + be + 过去分词 + 直接宾语", "note": "双宾语动词把人提前，如 He was given a book." },
+            { "pattern": "主语(物) + be + 过去分词 + to + 间接宾语", "note": "把物提前时，间接宾语前要补 to 或 for。" },
+            { "pattern": "It is said/reported/believed + that + 从句", "note": "it 是形式主语，that 从句写完整。" },
+            { "pattern": "主语 + need/want/require + doing", "note": "doing 用主动形式表达被动意义。" }
+          ],
+          "usage": [
+            "不知道或不便说出动作发出者时，用 It is said that 这类结构。",
+            "介绍商品的特性，如 This kind of cloth washes well.",
+            "双宾语动词转被动，常见于 give、offer、show、tell、send 等。",
+            "说明某物需要被处理时，用 need doing 更简洁。"
+          ],
+          "changes": [
+            "把直接宾语提前时，间接宾语前要补 to 或 for：A book was given to me. / A seat was found for him.",
+            "is said to do 中的不定式可以换成 to have done，表示动作已经发生：He is said to have left the city.",
+            "主动表被动的搭配通常要带 well、easily 等副词，不能离开副词随意使用。"
+          ],
+          "pitfalls": [
+            "错：An accident was happened last night. 对：An accident happened last night. happen 是不及物动词，没有被动语态。",
+            "错：This kind of pen is written smoothly. 对：This kind of pen writes smoothly. write 与 smoothly 搭配时用主动形式表被动。",
+            "错：He was said that he was a doctor. 对：It was said that he was a doctor. / He was said to be a doctor. 两种结构不能混着写。",
+            "错：My bike needs to repair. 对：My bike needs repairing. / My bike needs to be repaired. need 后接不定式时也必须用被动式。",
+            "错：The meeting was lasted two hours. 对：The meeting lasted two hours. last 作不及物动词，没有被动。"
+          ],
+          "examples": [
+            { "en": "He was given a second chance to try again.", "cn": "他得到了第二次再试的机会。", "note": "双宾语动词 give 把人提前构成被动。" },
+            { "en": "It is said that the new teacher comes from Canada.", "cn": "据说新来的老师来自加拿大。", "note": "It is said that 是「据说」的常用结构。" },
+            { "en": "This kind of cloth washes well and lasts long.", "cn": "这种布很好洗，也很耐穿。", "note": "wash 与 well 连用，主动形式表被动。" },
+            { "en": "The old bike needs repairing before the trip.", "cn": "这辆旧自行车出发前需要修一修。", "note": "need doing 等于 need to be done。" },
+            { "en": "Such mistakes happen when people are in a hurry.", "cn": "人们匆忙的时候就会犯这样的错误。", "note": "happen 是不及物动词，不能用被动。" }
+          ],
+          "contrast": [
+            { "a": "sb is said to do", "b": "It is said that sb does", "diff": "两种结构都表示「据说」，前者主语是人，后者用 it 作形式主语，后面接完整从句。" },
+            { "a": "主动表被动：The book sells well.", "b": "真被动：The book was sold yesterday.", "diff": "前者说明商品本身的特性，用主动形式；后者强调被卖出的动作，用被动语态。" },
+            { "a": "need repairing", "b": "needs to be repaired", "diff": "两种说法意思相同，前者用动名词主动形式表被动，后者用不定式被动式。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q160101",
+      "chapterId": "c16",
+      "kpId": "k1601",
+      "type": "single",
+      "stem": "The classroom ______ by the students every morning.",
+      "options": [
+        { "key": "A", "text": "cleans" },
+        { "key": "B", "text": "is cleaned" },
+        { "key": "C", "text": "is cleaning" },
+        { "key": "D", "text": "cleaning" }
+      ],
+      "answer": "B",
+      "explanation": "教室是 clean 这个动作的承受者，every morning 表示经常性动作，用一般现在时被动 is cleaned。A 是主动语态，教室不能自己打扫自己；C 是现在进行时主动，既没有被动含义，也与 every morning 不搭配。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["be_verb", "tense"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160102",
+      "chapterId": "c16",
+      "kpId": "k1601",
+      "type": "single",
+      "stem": "A new hospital ______ in this area next year.",
+      "options": [
+        { "key": "A", "text": "is built" },
+        { "key": "B", "text": "will build" },
+        { "key": "C", "text": "will be built" },
+        { "key": "D", "text": "has been built" }
+      ],
+      "answer": "C",
+      "explanation": "医院是被建造的对象，next year 表示将来，将来时被动的结构是 will be + 过去分词，所以选 will be built。B 是主动语态，医院不能自己建造自己；D 是现在完成被动，与 next year 的将来时间矛盾。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160103",
+      "chapterId": "c16",
+      "kpId": "k1601",
+      "type": "single",
+      "stem": "The report ______ by the time the manager came back.",
+      "options": [
+        { "key": "A", "text": "has finished" },
+        { "key": "B", "text": "had been finished" },
+        { "key": "C", "text": "was finishing" },
+        { "key": "D", "text": "had finished" }
+      ],
+      "answer": "B",
+      "explanation": "by the time 引导的从句用了一般过去时 came back，主句动作发生在它之前，要用过去完成时；report 是被完成的，所以用过去完成被动 had been finished。A 现在完成时与过去的参照时间不搭配；D 是主动语态，报告不会自己完成。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160104",
+      "chapterId": "c16",
+      "kpId": "k1601",
+      "type": "single",
+      "stem": "—Why can't we drive along this road? —Because the old bridge ______ at the moment.",
+      "options": [
+        { "key": "A", "text": "is repairing" },
+        { "key": "B", "text": "is being repaired" },
+        { "key": "C", "text": "has repaired" },
+        { "key": "D", "text": "repairs" }
+      ],
+      "answer": "B",
+      "explanation": "at the moment 表示此刻正在，bridge 是被修理的对象，现在进行时被动是 is being repaired。A 是主动进行时，桥不能自己修理自己；C 是现在完成主动，既不符合此刻正在的语境，也没有被动含义。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q160105",
+      "chapterId": "c16",
+      "kpId": "k1601",
+      "type": "single",
+      "stem": "All the documents ______ before you leave the office.",
+      "options": [
+        { "key": "A", "text": "must hand in" },
+        { "key": "B", "text": "must be handed in" },
+        { "key": "C", "text": "must be hand in" },
+        { "key": "D", "text": "must handed in" }
+      ],
+      "answer": "B",
+      "explanation": "documents 是被上交的对象，情态动词 must 后面的被动结构是 must be + 过去分词，所以用 must be handed in。A 是主动语态；D 少了 be，情态动词不能直接和过去分词相连。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160106",
+      "chapterId": "c16",
+      "kpId": "k1601",
+      "type": "single",
+      "stem": "The song ______ by millions of people since it came out.",
+      "options": [
+        { "key": "A", "text": "has been sung" },
+        { "key": "B", "text": "has sung" },
+        { "key": "C", "text": "was singing" },
+        { "key": "D", "text": "is sung" }
+      ],
+      "answer": "A",
+      "explanation": "since it came out 是现在完成时的标志，song 是被唱的对象，现在完成被动是 has been sung。B 是主动语态，歌不能自己唱自己；D 一般现在时无法表达从过去持续到现在的含义。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160107",
+      "chapterId": "c16",
+      "kpId": "k1601",
+      "type": "single",
+      "stem": "The new stadium ______ by the end of next July.",
+      "options": [
+        { "key": "A", "text": "will complete" },
+        { "key": "B", "text": "will be completed" },
+        { "key": "C", "text": "will have completed" },
+        { "key": "D", "text": "will have been completed" }
+      ],
+      "answer": "D",
+      "explanation": "by the end of next July 表示到将来某个时间点之前完成，主句要用将来完成时；stadium 是被建成的对象，将来完成被动是 will have been completed。B 只是一般将来被动，不能体现「在那之前已经完成」的含义；C 是主动语态。正确答案是 D。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "verb_form", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160201",
+      "chapterId": "c16",
+      "kpId": "k1602",
+      "type": "single",
+      "stem": "It ______ that the school will open a new library next term.",
+      "options": [
+        { "key": "A", "text": "tells" },
+        { "key": "B", "text": "is said" },
+        { "key": "C", "text": "is saying" },
+        { "key": "D", "text": "say" }
+      ],
+      "answer": "B",
+      "explanation": "It is said that 是固定结构，意思是「据说」，it 是形式主语，真正的内容在 that 从句里，所以用被动 is said。A tells 后面必须接人作宾语，不能这样用；C is saying 是主动进行时，与这个固定结构不符；D say 与主语 it 主谓不一致。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160202",
+      "chapterId": "c16",
+      "kpId": "k1602",
+      "type": "single",
+      "stem": "My bike needs ______ before we start the trip.",
+      "options": [
+        { "key": "A", "text": "repair" },
+        { "key": "B", "text": "to repair" },
+        { "key": "C", "text": "repairing" },
+        { "key": "D", "text": "repaired" }
+      ],
+      "answer": "C",
+      "explanation": "need 后接动名词时，主动形式表达被动意义，repairing 等于 to be repaired，意思是「自行车需要被修」。B 是主动的不定式，车不能自己修自己；D 过去分词不能直接放在 need 后面作宾语。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": ["verb_form", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160203",
+      "chapterId": "c16",
+      "kpId": "k1602",
+      "type": "single",
+      "stem": "This kind of cloth ______ well, so it is popular with customers.",
+      "options": [
+        { "key": "A", "text": "is washed" },
+        { "key": "B", "text": "washes" },
+        { "key": "C", "text": "is washing" },
+        { "key": "D", "text": "washed" }
+      ],
+      "answer": "B",
+      "explanation": "wash 与 well 连用时用主动形式表被动，意思是「这种布很好洗」，不能写成 is washed well。A 把主动表被动的固定搭配误改成被动；C 进行时表示正在洗，与「布料好洗」这种特性不符。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160204",
+      "chapterId": "c16",
+      "kpId": "k1602",
+      "type": "single",
+      "stem": "A serious traffic accident ______ on this road last night.",
+      "options": [
+        { "key": "A", "text": "was happened" },
+        { "key": "B", "text": "happened" },
+        { "key": "C", "text": "was happening" },
+        { "key": "D", "text": "is happened" }
+      ],
+      "answer": "B",
+      "explanation": "happen 是不及物动词，没有被动语态；last night 表示过去的一次性事件，用一般过去时 happened。A 和 D 把不及物动词写成了被动；C 过去进行时强调当时正在进行，与一次事故的叙述不搭配。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["be_verb", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160205",
+      "chapterId": "c16",
+      "kpId": "k1602",
+      "type": "single",
+      "stem": "The little girl ______ a beautiful doll by her aunt last week.",
+      "options": [
+        { "key": "A", "text": "gives" },
+        { "key": "B", "text": "was given" },
+        { "key": "C", "text": "was giving" },
+        { "key": "D", "text": "has given" }
+      ],
+      "answer": "B",
+      "explanation": "give 可以带双宾语，把间接宾语 the little girl 提前变被动，得到 was given a doll；by her aunt 点明动作发出者，last week 要求一般过去时。A 是主动语态，与 by 短语矛盾；C 进行时不能表示过去发生的一次动作。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "be_verb"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q160206",
+      "chapterId": "c16",
+      "kpId": "k1602",
+      "type": "single",
+      "stem": "下列句子中，被动语态使用正确的是",
+      "options": [
+        { "key": "A", "text": "The accident was happened at midnight." },
+        { "key": "B", "text": "The old temple was built in 1890." },
+        { "key": "C", "text": "This pen is written very smoothly." },
+        { "key": "D", "text": "The new law was took effect last month." }
+      ],
+      "answer": "B",
+      "explanation": "B 中 temple 是被建造的对象，was built 是标准的过去被动，使用正确。A 的 happen 是不及物动词，不能变被动；C 中 write 与 smoothly 搭配时应主动表被动，应为 This pen writes smoothly；D 的 take effect 是不及物短语，不能说 was took effect。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["be_verb", "rule_confusion", "verb_form"],
+      "source": "自编·核心语法",
+      "pattern": "error_spot"
+    },
+    {
+      "id": "q160207",
+      "chapterId": "c16",
+      "kpId": "k1602",
+      "type": "single",
+      "stem": "He is said ______ abroad for further study last year.",
+      "options": [
+        { "key": "A", "text": "to go" },
+        { "key": "B", "text": "to have gone" },
+        { "key": "C", "text": "to be going" },
+        { "key": "D", "text": "going" }
+      ],
+      "answer": "B",
+      "explanation": "sb is said to do 结构中，如果不定式的动作发生在 is said 之前，要用 to have done，所以「据说他去年出国了」用 to have gone。A 只表示现在或将来，与 last year 矛盾；D 少了 to，going 不能在 is said 后面单独作主语补足语。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": ["verb_form", "tense"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "chapter": {
+    "id": "c21",
+    "title": "倒装句与强调句",
+    "subtitle": "倒装与强调：把重点放到句首",
+    "summary": "倒装靠触发词判断：否定副词、only 加状语、so 与 neither 开头时才需要把助动词提前；强调句则用 It is 加被强调部分加 that 的框架。本章教你先找触发词，再用还原法确认句子是否完整，两类题都能一次做对。",
+    "examNote": "主要考否定词置于句首的部分倒装、only 加状语的倒装，以及用还原法区分强调句与定语从句。",
+    "knowledgePoints": [
+      {
+        "id": "k2101",
+        "title": "倒装：否定词提前、only、so/neither、here/there",
+        "oneLiner": "先找句首的触发词，再决定把助动词提前还是把整个谓语提前",
+        "content": {
+          "core": [
+            "否定意义的副词或短语（never、hardly、seldom、little、not until、no sooner）置于句首时，主句要部分倒装，把助动词提到主语前面。",
+            "only 加状语（副词、介词短语或状语从句）置于句首时，主句部分倒装，如 Only then did I understand。",
+            "so、neither、nor 表示「也是」「也不」时，用 so 或 neither 加助动词加主语，助动词与前句保持一致。",
+            "表方位的介词短语或 here、there 置于句首，谓语是 come、go、stand、lie 这类动词且主语是名词时，用完全倒装。",
+            "as 或 though 引导让步从句时，可以把表语或状语提到句首构成倒装，如 Rich as he is。",
+            "部分倒装只提前助动词，谓语动词仍留在主语后面；完全倒装则把整个谓语放到主语前面。"
+          ],
+          "structure": [
+            {
+              "pattern": "否定词 ＋ 助动词 ＋ 主语 ＋ 谓语",
+              "note": "如 Never have I seen such a film。"
+            },
+            {
+              "pattern": "Only ＋ 状语 ＋ 助动词 ＋ 主语 ＋ 谓语",
+              "note": "only 修饰主语时句子不倒装。"
+            },
+            {
+              "pattern": "So / Neither ＋ 助动词 ＋ 主语",
+              "note": "so 用于肯定附和，neither 或 nor 用于否定附和。"
+            },
+            {
+              "pattern": "方位状语 ＋ 谓语 ＋ 主语（名词）",
+              "note": "主语是代词时不倒装，如 Here he comes。"
+            }
+          ],
+          "usage": [
+            "书面语中把否定或强调成分放到句首，使句子更有力。",
+            "用 So do I 或 Neither do I 简短附和别人的话。",
+            "描写场景时把地点状语提前，如「山脚下有一条河」。",
+            "用形容词提前的让步句表达「虽然很……」。"
+          ],
+          "changes": [
+            "一般现在时倒装借 do 或 does，一般过去时借 did，之后动词用原形。",
+            "情态动词或 be 动词直接提前，不再借 do。",
+            "There be 结构中 be 的形式由后面的主语决定，遵循就近一致。"
+          ],
+          "pitfalls": [
+            "错：Never I have seen such a beautiful place. 对：Never have I seen such a beautiful place. 否定词提前后必须把助动词放到主语前。",
+            "错：Only in this way you can learn English well. 对：Only in this way can you learn English well. only 修饰状语时主句要倒装。",
+            "错：So I do. 对：So do I. 表示「我也是」要用倒装，so I do 是「确实如此」的确认。",
+            "错：Here comes he. 对：Here he comes. 主语是代词时，完全倒装要把主语放回谓语后面。"
+          ],
+          "examples": [
+            {
+              "en": "Never have I seen such a moving film in my life.",
+              "cn": "我这辈子从没看过这么感人的电影。",
+              "note": "never 置于句首，助动词 have 提到主语 I 前面。"
+            },
+            {
+              "en": "Only when you lose something do you realize its value.",
+              "cn": "只有失去时你才会意识到它的价值。",
+              "note": "only 加状语从句置于句首，主句用 do 倒装。"
+            },
+            {
+              "en": "I do not enjoy cold weather, and neither does my sister.",
+              "cn": "我不喜欢寒冷的天气，我妹妹也不喜欢。",
+              "note": "neither 附和否定句，助动词用 does。"
+            },
+            {
+              "en": "On the wall hangs a picture of the whole family.",
+              "cn": "墙上挂着一张全家福。",
+              "note": "方位状语置于句首，谓语 hangs 整个提到主语前。"
+            },
+            {
+              "en": "Tired as he was, he refused to stop working.",
+              "cn": "尽管很累，他还是不肯停下工作。",
+              "note": "形容词提到 as 前面构成让步倒装。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "部分倒装：Never have I seen it",
+              "b": "完全倒装：On the wall hangs a picture",
+              "diff": "部分倒装只提前助动词，完全倒装把整个谓语提到主语前，多见于表方位的句子。"
+            },
+            {
+              "a": "So do I",
+              "b": "So I do",
+              "diff": "前者是「我也一样」的附和，后者是「确实如此」的确认，语序和意思都不同。"
+            },
+            {
+              "a": "Only 加状语，主句倒装",
+              "b": "Only 加主语，句子不倒装",
+              "diff": "only 修饰主语时保持正常语序，如 Only he knows the answer。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k2102",
+        "title": "强调句 It is ... that 与 do 强调",
+        "oneLiner": "用还原法判断强调句，再用 that 或 who 连接，do 用来强调谓语动作",
+        "content": {
+          "core": [
+            "强调句的框架是 It is 或 It was 加被强调部分加 that 或 who 加其余部分，可以强调主语、宾语和状语。",
+            "判断方法：去掉 It is 与 that 后，剩下的词能组成一个完整句子，就是强调句。",
+            "被强调的部分是人时可以用 who，其余情况一律用 that。",
+            "not until 的强调结构是 It was not until 加时间加 that 加句子，that 后面用陈述语序。",
+            "do、does、did 放在动词原形前可以强调谓语，译为「确实、的确」。",
+            "强调句的特殊疑问句用疑问词加 is 或 was it that 加句子其余部分。"
+          ],
+          "structure": [
+            {
+              "pattern": "It is / was ＋ 被强调部分 ＋ that / who ＋ 句子其余部分",
+              "note": "被强调部分是状语时只能用 that。"
+            },
+            {
+              "pattern": "It was not until ＋ 时间 ＋ that ＋ 主句（陈述语序）",
+              "note": "强调 not until 结构，that 后面不倒装。"
+            },
+            {
+              "pattern": "do / does / did ＋ 动词原形",
+              "note": "只用于肯定句和祈使句，强调谓语动作。"
+            },
+            {
+              "pattern": "疑问词 ＋ is / was it that ＋ 句子其余部分",
+              "note": "强调句的问句形式。"
+            }
+          ],
+          "usage": [
+            "强调句子中的某个成分，让听者注意重点。",
+            "强调时间、地点、原因等状语，如「正是在公园里」。",
+            "用 do 或 did 加强语气，表达「确实」。",
+            "在答语中回应 who、where 这类提问，用强调句给出确切信息。"
+          ],
+          "changes": [
+            "时态由原句决定：原句是过去时用 It was，现在时用 It is。",
+            "被强调的部分是人时连接词用 who 或 that，是物或状语时用 that。",
+            "强调主语时，that 后面的谓语动词要与被强调的主语保持人称和数一致。"
+          ],
+          "pitfalls": [
+            "错：It was in the park where we met. 对：It was in the park that we met. 强调地点状语只能用 that。",
+            "错：It was not until midnight when he came back. 对：It was not until midnight that he came back. not until 的强调句固定用 that。",
+            "错：It is he that help me every day. 对：It is he that helps me every day. 强调主语时 that 后的谓语仍要与主语一致。",
+            "错：I do finished my homework. 对：I did finish my homework. do 强调后面必须跟动词原形。"
+          ],
+          "examples": [
+            {
+              "en": "It was in that small bookshop that I found the old map.",
+              "cn": "正是在那家小书店里，我找到了那张旧地图。",
+              "note": "被强调的是地点状语，连接词用 that。"
+            },
+            {
+              "en": "It was my English teacher who encouraged me to keep writing.",
+              "cn": "是我的英语老师鼓励我坚持写作的。",
+              "note": "被强调的是人，连接词可以用 who。"
+            },
+            {
+              "en": "It was not until the rain stopped that we went out.",
+              "cn": "直到雨停了我们才出门。",
+              "note": "not until 的强调结构，that 后是陈述语序。"
+            },
+            {
+              "en": "She does care about her students, though she seldom says so.",
+              "cn": "她确实关心学生，虽然很少说出口。",
+              "note": "does 强调谓语 care，后面用动词原形。"
+            },
+            {
+              "en": "Where was it that you lost your wallet?",
+              "cn": "你到底是在哪里丢的钱包？",
+              "note": "强调句的特殊疑问句形式。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "强调句 It was 加被强调部分加 that",
+              "b": "定语从句 名词加 that",
+              "diff": "去掉 It is 或 It was 与 that 后句子仍完整的是强调句，否则是定语从句。"
+            },
+            {
+              "a": "强调地点状语用 that",
+              "b": "定语从句表示地点用 where",
+              "diff": "强调句中没有先行词，只能用 that；定语从句必须紧跟在表示地点的名词后面。"
+            },
+            {
+              "a": "do 强调谓语",
+              "b": "do 作助动词构成否定和疑问",
+              "diff": "强调用 do 加动词原形且句子是肯定句，助动词 do 则用于否定句和疑问句。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q210101",
+      "chapterId": "c21",
+      "kpId": "k2101",
+      "type": "single",
+      "stem": "Never ______ I seen such a beautiful sunset in my life.",
+      "options": [
+        {
+          "key": "A",
+          "text": "has"
+        },
+        {
+          "key": "B",
+          "text": "have"
+        },
+        {
+          "key": "C",
+          "text": "did"
+        },
+        {
+          "key": "D",
+          "text": "do"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Never 是否定副词，置于句首时主句要部分倒装，把助动词提到主语前面；主语是 I，用 have，构成 Never have I seen。A 项 has 与主语 I 不一致；C 项 did 后面必须接动词原形，不能接过去分词 seen；D 项 do 同样不能与 seen 连用。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q210102",
+      "chapterId": "c21",
+      "kpId": "k2101",
+      "type": "single",
+      "stem": "— I have never been to that museum. — 下列答语中，符合语境且语法正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "So have I, and I want to go next week."
+        },
+        {
+          "key": "B",
+          "text": "So I have, but I want to go next week."
+        },
+        {
+          "key": "C",
+          "text": "Neither I have, but I want to go next week."
+        },
+        {
+          "key": "D",
+          "text": "Neither have I, but I want to go next week."
+        }
+      ],
+      "answer": "D",
+      "explanation": "前一句是否定句，表示「我也没去过」要用 neither 加助动词加主语，助动词与前句的 have 保持一致，D 项 Neither have I 正确。A 项 So have I 用于肯定附和，意思是「我也去过」；B 项 So I have 是「确实如此」的确认；C 项 Neither I have 没有倒装，语序错误。正确答案是 D。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q210103",
+      "chapterId": "c21",
+      "kpId": "k2101",
+      "type": "single",
+      "stem": "Only when you practise every day ______ improve your spoken English.",
+      "options": [
+        {
+          "key": "A",
+          "text": "you can"
+        },
+        {
+          "key": "B",
+          "text": "you will"
+        },
+        {
+          "key": "C",
+          "text": "can you"
+        },
+        {
+          "key": "D",
+          "text": "could you"
+        }
+      ],
+      "answer": "C",
+      "explanation": "only 加状语从句放在句首时，主句要部分倒装，把情态动词提到主语前面，所以是 can you improve。A 项 you can 没有倒装；B 项既没有倒装，也没有情态动词；D 项用 could 与 when you practise 的现在时语境不符。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q210104",
+      "chapterId": "c21",
+      "kpId": "k2101",
+      "type": "single",
+      "stem": "下列句子中，含有正确部分倒装的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not until he got home did he realize that he had left his keys in the office."
+        },
+        {
+          "key": "B",
+          "text": "Not until he got home he realized that he had left his keys in the office."
+        },
+        {
+          "key": "C",
+          "text": "Not until he got home he did realize that he had left his keys in the office."
+        },
+        {
+          "key": "D",
+          "text": "Not until did he get home he realized that he had left his keys in the office."
+        }
+      ],
+      "answer": "A",
+      "explanation": "not until 引导的部分放在句首，主句要部分倒装，把助动词 did 提到主语前面，A 项的 did he realize 正确。B 项完全没有倒装；C 项把 did 放在主语后面，没有形成倒装；D 项把倒装放进了 until 从句，主句反而没有倒装。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q210105",
+      "chapterId": "c21",
+      "kpId": "k2101",
+      "type": "single",
+      "stem": "— I do not enjoy cold weather. — Neither ______ I, but I love the snow.",
+      "options": [
+        {
+          "key": "A",
+          "text": "am"
+        },
+        {
+          "key": "B",
+          "text": "does"
+        },
+        {
+          "key": "C",
+          "text": "have"
+        },
+        {
+          "key": "D",
+          "text": "do"
+        }
+      ],
+      "answer": "D",
+      "explanation": "前一句是否定的现在时，并且用助动词 do 构成否定，表示「我也不」要用 neither 加助动词加主语，助动词保持一致，所以是 Neither do I。A 项 am 与前句的动词不对应；B 项 does 是第三人称单数，与主语 I 不一致；C 项 have 与前句的时态和助动词都不符。正确答案是 D。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "agreement"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q210106",
+      "chapterId": "c21",
+      "kpId": "k2101",
+      "type": "single",
+      "stem": "On the top of the hill ______ an old temple built about three hundred years ago.",
+      "options": [
+        {
+          "key": "A",
+          "text": "stand"
+        },
+        {
+          "key": "B",
+          "text": "stands"
+        },
+        {
+          "key": "C",
+          "text": "standing"
+        },
+        {
+          "key": "D",
+          "text": "is stood"
+        }
+      ],
+      "answer": "B",
+      "explanation": "句首是表方位的介词短语，谓语用 stand 这类动词，主语 an old temple 是名词而且是单数，所以用完全倒装 stands。A 项 stand 与单数主语不一致；C 项 standing 不能单独作谓语；D 项 stand 表「坐落」时是不及物动词，没有被动语态。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "agreement"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q210107",
+      "chapterId": "c21",
+      "kpId": "k2101",
+      "type": "single",
+      "stem": "______ as he is, he never looks down on people who earn less.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Richer"
+        },
+        {
+          "key": "B",
+          "text": "Richest"
+        },
+        {
+          "key": "C",
+          "text": "Rich"
+        },
+        {
+          "key": "D",
+          "text": "The rich"
+        }
+      ],
+      "answer": "C",
+      "explanation": "as 引导让步状语从句时可以把表语提到句首构成倒装，形成「形容词加 as 加主语加 be」的结构，所以是 Rich as he is。A 项、B 项用比较级和最高级都不符合这个结构；D 项加了 the 之后是名词短语，不能直接放在 as 前面作表语。正确答案是 C。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q210201",
+      "chapterId": "c21",
+      "kpId": "k2102",
+      "type": "single",
+      "stem": "It was in the park ______ we met for the first time.",
+      "options": [
+        {
+          "key": "A",
+          "text": "that"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "where"
+        },
+        {
+          "key": "D",
+          "text": "when"
+        }
+      ],
+      "answer": "A",
+      "explanation": "被强调的部分是地点状语 in the park，强调句的连接词只能用 that，框架是 It was 加被强调部分加 that。C 项 where 是定语从句的引导词，而这里去掉 It was 和 that 后句子仍然完整，说明是强调句；B 项 which 不能连接地点状语；D 项 when 表时间。正确答案是 A。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q210202",
+      "chapterId": "c21",
+      "kpId": "k2102",
+      "type": "single",
+      "stem": "下列句子中，强调人时连接词使用正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "It was my brother which helped me with my homework."
+        },
+        {
+          "key": "B",
+          "text": "It was my brother whose helped me with my homework."
+        },
+        {
+          "key": "C",
+          "text": "It was my brother what helped me with my homework."
+        },
+        {
+          "key": "D",
+          "text": "It was my brother who helped me with my homework."
+        }
+      ],
+      "answer": "D",
+      "explanation": "强调句中被强调的部分是人时，连接词用 who 或 that，所以 D 项正确。A 项 which 只能指物，不能指人；B 项 whose 表示所属关系，后面必须接名词，不能单独作主语；C 项 what 不能引导强调句。正确答案是 D。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q210203",
+      "chapterId": "c21",
+      "kpId": "k2102",
+      "type": "single",
+      "stem": "It was not until midnight ______ he finished writing the report.",
+      "options": [
+        {
+          "key": "A",
+          "text": "when"
+        },
+        {
+          "key": "B",
+          "text": "since"
+        },
+        {
+          "key": "C",
+          "text": "that"
+        },
+        {
+          "key": "D",
+          "text": "before"
+        }
+      ],
+      "answer": "C",
+      "explanation": "这是对 not until 结构的强调，固定框架是 It was not until 加时间加 that 加句子，that 后面用陈述语序。A 项 when 是定语从句的引导词，与这个固定结构不符；B 项 since 表示「自从」，D 项 before 表示「在……之前」，都不能构成强调句。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q210204",
+      "chapterId": "c21",
+      "kpId": "k2102",
+      "type": "single",
+      "stem": "______ be careful when you cross this busy street!",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do"
+        },
+        {
+          "key": "B",
+          "text": "Does"
+        },
+        {
+          "key": "C",
+          "text": "Did"
+        },
+        {
+          "key": "D",
+          "text": "Are"
+        }
+      ],
+      "answer": "A",
+      "explanation": "强调祈使句时，在动词原形前面加 do，表示「务必、一定要」，所以是 Do be careful。B 项 Does 和 C 项 Did 不能用于祈使句，因为祈使句的主语 you 通常不出现；D 项 Are be careful 结构重复，be 动词前面不能再加一个 be。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q210205",
+      "chapterId": "c21",
+      "kpId": "k2102",
+      "type": "single",
+      "stem": "— ______ was it that you met the famous writer? — In a small bookshop near my home.",
+      "options": [
+        {
+          "key": "A",
+          "text": "What"
+        },
+        {
+          "key": "B",
+          "text": "Where"
+        },
+        {
+          "key": "C",
+          "text": "When"
+        },
+        {
+          "key": "D",
+          "text": "Who"
+        }
+      ],
+      "answer": "B",
+      "explanation": "这是强调句的特殊疑问句，框架是疑问词加 was it that 加句子其余部分；答语 In a small bookshop 表示地点，所以疑问词用 Where。A 项 What 问事物，C 项 When 问时间，D 项 Who 问人，都与答语提供的地点信息不符。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q210206",
+      "chapterId": "c21",
+      "kpId": "k2102",
+      "type": "single",
+      "stem": "It was because he was ill ______ he did not come to the meeting.",
+      "options": [
+        {
+          "key": "A",
+          "text": "why"
+        },
+        {
+          "key": "B",
+          "text": "because"
+        },
+        {
+          "key": "C",
+          "text": "so"
+        },
+        {
+          "key": "D",
+          "text": "that"
+        }
+      ],
+      "answer": "D",
+      "explanation": "被强调的部分是原因状语从句 because he was ill，强调句的框架仍然是 It was 加被强调部分加 that，所以填 that。A 项 why 不能连接强调句；B 项再加 because 会与前面已有的 because 重复；C 项 so 是并列连词，不能构成这个结构。正确答案是 D。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q210207",
+      "chapterId": "c21",
+      "kpId": "k2102",
+      "type": "single",
+      "stem": "I ______ tell him the truth yesterday, but he would not listen.",
+      "options": [
+        {
+          "key": "A",
+          "text": "did"
+        },
+        {
+          "key": "B",
+          "text": "do"
+        },
+        {
+          "key": "C",
+          "text": "does"
+        },
+        {
+          "key": "D",
+          "text": "was"
+        }
+      ],
+      "answer": "A",
+      "explanation": "句中已有实义动词 tell，要用助动词 do 来强调谓语；yesterday 说明是过去，主语是 I，所以用 did，后面跟动词原形 tell。B 项 do 与过去时间不符；C 项 does 是第三人称单数的现在时；D 项 was 后面必须接 doing 或过去分词，不能接原形。正确答案是 A。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

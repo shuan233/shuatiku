@@ -1,0 +1,675 @@
+{
+  "chapter": {
+    "id": "c20",
+    "title": "虚拟语气",
+    "subtitle": "把时态往回退一步表达假设",
+    "summary": "虚拟语气用「时态后退」表达与事实相反的假设。先讲与现在、过去、将来相反的三种条件句，再讲 if 倒装与 without、but for 这类含蓄条件，最后处理 wish、suggest、It is time 等特殊结构，记住公式就能稳定拿分。",
+    "examNote": "常考与现在或过去相反的 if 条件句、混合虚拟，以及 suggest、demand 后的 (should) do 和 It is time that 加过去式。",
+    "knowledgePoints": [
+      {
+        "id": "k2001",
+        "title": "条件句中的虚拟语气",
+        "oneLiner": "记住三种时间的公式，再处理 if 倒装与 without 这类含蓄条件",
+        "content": {
+          "core": [
+            "与现在事实相反：从句用一般过去时，be 动词一律用 were，主句用 would、could、might 加动词原形。",
+            "与过去事实相反：从句用 had 加过去分词，主句用 would、could、might 加 have 加过去分词。",
+            "与将来事实相反：从句用一般过去时、were to do 或 should do，主句用 would 加动词原形。",
+            "混合虚拟：从句说过去、主句说现在，就用 had done 配 would do，如 If he had studied, he would be a doctor now。",
+            "if 从句可以倒装：省去 if 后把 had、were、should 提到主语前，如 Had I known。",
+            "含蓄条件：without、but for、otherwise 等词本身含假设，句子不再需要 if 从句。"
+          ],
+          "structure": [
+            {
+              "pattern": "If ＋ 主语 ＋ 过去式（be 用 were），主语 ＋ would ＋ 动词原形",
+              "note": "与现在事实相反，主句的情态动词按语气选 would、could 或 might。"
+            },
+            {
+              "pattern": "If ＋ 主语 ＋ had ＋ 过去分词，主语 ＋ would have ＋ 过去分词",
+              "note": "与过去事实相反，表示对已发生事情的假设或后悔。"
+            },
+            {
+              "pattern": "Had / Were / Should ＋ 主语 ＋ 其余部分，主语 ＋ would do",
+              "note": "省去 if 的倒装形式，多用于书面语。"
+            },
+            {
+              "pattern": "But for / Without ＋ 名词，主语 ＋ would (have) done",
+              "note": "含蓄条件，相当于 if it were not for 或 if it had not been for。"
+            }
+          ],
+          "usage": [
+            "表达与事实相反的愿望或假设，如「如果我是你就好了」。",
+            "对已经发生的事表示后悔，如「如果你早点告诉我」。",
+            "提出几乎不可能实现的假设，如「如果你要去国外生活一年」。",
+            "用 without、but for 委婉地说明某事物起到的关键作用。"
+          ],
+          "changes": [
+            "be 动词在虚拟条件句中不论人称一律用 were，口语里第一、三人称偶见 was，考试按 were 判断。",
+            "省去 if 后，had、were、should 与主语倒装，动词其余部分位置不变。",
+            "主句的情态动词按语气选择：would 最常见，could 表能力，might 表可能。"
+          ],
+          "pitfalls": [
+            "错：If I would be you, I would accept it. 对：If I were you, I would accept it. 虚拟条件从句里不用 would。",
+            "错：If he had come yesterday, I would meet him. 对：If he had come yesterday, I would have met him. 从句说过去，主句要用 would have done。",
+            "错：If she studied hard, she would have passed the exam. 对：If she had studied hard, she would have passed the exam. 与过去相反时从句必须用 had done。",
+            "错：But for your help, we would fail. 对：But for your help, we would have failed. but for 指过去的情况时，主句用 would have done。"
+          ],
+          "examples": [
+            {
+              "en": "If I were you, I would apologize to her right now.",
+              "cn": "如果我是你，我现在就向她道歉。",
+              "note": "与现在事实相反，从句用 were，主句用 would do。"
+            },
+            {
+              "en": "If they had left earlier, they would have caught the train.",
+              "cn": "如果他们早点出发，就赶上火车了。",
+              "note": "与过去事实相反，从句 had done，主句 would have done。"
+            },
+            {
+              "en": "If you were to live abroad, which country would you choose?",
+              "cn": "如果你要到国外生活，你会选哪个国家？",
+              "note": "were to do 表示对将来的假设，可能性很小。"
+            },
+            {
+              "en": "Had I known the truth, I would have told you.",
+              "cn": "要是我当时知道真相，就告诉你了。",
+              "note": "省去 if 的倒装，Had I known 等于 If I had known。"
+            },
+            {
+              "en": "But for the heavy rain, the match would have started on time.",
+              "cn": "要不是下大雨，比赛本会准时开始。",
+              "note": "but for 引出含蓄条件，主句用 would have done。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "与现在相反（were 或过去式）",
+              "b": "与过去相反（had done）",
+              "diff": "看假设的动作发生在现在还是过去，主句相应用 would do 或 would have done。"
+            },
+            {
+              "a": "真实条件句（if 加一般现在时）",
+              "b": "虚拟条件句（if 加一般过去时）",
+              "diff": "真实条件句说可能发生的事，虚拟条件句说与事实相反或几乎不可能的事。"
+            },
+            {
+              "a": "If he had come（正常语序）",
+              "b": "Had he come（倒装）",
+              "diff": "意思完全相同，倒装形式省去 if，更书面，常见于正式写作。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k2002",
+        "title": "特殊虚拟：wish、as if、suggest、It is time、would rather",
+        "oneLiner": "wish、suggest、It is time、would rather 各有固定公式",
+        "content": {
+          "core": [
+            "wish 后的从句时态后退一步：与现在相反用一般过去时（be 用 were），与过去相反用 had done，对将来的愿望用 would 或 could 加动词原形。",
+            "as if、as though 表示「好像」，与事实不符时同样用过去式或 had done。",
+            "suggest、demand、insist、order、require 等表示建议、要求、命令的动词，后接 that 从句时用 should 加动词原形，should 可以省去。",
+            "It is (high) time that 后面的从句用一般过去时，或 should 加动词原形。",
+            "would rather 后接从句时，从句用一般过去时表示现在或将来，用 had done 表示过去。",
+            "It is necessary、important、strange that 后面的从句同样用 should 加动词原形。"
+          ],
+          "structure": [
+            {
+              "pattern": "wish ＋ (that) ＋ 主语 ＋ 过去式 / had done / would do",
+              "note": "按愿望针对的时间选时态，与现在、过去、将来一一对应。"
+            },
+            {
+              "pattern": "suggest / demand / insist / order ＋ that ＋ 主语 ＋ (should) ＋ 动词原形",
+              "note": "should 可以省去，省去后动词必须用原形。"
+            },
+            {
+              "pattern": "It is high time that ＋ 主语 ＋ 一般过去时",
+              "note": "表示「早该做某事了」。"
+            },
+            {
+              "pattern": "would rather ＋ 主语 ＋ 一般过去时",
+              "note": "表示宁愿别人现在或将来做某事。"
+            }
+          ],
+          "usage": [
+            "表达对现状的不满或遗憾，如 I wish I knew the answer。",
+            "转述建议、要求、命令，如医生建议多运动。",
+            "表达「早该」「宁愿」的语气，如 It is time we left。",
+            "描述与事实不符的样子，如 as if he had seen a ghost。"
+          ],
+          "changes": [
+            "suggest 表「建议」时从句用虚拟，表「暗示、表明」时用陈述语气，如 The smile suggested that he was happy。",
+            "insist 表「坚持说」时用陈述语气，表「坚持要求」时才用虚拟。",
+            "should 在虚拟从句中可以省去，省去后动词必须用原形，不能加 -s 或 -ed。"
+          ],
+          "pitfalls": [
+            "错：I wish I am taller. 对：I wish I were taller. wish 后与现在相反要用过去式，be 用 were。",
+            "错：The doctor suggested that he takes more exercise. 对：The doctor suggested that he take more exercise. 建议类动词后的从句用 (should) do。",
+            "错：It is high time we go home. 对：It is high time we went home. 这个句型的从句固定用一般过去时。",
+            "错：I would rather you come tomorrow. 对：I would rather you came tomorrow. would rather 后接从句要用一般过去时。"
+          ],
+          "examples": [
+            {
+              "en": "I wish I had studied harder when I was in high school.",
+              "cn": "我真希望高中时学习更努力一些。",
+              "note": "与过去事实相反，wish 后用 had done。"
+            },
+            {
+              "en": "She talks about the city as if she were a local guide.",
+              "cn": "她谈起那座城市，好像自己是当地导游一样。",
+              "note": "as if 与现在事实相反，be 用 were。"
+            },
+            {
+              "en": "The manager demanded that all the files be checked again.",
+              "cn": "经理要求所有文件重新核对一遍。",
+              "note": "demand 后的从句用 (should) be done，should 省去。"
+            },
+            {
+              "en": "It is high time that we did something about the noise.",
+              "cn": "我们早该对噪音采取点措施了。",
+              "note": "It is high time that 后接一般过去时。"
+            },
+            {
+              "en": "I would rather you did not tell anyone about it.",
+              "cn": "我宁愿你不要把这件事告诉任何人。",
+              "note": "would rather 后接从句，用一般过去时。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "wish ＋ 过去式",
+              "b": "hope ＋ 一般现在时",
+              "diff": "wish 表示与事实相反或遗憾，hope 表示可能实现的希望，后面用陈述语气。"
+            },
+            {
+              "a": "suggest 表建议 ＋ (should) do",
+              "b": "suggest 表表明 ＋ 陈述语气",
+              "diff": "看 suggest 在句中是「建议」还是「暗示、表明」，后者不能用虚拟。"
+            },
+            {
+              "a": "It is time that ＋ 过去式",
+              "b": "It is time to do",
+              "diff": "从句结构用过去式，不定式结构直接接动作，如 It is time to go。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q200101",
+      "chapterId": "c20",
+      "kpId": "k2001",
+      "type": "single",
+      "stem": "— Do you think I should apologize to her? — If I ______ you, I would call her right now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "am"
+        },
+        {
+          "key": "B",
+          "text": "was"
+        },
+        {
+          "key": "C",
+          "text": "had been"
+        },
+        {
+          "key": "D",
+          "text": "were"
+        }
+      ],
+      "answer": "D",
+      "explanation": "这是与现在事实相反的虚拟条件句，be 动词不论人称一律用 were，所以 If I were you 是固定说法。A 项 am 是陈述语气，不能表达假设；B 项 was 在规范的虚拟用法中要改成 were；C 项 had been 表示与过去事实相反，与 right now 不符。正确答案是 D。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "be_verb"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q200102",
+      "chapterId": "c20",
+      "kpId": "k2001",
+      "type": "single",
+      "stem": "If it ______ tomorrow, we would stay at home and watch films.",
+      "options": [
+        {
+          "key": "A",
+          "text": "rains"
+        },
+        {
+          "key": "B",
+          "text": "rained"
+        },
+        {
+          "key": "C",
+          "text": "will rain"
+        },
+        {
+          "key": "D",
+          "text": "has rained"
+        }
+      ],
+      "answer": "B",
+      "explanation": "主句用 would stay，说明这是与将来事实相反的虚拟条件句，从句用一般过去时 rained，也可以用 were to rain 或 should rain。A 项 rains 是真实条件句的形式，与 would stay 冲突；C 项 will rain 不能出现在虚拟条件从句里；D 项 has rained 时态与语义都不符。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200103",
+      "chapterId": "c20",
+      "kpId": "k2001",
+      "type": "single",
+      "stem": "下列句子中，与过去事实相反的虚拟语气表达正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "If you had told me earlier, I could have helped you."
+        },
+        {
+          "key": "B",
+          "text": "If you told me earlier, I could have helped you."
+        },
+        {
+          "key": "C",
+          "text": "If you have told me earlier, I could have helped you."
+        },
+        {
+          "key": "D",
+          "text": "If you would tell me earlier, I could have helped you."
+        }
+      ],
+      "answer": "A",
+      "explanation": "主句用 could have helped，说明说的是与过去事实相反，从句必须用 had done，所以 A 项正确。B 项从句用一般过去时，只能表示与现在或将来相反；C 项 have told 不是虚拟形式；D 项在条件从句里用了 would，而虚拟条件句的从句不用 would。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q200104",
+      "chapterId": "c20",
+      "kpId": "k2001",
+      "type": "single",
+      "stem": "If he had taken the doctor's advice, he ______ much better now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "would have felt"
+        },
+        {
+          "key": "B",
+          "text": "felt"
+        },
+        {
+          "key": "C",
+          "text": "would feel"
+        },
+        {
+          "key": "D",
+          "text": "feels"
+        }
+      ],
+      "answer": "C",
+      "explanation": "从句用 had taken 说的是过去，主句的时间标志是 now，说的是现在，属于混合虚拟：从句用 had done，主句用 would do。A 项 would have felt 表示与过去相反，与 now 矛盾；B 项 felt 和 D 项 feels 都是陈述语气，没有假设的含义。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200105",
+      "chapterId": "c20",
+      "kpId": "k2001",
+      "type": "single",
+      "stem": "______ I known the answer, I would have raised my hand at once.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Have"
+        },
+        {
+          "key": "B",
+          "text": "Had"
+        },
+        {
+          "key": "C",
+          "text": "If"
+        },
+        {
+          "key": "D",
+          "text": "Should"
+        }
+      ],
+      "answer": "B",
+      "explanation": "省去 if 的虚拟倒装要把 had、were 或 should 提到主语前面，这里与过去事实相反，Had I known 等于 If I had known。A 项 Have 不能构成这种倒装；C 项 If 放进去会变成 If I known，缺少 had；D 项 Should I known 形式错误，should 后要用动词原形。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200106",
+      "chapterId": "c20",
+      "kpId": "k2001",
+      "type": "single",
+      "stem": "______ your timely help, we would not have finished the project on time.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because of"
+        },
+        {
+          "key": "B",
+          "text": "In spite of"
+        },
+        {
+          "key": "C",
+          "text": "Regardless of"
+        },
+        {
+          "key": "D",
+          "text": "But for"
+        }
+      ],
+      "answer": "D",
+      "explanation": "句意是「要不是你及时帮忙，我们就不能按时完成」，主句 would not have done 说明这是与过去事实相反的含蓄条件，用 but for 等于 if it had not been for。A 项 because of 表真实原因，与虚拟主句矛盾；B 项 in spite of 表让步；C 项 regardless of 表「不管」，都不能引出虚拟条件。正确答案是 D。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200107",
+      "chapterId": "c20",
+      "kpId": "k2001",
+      "type": "single",
+      "stem": "If you ______ to live abroad for a year, which country would you choose?",
+      "options": [
+        {
+          "key": "A",
+          "text": "were"
+        },
+        {
+          "key": "B",
+          "text": "are"
+        },
+        {
+          "key": "C",
+          "text": "had been"
+        },
+        {
+          "key": "D",
+          "text": "would be"
+        }
+      ],
+      "answer": "A",
+      "explanation": "主句用 would choose，问的是将来的假设，从句用 were to do 表示将来几乎不会发生的假设，所以选 were。B 项 are 是真实条件句的形式，与 would choose 不搭配；C 项 had been 表示与过去相反；D 项在条件从句里用 would 不符合虚拟语气的构成。正确答案是 A。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200201",
+      "chapterId": "c20",
+      "kpId": "k2002",
+      "type": "single",
+      "stem": "I wish I ______ a little taller so that I could join the basketball team.",
+      "options": [
+        {
+          "key": "A",
+          "text": "am"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "were"
+        },
+        {
+          "key": "D",
+          "text": "will be"
+        }
+      ],
+      "answer": "C",
+      "explanation": "wish 后面的从句表示与现在事实相反的愿望，be 动词一律用 were，所以是 I wish I were taller。A 项 am 和 B 项 is 都是陈述语气，不能表达不可能实现的愿望；D 项 will be 表示将来，与 wish 的虚拟用法不符。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "be_verb"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200202",
+      "chapterId": "c20",
+      "kpId": "k2002",
+      "type": "single",
+      "stem": "The doctor suggested that he ______ more exercise every day.",
+      "options": [
+        {
+          "key": "A",
+          "text": "takes"
+        },
+        {
+          "key": "B",
+          "text": "take"
+        },
+        {
+          "key": "C",
+          "text": "took"
+        },
+        {
+          "key": "D",
+          "text": "will take"
+        }
+      ],
+      "answer": "B",
+      "explanation": "suggest 表示「建议」时，后面的 that 从句用 should 加动词原形，should 省去后只留动词原形 take。A 项 takes 是陈述语气，与建议类动词的要求不符；C 项 took 是过去式，D 项 will take 也是陈述语气，都无法表达建议的内容。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200203",
+      "chapterId": "c20",
+      "kpId": "k2002",
+      "type": "single",
+      "stem": "I wish I ______ to the concert last night; it must have been wonderful.",
+      "options": [
+        {
+          "key": "A",
+          "text": "had gone"
+        },
+        {
+          "key": "B",
+          "text": "went"
+        },
+        {
+          "key": "C",
+          "text": "would go"
+        },
+        {
+          "key": "D",
+          "text": "go"
+        }
+      ],
+      "answer": "A",
+      "explanation": "last night 说明愿望针对的是过去，wish 后又与过去事实相反时，从句要用 had done，所以是 had gone。B 项 went 只能表示与现在相反；C 项 would go 用于对将来的愿望；D 项 go 是陈述语气，都不符合这里的时间。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200204",
+      "chapterId": "c20",
+      "kpId": "k2002",
+      "type": "single",
+      "stem": "下列句子中，「早该做某事了」这一意思表达正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is high time that we do something about air pollution."
+        },
+        {
+          "key": "B",
+          "text": "It is high time that we will do something about air pollution."
+        },
+        {
+          "key": "C",
+          "text": "It is high time that we have done something about air pollution."
+        },
+        {
+          "key": "D",
+          "text": "It is high time that we did something about air pollution."
+        }
+      ],
+      "answer": "D",
+      "explanation": "It is high time that 后面的从句固定用一般过去时，表示「早该做某事了」，也可以换成 should 加动词原形，所以 D 项正确。A 项用了动词原形，B 项用了将来时，C 项用了现在完成时，都不符合这个句型的固定要求。正确答案是 D。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q200205",
+      "chapterId": "c20",
+      "kpId": "k2002",
+      "type": "single",
+      "stem": "— Can we meet tomorrow morning? — I would rather you ______ in the afternoon.",
+      "options": [
+        {
+          "key": "A",
+          "text": "come"
+        },
+        {
+          "key": "B",
+          "text": "will come"
+        },
+        {
+          "key": "C",
+          "text": "came"
+        },
+        {
+          "key": "D",
+          "text": "have come"
+        }
+      ],
+      "answer": "C",
+      "explanation": "would rather 后面跟从句时，从句用一般过去时表示对现在或将来的愿望，所以选 came。A 项 come 是动词原形，只用于 would rather do 这种不带从句的结构；B 项 will come 是陈述语气；D 项 have come 表示完成，都与这个句型的要求不符。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q200206",
+      "chapterId": "c20",
+      "kpId": "k2002",
+      "type": "single",
+      "stem": "He spoke about the accident as if he ______ it with his own eyes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "had seen"
+        },
+        {
+          "key": "B",
+          "text": "saw"
+        },
+        {
+          "key": "C",
+          "text": "sees"
+        },
+        {
+          "key": "D",
+          "text": "would see"
+        }
+      ],
+      "answer": "A",
+      "explanation": "主句用 spoke，as if 从句说的是更早的、与事实相反的情况，要用过去完成时 had seen。B 项 saw 只表示与现在相反；C 项 sees 是现在时，与主句的过去时不呼应；D 项 would see 表示将来的可能，也不符合语境。正确答案是 A。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q200207",
+      "chapterId": "c20",
+      "kpId": "k2002",
+      "type": "single",
+      "stem": "The manager insisted that every report ______ in before Friday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is handed"
+        },
+        {
+          "key": "B",
+          "text": "be handed"
+        },
+        {
+          "key": "C",
+          "text": "was handed"
+        },
+        {
+          "key": "D",
+          "text": "will be handed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "insist 表示「坚持要求」时，后面的 that 从句用 should 加动词原形，这里的被动形式就是 be handed。A 项 is handed 和 D 项 will be handed 都是陈述语气，无法表达「要求」；C 项 was handed 时态也不对。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

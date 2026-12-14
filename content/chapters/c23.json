@@ -1,0 +1,332 @@
+{
+  "chapter": {
+    "id": "c23",
+    "title": "词汇语法选择",
+    "subtitle": "考场上如何快速锁定唯一答案",
+    "summary": "本章把词汇辨析与语法选择拆成可操作的步骤：先看空格前后定词性，再用固定搭配和近义词差异排除干扰项，最后用语法规则代回验证。两个知识点分别解决「词怎么选」和「题怎么拆」，帮你在考场上把会做的题稳定拿分。",
+    "examNote": "广东专升本英语常在同一句里同时考近义词辨析、固定搭配和时态，先判断考点再选词，能明显减少犹豫和误选。",
+    "knowledgePoints": [
+      {
+        "id": "k2301",
+        "title": "词汇辨析与固定搭配",
+        "oneLiner": "用词义差异与固定搭配排除干扰项",
+        "content": {
+          "core": [
+            "近义词辨析先看搭配：affect 后接宾语表「影响」，effect 是名词，常见搭配是 have an effect on。",
+            "rise 是不及物动词，后面不接宾语，表「上升」；raise 是及物动词，后面必须接被举起或被提高的对象。",
+            "borrow 是「借入」，结构是 borrow sth from sb；lend 是「借出」，结构是 lend sb sth 或 lend sth to sb，方向不能反。",
+            "动词短语的意义由后面的介词或副词决定，如 look after 照顾、look into 调查、look up 查找，要整体记忆。",
+            "名词与介词的搭配要成串记：be responsible for、be interested in、take part in，介词错了整句就错。"
+          ],
+          "structure": [
+            { "pattern": "主语 + affect + 宾语", "note": "affect 是及物动词，后面直接接被影响的人或事物，不加介词。" },
+            { "pattern": "have an effect on + 名词", "note": "effect 作名词时用这个固定搭配，介词只能用 on。" },
+            { "pattern": "sb + borrow + 物 + from + 人", "note": "表示「向某人借入某物」，方向是从别人到自己。" },
+            { "pattern": "sb + lend + 人 + 物 / lend + 物 + to + 人", "note": "表示「把某物借出给某人」，方向是从自己到别人。" }
+          ],
+          "usage": [
+            "单选题四个选项词义相近时，先判断空格处需要及物还是不及物，再确定方向或对象。",
+            "写作中改换表达时，用搭配表核对动词后面的介词，避免把 look after 写成 look for。",
+            "阅读中遇到不认识的动词短语，先拆出核心动词，再按介词猜出大致方向。"
+          ],
+          "changes": [
+            "rise 的变化是 rise - rose - risen，raise 是规则变化 raise - raised - raised。",
+            "effect 的形容词是 effective，副词是 effectively；affect 只作动词，没有形容词形式。",
+            "borrow 是规则动词，过去式为 borrowed；lend 的过去式和过去分词都是 lent。"
+          ],
+          "pitfalls": [
+            "把 effect 当动词用，写成 It will effect the plan。正确做法是动词用 affect，或改写成 have an effect on。",
+            "在 rise 后面硬加宾语，写成 rise prices。正确做法是用及物动词 raise，写成 raise prices。",
+            "把 borrow 和 lend 的方向弄反，写成 Can you borrow me your bike。正确做法是 Can you lend me your bike。",
+            "只记动词不看介词，把 look after 当成「寻找」。正确做法是把 look after 整体记成「照顾」。"
+          ],
+          "examples": [
+            { "en": "The noise from the street affected my sleep last night.", "cn": "街上的噪音影响了我昨晚的睡眠。", "note": "affect 后直接接宾语 my sleep。" },
+            { "en": "The new rule had a great effect on the way we work.", "cn": "新规定对我们的工作方式有很大影响。", "note": "effect 作名词，搭配 have an effect on。" },
+            { "en": "She borrowed two books from the school library yesterday.", "cn": "她昨天从学校图书馆借了两本书。", "note": "borrow sth from sb 表示借入。" },
+            { "en": "Could you lend me your notes for the weekend?", "cn": "你能把笔记借给我用这个周末吗？", "note": "lend sb sth 表示借出。" },
+            { "en": "The nurse looked after the old man with great patience.", "cn": "那位护士非常有耐心地照顾这位老人。", "note": "look after 整体表示照顾。" }
+          ],
+          "contrast": [
+            { "a": "rise（不及物，价格上涨）", "b": "raise（及物，提高价格）", "diff": "rise 后面不带宾语，raise 后面必须带宾语，这是两者最常考的分界。" },
+            { "a": "borrow sth from sb（借入）", "b": "lend sth to sb（借出）", "diff": "borrow 的东西进到自己手里，lend 的东西从自己手里出去。" },
+            { "a": "affect（动词）", "b": "effect（名词）", "diff": "affect 在句中作谓语，effect 常作主语或宾语，且后面常接 on。" }
+          ]
+        }
+      },
+      {
+        "id": "k2302",
+        "title": "语法选择题命题规律与排除法",
+        "oneLiner": "先定考点再排错项的三步解题法",
+        "content": {
+          "core": [
+            "时态题先找时间标志词：yesterday、ago、last 配一般过去时，since、so far、already 配现在完成时。",
+            "主谓一致题先找真正的主语，再看主语中心词的单复数，注意 neither nor 与 there be 的就近原则。",
+            "非谓语题先判断空格处是否已经有谓语动词，没有谓语才考虑 to do、doing、done 三选一。",
+            "从句题先看从句缺什么成分：缺主语或宾语用关系代词，成分完整只缺状语用关系副词。",
+            "排除法分三步：先排语法明显错误的选项，再排搭配不当的选项，最后把剩下的选项代回原句通读。"
+          ],
+          "structure": [
+            { "pattern": "时间标志词 + 主语 + 谓语", "note": "看到标志词先定时态，再检查主谓一致，两步能排掉大部分干扰项。" },
+            { "pattern": "主语 + 谓语 + 空格 + 其他成分", "note": "空格前已经有谓语时，空格处只能填非谓语或从句引导词。" },
+            { "pattern": "先行词 + 引导词 + 从句", "note": "先看先行词是人还是物，再看从句缺主语、宾语还是状语。" }
+          ],
+          "usage": [
+            "考场上先做有把握的语法题，把需要反复比较词义的题留到第二轮。",
+            "检查时把选项代回原句，读一遍时态和主谓是否连贯。",
+            "整理错题时按考点归档，比按题号记录更容易看出自己的薄弱点。"
+          ],
+          "changes": [
+            "被动语态题要把 be 动词随主语和时态一起改，不能只改后面的过去分词。",
+            "比较级题加入 than 之后，前面的形容词要用 -er 或 more 的形式。"
+          ],
+          "pitfalls": [
+            "只读空格所在的一小段就凭语感选。正确做法是先找出整句的谓语和主语，再定考点。",
+            "把两个勉强都说得通的选项都留着，最后随机选。正确做法是找出一个明确违反规则的选项特征。",
+            "改错后不改主谓一致，写成 The number of students are increasing。正确做法是 the number of 后接单数谓语。"
+          ],
+          "examples": [
+            { "en": "So far, we have finished three of the five tasks.", "cn": "到目前为止，五项任务我们已完成三项。", "note": "so far 是现在完成时的标志词。" },
+            { "en": "Neither the manager nor the clerks were informed of the change.", "cn": "经理和职员都没有被告知这项变动。", "note": "neither nor 结构按就近原则，靠近谓语的是 clerks。" },
+            { "en": "The book that you lent me last week is very useful.", "cn": "你上周借给我的那本书非常有用。", "note": "从句缺宾语，先行词是物，用 that 或 which。" },
+            { "en": "Having finished the exam, she walked out of the classroom.", "cn": "考完试后，她走出了教室。", "note": "句中已有谓语 walked，前面用非谓语表示先发生的动作。" }
+          ],
+          "contrast": [
+            { "a": "空格处缺谓语", "b": "空格处不缺谓语", "diff": "缺谓语时选时态或语态形式；不缺谓语时只能选非谓语或从句引导词。" },
+            { "a": "先行词是物、从句缺主语", "b": "先行词是物、从句只缺时间状语", "diff": "前者用 which 或 that，后者用 when 或介词加 which。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q230101",
+      "chapterId": "c23",
+      "kpId": "k2301",
+      "type": "single",
+      "stem": "The heavy rain had a serious ______ on the crops in the village.",
+      "options": [
+        { "key": "A", "text": "affect" },
+        { "key": "B", "text": "effective" },
+        { "key": "C", "text": "effectively" },
+        { "key": "D", "text": "effect" }
+      ],
+      "answer": "D",
+      "explanation": "空格前有 a serious 修饰，空格后是介词 on，说明这里需要名词，effect 才符合 have an effect on 这一固定搭配。A 项 affect 是动词，放在 a serious 后面语法不通；B 项是形容词、C 项是副词，都不能作介词 on 前的名词。",
+      "difficulty": "easy",
+      "errorTypes": ["part_of_speech", "vocabulary"],
+      "source": "自编·考试专项",
+      "pattern": "vocabulary_choice"
+    },
+    {
+      "id": "q230102",
+      "chapterId": "c23",
+      "kpId": "k2301",
+      "type": "single",
+      "stem": "The company plans to ______ the price of its products next month.",
+      "options": [
+        { "key": "A", "text": "rise" },
+        { "key": "B", "text": "arise" },
+        { "key": "C", "text": "raise" },
+        { "key": "D", "text": "arouse" }
+      ],
+      "answer": "C",
+      "explanation": "空格后面有宾语 the price，需要用及物动词 raise，表示「提高价格」。A 项 rise 是不及物动词，后面不能直接接宾语；B 项 arise 表示「出现、发生」；D 项 arouse 表示「唤起」，都不能与价格搭配。",
+      "difficulty": "easy",
+      "errorTypes": ["vocabulary", "part_of_speech"],
+      "source": "自编·考试专项",
+      "pattern": "vocabulary_choice"
+    },
+    {
+      "id": "q230103",
+      "chapterId": "c23",
+      "kpId": "k2301",
+      "type": "single",
+      "stem": "Could you ______ me your bike for the weekend? I will return it on Monday.",
+      "options": [
+        { "key": "A", "text": "borrow" },
+        { "key": "B", "text": "lend" },
+        { "key": "C", "text": "rent" },
+        { "key": "D", "text": "keep" }
+      ],
+      "answer": "B",
+      "explanation": "句意是「你能把自行车借给我吗」，东西从对方手里出来，用 lend sb sth。A 项 borrow 表示借入，结构是 borrow sth from sb，不能接双宾语；C 项 rent 是付钱租用，D 项 keep 是保留，都与「借出」的语境不符。",
+      "difficulty": "medium",
+      "errorTypes": ["vocabulary", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q230104",
+      "chapterId": "c23",
+      "kpId": "k2301",
+      "type": "single",
+      "stem": "As a volunteer, she is responsible ______ taking care of the elderly in the community.",
+      "options": [
+        { "key": "A", "text": "for" },
+        { "key": "B", "text": "to" },
+        { "key": "C", "text": "with" },
+        { "key": "D", "text": "of" }
+      ],
+      "answer": "A",
+      "explanation": "be responsible for 是固定搭配，表示「对……负责」，for 后面接名词或动名词，这里 taking care of 正好是动名词短语。B 项 be responsible to 后面要接人，表示「向某人负责」；C、D 与 responsible 不构成这一搭配。",
+      "difficulty": "medium",
+      "errorTypes": ["vocabulary", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q230105",
+      "chapterId": "c23",
+      "kpId": "k2301",
+      "type": "single",
+      "stem": "Now she ______ getting up early, though she hated it when she was in middle school.",
+      "options": [
+        { "key": "A", "text": "is used to" },
+        { "key": "B", "text": "used to" },
+        { "key": "C", "text": "was used to" },
+        { "key": "D", "text": "uses to" }
+      ],
+      "answer": "A",
+      "explanation": "句首的 Now 说明说的是现在的情况，be used to doing 表示「习惯于做某事」，主语 she 用 is。B 项 used to do 表示「过去常常」，与 Now 以及 when she was in middle school 矛盾；C 项时态是过去；D 项 uses to 不是正确形式。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "tense"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q230106",
+      "chapterId": "c23",
+      "kpId": "k2301",
+      "type": "single",
+      "stem": "Because of the heavy rain, the sports meeting was put ______ until next Friday.",
+      "options": [
+        { "key": "A", "text": "off" },
+        { "key": "B", "text": "up" },
+        { "key": "C", "text": "out" },
+        { "key": "D", "text": "away" }
+      ],
+      "answer": "A",
+      "explanation": "put off 表示「推迟」，与后面的 until next Friday 完全吻合。B 项 put up 是「举起、张贴」，C 项 put out 是「扑灭」，D 项 put away 是「收起来」，三个短语都不能表达「改到下周五」这个意思。",
+      "difficulty": "hard",
+      "errorTypes": ["vocabulary", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q230201",
+      "chapterId": "c23",
+      "kpId": "k2302",
+      "type": "single",
+      "stem": "By the end of last term, the students ______ more than two hundred new words.",
+      "options": [
+        { "key": "A", "text": "learn" },
+        { "key": "B", "text": "learned" },
+        { "key": "C", "text": "had learned" },
+        { "key": "D", "text": "have learned" }
+      ],
+      "answer": "C",
+      "explanation": "By the end of last term 是过去的时间点，动作在这个时间点之前已经完成，要用过去完成时 had learned。B 项一般过去时只说明过去发生，不能体现「到那时为止已完成」；D 项现在完成时的参照点是现在，与 last term 冲突。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q230202",
+      "chapterId": "c23",
+      "kpId": "k2302",
+      "type": "single",
+      "stem": "Neither the teacher nor the students ______ satisfied with the new timetable.",
+      "options": [
+        { "key": "A", "text": "is" },
+        { "key": "B", "text": "was" },
+        { "key": "C", "text": "are" },
+        { "key": "D", "text": "has been" }
+      ],
+      "answer": "C",
+      "explanation": "neither nor 连接两个主语时按就近原则，靠近谓语的 students 是复数，谓语用 are。A 项 is 和 B 项 was 都按单数处理，违反就近原则；D 项 has been 也是单数形式，同样与 students 不一致。",
+      "difficulty": "easy",
+      "errorTypes": ["agreement", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q230203",
+      "chapterId": "c23",
+      "kpId": "k2302",
+      "type": "single",
+      "stem": "______ from the top of the hill, the small village looks like a beautiful picture.",
+      "options": [
+        { "key": "A", "text": "Seen" },
+        { "key": "B", "text": "Seeing" },
+        { "key": "C", "text": "To see" },
+        { "key": "D", "text": "Having seen" }
+      ],
+      "answer": "A",
+      "explanation": "主句主语 the small village 与 see 是被动关系，村子「被看」，所以用过去分词 Seen 作状语。B 项 Seeing 表示村子主动看，逻辑不通；C 项 To see 表目的，D 项 Having seen 表主动完成，都不符合 village 与 see 的关系。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q230204",
+      "chapterId": "c23",
+      "kpId": "k2302",
+      "type": "single",
+      "stem": "This is the very book ______ I have been looking for these days.",
+      "options": [
+        { "key": "A", "text": "which" },
+        { "key": "B", "text": "that" },
+        { "key": "C", "text": "what" },
+        { "key": "D", "text": "where" }
+      ],
+      "answer": "B",
+      "explanation": "先行词 book 被 the very 修饰时，定语从句的关系代词只能用 that。A 项 which 在 the very 之后一般不用；C 项 what 不能引导定语从句；D 项 where 是关系副词，而 looking for 后面缺的是宾语，不能用 where。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q230205",
+      "chapterId": "c23",
+      "kpId": "k2302",
+      "type": "single",
+      "stem": "Only when you have finished your homework ______ to watch TV.",
+      "options": [
+        { "key": "A", "text": "you will be allowed" },
+        { "key": "B", "text": "will you be allowed" },
+        { "key": "C", "text": "you are allowed" },
+        { "key": "D", "text": "are you allowed" }
+      ],
+      "answer": "B",
+      "explanation": "Only 加状语从句放在句首时，主句要部分倒装，把助动词提到主语前面，所以是 will you be allowed。A、C 两项没有倒装；D 项时态与从句的 have finished 不呼应，主句应当用一般将来时。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q230206",
+      "chapterId": "c23",
+      "kpId": "k2302",
+      "type": "single",
+      "stem": "It is necessary that every student ______ the safety rules of the laboratory.",
+      "options": [
+        { "key": "A", "text": "follows" },
+        { "key": "B", "text": "following" },
+        { "key": "C", "text": "follow" },
+        { "key": "D", "text": "followed" }
+      ],
+      "answer": "C",
+      "explanation": "It is necessary that 后面的主语从句要用虚拟语气，谓语用 should do，should 可以省去，只留动词原形 follow。A 项 follows 是陈述语气；B 项 following 不能单独作谓语；D 项 followed 是过去式，都不符合这个结构。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

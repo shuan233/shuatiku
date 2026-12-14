@@ -1,0 +1,559 @@
+{
+  "chapter": {
+    "id": "c09",
+    "title": "名词、冠词、代词",
+    "subtitle": "小词大考点：名词、冠词与代词",
+    "summary": "本章讲名词、冠词和代词这三类「小词」。名词要分清可数与不可数、记牢复数变化和所有格；冠词要会区分泛指与特指；代词要按句子成分选格，并辨清 another、the other、others 等易混词。这些内容看似简单，却是中国学生失分最集中的地方。",
+    "examNote": "冠词题考 a/an 的读音判断和 the 的特指；代词题考主宾格、反身代词和 another/other/others 的辨析；名词题考不可数名词与不规则复数。",
+    "knowledgePoints": [
+      {
+        "id": "k0901",
+        "title": "名词：可数与不可数、复数变化、所有格",
+        "oneLiner": "判断可数不可数，记牢复数变化与所有格的选用规则。",
+        "content": {
+          "core": [
+            "可数名词可以数，有单数和复数形式；不可数名词不能直接数，没有复数形式，也不能在前面加 a/an。",
+            "常见的不可数名词有 information、advice、furniture、news、homework、bread、money、luggage 等。",
+            "可数名词变复数一般在词尾加 -s；以 s、x、ch、sh、o 结尾加 -es；辅音字母 + y 结尾变 y 为 i 再加 -es。",
+            "不规则复数要单独记，如 child-children、tooth-teeth、foot-feet、mouse-mice、man-men、sheep-sheep。",
+            "不可数名词表示数量时要用量词：a piece of advice、two loaves of bread、a glass of water。",
+            "所有格：有生命的名词或表示时间、距离的名词用 -'s，无生命的名词一般用 of 结构。"
+          ],
+          "structure": [
+            { "pattern": "a/an + 可数名词单数", "note": "泛指一个时，可数名词前要加 a 或 an。" },
+            { "pattern": "数词/量词 + 可数名词复数 / a ... of + 不可数名词", "note": "不可数名词要借助量词表达数量。" },
+            { "pattern": "名词 + 's + 名词", "note": "表示有生命的人或物的所有关系。" },
+            { "pattern": "the + 名词 + of + 名词", "note": "表示无生命事物的所属关系。" }
+          ],
+          "usage": [
+            "谈数量时要先判断名词是可数还是不可数。",
+            "表示所属关系时，根据名词是否有生命来选择 -'s 或 of。",
+            "表示时间、距离、国家等也可用 -'s，如 ten minutes' walk。"
+          ],
+          "changes": [
+            "一般加 -s：books、teachers；以 s/x/ch/sh/o 结尾加 -es：boxes、watches、tomatoes。",
+            "辅音字母 + y 结尾变 y 为 i 加 -es：city-cities；元音字母 + y 直接加 -s：boys。",
+            "以 f/fe 结尾多数变 ves：leaf-leaves、knife-knives；部分直接加 -s：roofs。",
+            "不规则复数：man-men、woman-women、child-children、tooth-teeth、sheep-sheep。",
+            "复数名词的所有格在 s 后加 '：the students' books；不以 s 结尾的复数加 's：children's toys。"
+          ],
+          "pitfalls": [
+            "错：I need some informations. 正确：I need some information. information 是不可数名词。",
+            "错：He gave me a good advice. 正确：He gave me a piece of good advice. advice 不可数，要用量词。",
+            "错：There are three childs in the room. 正确：There are three children in the room. child 的复数是 children。",
+            "错：This is the room's window. 正确：This is the window of the room. 无生命名词一般用 of 结构。",
+            "错：It is ten minutes walk. 正确：It is ten minutes' walk. 表示时间距离的名词也要用所有格。"
+          ],
+          "examples": [
+            { "en": "There is a lot of information about the exam on the website.", "cn": "网站上有很多关于考试的信息。", "note": "information 是不可数名词，用 a lot of 修饰。" },
+            { "en": "The child has lost two teeth, but he is not afraid at all.", "cn": "这个孩子掉了两颗牙，但他一点也不怕。", "note": "tooth 的复数是 teeth。" },
+            { "en": "We bought two loaves of bread and a bottle of milk.", "cn": "我们买了两条面包和一瓶牛奶。", "note": "不可数名词借助量词表达数量。" },
+            { "en": "Lucy and Lily's room is on the second floor.", "cn": "露西和莉莉的房间在二楼。", "note": "两人共用一个房间，只在最后一个名字后加 's。" }
+          ],
+          "contrast": [
+            { "a": "可数名词", "b": "不可数名词", "diff": "可数名词有单复数、可加 a/an；不可数名词没有复数、不加 a/an，数量靠量词表达。" },
+            { "a": "名词 + 's", "b": "of + 名词", "diff": "有生命的名词多用 -'s，无生命的名词多用 of 结构。" },
+            { "a": "Lucy and Lily's room", "b": "Lucy's and Lily's rooms", "diff": "前者表示两人共有一个房间，后者表示各自拥有的房间。" }
+          ]
+        }
+      },
+      {
+        "id": "k0902",
+        "title": "冠词 a / an / the 与零冠词",
+        "oneLiner": "看读音选 a/an，按特指与泛指选 the 或零冠词。",
+        "content": {
+          "core": [
+            "a 用在辅音音素开头的词前，an 用在元音音素开头的词前，看的是读音而不是字母。",
+            "第一次提到某人某物用 a/an，再次提到或双方都知道时用 the。",
+            "the 还用于独一无二的事物、最高级、序数词、乐器名称、江河海洋和姓氏复数前。",
+            "零冠词用于泛指的复数名词和不可数名词，以及三餐、球类、学科、语言、交通工具等固定表达。",
+            "固定搭配要整体记：in the morning、at night、go to school、play the piano、play basketball。"
+          ],
+          "structure": [
+            { "pattern": "a/an + 可数名词单数", "note": "表示泛指「一个」，an 用于元音音素前。" },
+            { "pattern": "the + 名词", "note": "表示特指，或用于独一无二、最高级、序数词等。" },
+            { "pattern": "play + the + 乐器 / play + 球类", "note": "乐器前加 the，球类前不加冠词。" },
+            { "pattern": "at/in + 零冠词 + 三餐、夜晚等", "note": "固定搭配中的冠词要整体记忆。" }
+          ],
+          "usage": [
+            "泛指一个时用 a/an，特指时用 the。",
+            "表示类别时，复数名词或不可数名词前不用冠词。",
+            "固定短语中冠词的有无要按搭配来记。"
+          ],
+          "changes": [
+            "a 与 an 的选择由后面单词的第一个音素决定：an hour、an honest boy、a university、a useful book。",
+            "the 在元音音素前读 /ði/，在辅音音素前读 /ðə/。",
+            "序数词和最高级前一般加 the：the first、the tallest。"
+          ],
+          "pitfalls": [
+            "错：He is a honest man. 正确：He is an honest man. honest 的 h 不发音，以元音音素开头。",
+            "错：This is an useful book. 正确：This is a useful book. useful 以辅音音素 /j/ 开头。",
+            "错：She plays piano very well. 正确：She plays the piano very well. 乐器前要加 the。",
+            "错：I go to the school by the bus every day. 正确：I go to school by bus every day. 固定搭配中不用冠词。",
+            "错：The China is a large country. 正确：China is a large country. 专有名词前一般不加 the。"
+          ],
+          "examples": [
+            { "en": "An old man is sitting under a big tree near the river.", "cn": "一位老人正坐在河边一棵大树下。", "note": "首次提到的老人和大树用 a/an，河是双方都知道的用 the。" },
+            { "en": "The sun rises in the east and sets in the west.", "cn": "太阳从东方升起，在西方落下。", "note": "独一无二的事物和方位词前用 the。" },
+            { "en": "My brother plays the guitar, and I play football.", "cn": "我哥哥弹吉他，我踢足球。", "note": "乐器前加 the，球类前不加。" },
+            { "en": "We have breakfast at seven and then go to school.", "cn": "我们七点吃早饭，然后去上学。", "note": "三餐和 go to school 都不加冠词。" }
+          ],
+          "contrast": [
+            { "a": "a/an", "b": "the", "diff": "a/an 表示泛指的第一个，the 表示双方已知或再次提到的特指。" },
+            { "a": "the + 乐器", "b": "零冠词 + 球类", "diff": "play the piano 要加 the，play basketball 不加冠词。" },
+            { "a": "go to school", "b": "go to the school", "diff": "前者表示去上学（目的），后者表示去学校这个地方。" }
+          ]
+        }
+      },
+      {
+        "id": "k0903",
+        "title": "代词：人称、物主、反身、不定代词",
+        "oneLiner": "按句子成分选代词格，辨清 another、the other、others。",
+        "content": {
+          "core": [
+            "人称代词作主语用主格（I、he、they），作宾语用宾格（me、him、them），介词后面也用宾格。",
+            "物主代词分两种：形容词性物主代词（my、your）后面必须接名词；名词性物主代词（mine、yours）可以单独使用。",
+            "反身代词（myself、yourself、himself）表示主语和宾语是同一个人，也可用于加强语气，但不能单独作主语。",
+            "another 表示「另一个（泛指）」，the other 表示「两者中的另一个」，others 表示「别的（一些）」，the others 表示「剩下的全部」。",
+            "both 表示两者都，either 表示两者中任一个，neither 表示两者都不，none 表示三者或三者以上都不。"
+          ],
+          "structure": [
+            { "pattern": "主语（主格）+ 谓语 + 宾语（宾格）", "note": "代词在句中作什么成分，就用什么格。" },
+            { "pattern": "物主代词 + 名词 / 名词性物主代词单独使用", "note": "my book 等于 mine，前者后接名词，后者不接。" },
+            { "pattern": "主语 + 动词 + 反身代词", "note": "主语和宾语是同一人时用反身代词。" },
+            { "pattern": "one ... the other / some ... others", "note": "两者用 the other，多者用 others。" }
+          ],
+          "usage": [
+            "指代前文提到的人或物时，要根据其在句中的成分选格。",
+            "表示所属关系时，看后面有没有名词，决定用形容词性还是名词性物主代词。",
+            "区分两者的范围和三者的范围，选择 both/either/neither/none。"
+          ],
+          "changes": [
+            "主格：I、you、he、she、it、we、they；宾格：me、you、him、her、it、us、them。",
+            "形容词性物主代词：my、your、his、her、its、our、their；名词性物主代词：mine、yours、his、hers、ours、theirs。",
+            "反身代词：myself、yourself、himself、herself、itself、ourselves、yourselves、themselves。"
+          ],
+          "pitfalls": [
+            "错：Between you and I, the plan is not good. 正确：Between you and me, the plan is not good. 介词后用宾格。",
+            "错：My father and me went fishing. 正确：My father and I went fishing. 主语位置用主格。",
+            "错：This book is my. 正确：This book is mine. 名词性物主代词才能单独使用。",
+            "错：I have two sisters. One is a nurse, another is a teacher. 正确：One is a nurse, the other is a teacher. 两者中的另一个用 the other。",
+            "错：Neither of the three answers is right. 正确：None of the three answers is right. 三者及以上用 none。"
+          ],
+          "examples": [
+            { "en": "My sister and I often help our mother with the housework.", "cn": "我和姐姐经常帮妈妈做家务。", "note": "主语位置用主格 I。" },
+            { "en": "This umbrella is mine, and that one over there is hers.", "cn": "这把伞是我的，那边那把是她的。", "note": "名词性物主代词单独使用。" },
+            { "en": "The little boy can dress himself now.", "cn": "这个小男孩现在会自己穿衣服了。", "note": "主语和宾语是同一人，用反身代词。" },
+            { "en": "Some students like pop music, while others prefer classical music.", "cn": "一些学生喜欢流行音乐，另一些更喜欢古典音乐。", "note": "others 泛指另一些。" }
+          ],
+          "contrast": [
+            { "a": "another", "b": "the other", "diff": "another 泛指另一个，the other 特指两者中的另一个。" },
+            { "a": "others", "b": "the others", "diff": "others 表示另一些（不指全部），the others 表示剩下的全部。" },
+            { "a": "neither", "b": "none", "diff": "neither 用于两者都不，none 用于三者或三者以上都不。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q090101",
+      "chapterId": "c09",
+      "kpId": "k0901",
+      "type": "single",
+      "stem": "There are three ______ in the picture.",
+      "options": [
+        { "key": "A", "text": "child" },
+        { "key": "B", "text": "childs" },
+        { "key": "C", "text": "children" },
+        { "key": "D", "text": "childrens" }
+      ],
+      "answer": "C",
+      "explanation": "three 后面要接可数名词复数，child 的复数是 children，属于不规则变化。A child 是单数，与 three 不一致；B childs 和 D childrens 都是错误形式，children 本身已经是复数，不能再加 -s。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090102",
+      "chapterId": "c09",
+      "kpId": "k0901",
+      "type": "single",
+      "stem": "She gave me some useful ______ about learning English.",
+      "options": [
+        { "key": "A", "text": "advice" },
+        { "key": "B", "text": "advices" },
+        { "key": "C", "text": "an advice" },
+        { "key": "D", "text": "the advices" }
+      ],
+      "answer": "A",
+      "explanation": "advice 是不可数名词，没有复数形式，也不能直接加 a/an，some 后面直接用 advice。B advices 和 D the advices 把它当成了可数名词；C an advice 在不可数名词前加了不定冠词，同样错误。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090103",
+      "chapterId": "c09",
+      "kpId": "k0901",
+      "type": "single",
+      "stem": "We need two ______ of bread for the picnic.",
+      "options": [
+        { "key": "A", "text": "loafs" },
+        { "key": "B", "text": "loaves" },
+        { "key": "C", "text": "loaf" },
+        { "key": "D", "text": "loaves'" }
+      ],
+      "answer": "B",
+      "explanation": "loaf 以 f 结尾，复数把 f 变成 v 再加 -es，即 loaves；two 后面要用复数。A loafs 没有把 f 变成 v；C loaf 是单数，与 two 不一致；D loaves' 是所有格形式，不能表示数量单位。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090104",
+      "chapterId": "c09",
+      "kpId": "k0901",
+      "type": "single",
+      "stem": "This is ______ bedroom. The twin sisters share it.",
+      "options": [
+        { "key": "A", "text": "Lucy and Lily's" },
+        { "key": "B", "text": "Lucy's and Lily's" },
+        { "key": "C", "text": "Lucy and Lily" },
+        { "key": "D", "text": "Lucy's and Lily" }
+      ],
+      "answer": "A",
+      "explanation": "后半句说双胞胎姐妹共用一间卧室，表示两人共同拥有时只在最后一个名字后加 -'s，所以选 Lucy and Lily's。B Lucy's and Lily's 表示两人各自的卧室，与 share it 矛盾；C 和 D 都缺少所有格标记，不能表示所属关系。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "careless"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090105",
+      "chapterId": "c09",
+      "kpId": "k0901",
+      "type": "single",
+      "stem": "It is about ten ______ walk from my home to the station.",
+      "options": [
+        { "key": "A", "text": "minute's" },
+        { "key": "B", "text": "minutes'" },
+        { "key": "C", "text": "minutes" },
+        { "key": "D", "text": "minute" }
+      ],
+      "answer": "B",
+      "explanation": "步行路程用所有格表示「十分钟的」，ten 后面要用复数 minutes，复数名词以 s 结尾时只加 '，所以是 minutes'。A minute's 是单数所有格；C minutes 是普通复数，缺少所有格符号；D minute 是单数形式。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090106",
+      "chapterId": "c09",
+      "kpId": "k0901",
+      "type": "single",
+      "stem": "Last month we had a ______ holiday in Hainan.",
+      "options": [
+        { "key": "A", "text": "five days" },
+        { "key": "B", "text": "five-day" },
+        { "key": "C", "text": "five day's" },
+        { "key": "D", "text": "five-days" }
+      ],
+      "answer": "B",
+      "explanation": "数词 + 名词构成复合形容词修饰 holiday 时，名词用单数并用连字符连接，即 five-day。A five days 不能直接作定语；C five day's 所有格形式错误；D five-days 在复合形容词中名词不能加 -s。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090107",
+      "chapterId": "c09",
+      "kpId": "k0901",
+      "type": "single",
+      "stem": "My ______ both work in the same hospital.",
+      "options": [
+        { "key": "A", "text": "brother-in-laws" },
+        { "key": "B", "text": "brothers-in-law" },
+        { "key": "C", "text": "brother-in-law" },
+        { "key": "D", "text": "brother's-in-law" }
+      ],
+      "answer": "B",
+      "explanation": "复合名词变复数时，把主体名词 brother 变成复数，其余部分不变，所以是 brothers-in-law。A brother-in-laws 把复数加在了词尾；C brother-in-law 是单数，与 both 不一致；D brother's-in-law 是所有格形式，句子需要的是复数名词。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090201",
+      "chapterId": "c09",
+      "kpId": "k0902",
+      "type": "single",
+      "stem": "My father is ______ honest man, and everyone respects him.",
+      "options": [
+        { "key": "A", "text": "a" },
+        { "key": "B", "text": "an" },
+        { "key": "C", "text": "the" },
+        { "key": "D", "text": "/" }
+      ],
+      "answer": "B",
+      "explanation": "honest 的 h 不发音，读音以元音音素开头，所以不定冠词用 an。A a 用于辅音音素开头的词前；C the 表示特指，这里首次提到且是泛指「一个」；D 不填冠词时，单数可数名词 man 前缺少限定词，句子不成立。",
+      "difficulty": "easy",
+      "errorTypes": ["article"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090202",
+      "chapterId": "c09",
+      "kpId": "k0902",
+      "type": "single",
+      "stem": "______ Great Wall is one of the wonders of the world.",
+      "options": [
+        { "key": "A", "text": "A" },
+        { "key": "B", "text": "An" },
+        { "key": "C", "text": "The" },
+        { "key": "D", "text": "Some" }
+      ],
+      "answer": "C",
+      "explanation": "长城是独一无二的事物，前面要用定冠词 the。A a 和 B an 表示泛指一个，长城不是「一个」；D some 用于复数或不可数名词，不能修饰专有名词。",
+      "difficulty": "easy",
+      "errorTypes": ["article"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090203",
+      "chapterId": "c09",
+      "kpId": "k0902",
+      "type": "single",
+      "stem": "He plays ______ piano very well, and he also plays ______ basketball.",
+      "options": [
+        { "key": "A", "text": "the; a" },
+        { "key": "B", "text": "a; the" },
+        { "key": "C", "text": "the; /" },
+        { "key": "D", "text": "/; the" }
+      ],
+      "answer": "C",
+      "explanation": "乐器名称前要加定冠词 the，所以是 play the piano；球类运动前不用冠词，所以是 play basketball，第二空用 / 表示不填。A 和 B 在球类前误加了冠词；D 在乐器前漏掉了 the，又把球类前加了 the，正好相反。",
+      "difficulty": "medium",
+      "errorTypes": ["article"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090204",
+      "chapterId": "c09",
+      "kpId": "k0902",
+      "type": "single",
+      "stem": "The old man usually takes a walk after ______ supper.",
+      "options": [
+        { "key": "A", "text": "a" },
+        { "key": "B", "text": "an" },
+        { "key": "C", "text": "the" },
+        { "key": "D", "text": "/" }
+      ],
+      "answer": "D",
+      "explanation": "三餐名词前一般不加冠词，after supper 表示「晚饭后」，所以填 /，即不填冠词。A a 和 B an 把三餐当成可数的「一顿」；C the 表示特指某一顿，但本句是习惯性表达，不需要冠词。",
+      "difficulty": "medium",
+      "errorTypes": ["article"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090205",
+      "chapterId": "c09",
+      "kpId": "k0902",
+      "type": "single",
+      "stem": "He is ______ tallest boy in our class, and he is also ______ honest student.",
+      "options": [
+        { "key": "A", "text": "a; an" },
+        { "key": "B", "text": "the; a" },
+        { "key": "C", "text": "the; an" },
+        { "key": "D", "text": "a; a" }
+      ],
+      "answer": "C",
+      "explanation": "形容词最高级前要用 the，所以是 the tallest boy；honest 以元音音素开头，用 an，所以是 an honest student。A 和 D 在最高级前用 a，错误；B 第二空用 a，与 honest 的元音音素开头不符。",
+      "difficulty": "medium",
+      "errorTypes": ["article"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090206",
+      "chapterId": "c09",
+      "kpId": "k0902",
+      "type": "single",
+      "stem": "This is ______ useful book for beginners, and it is also ______ unusual one.",
+      "options": [
+        { "key": "A", "text": "a; an" },
+        { "key": "B", "text": "an; a" },
+        { "key": "C", "text": "a; a" },
+        { "key": "D", "text": "an; an" }
+      ],
+      "answer": "A",
+      "explanation": "useful 读音以辅音音素 /j/ 开头，用 a；unusual 读音以元音音素 /ʌ/ 开头，用 an，所以是 a useful book, an unusual one。B 和 D 在 useful 前用了 an；C 第二空在 unusual 前用了 a，这两处都只看字母而没看读音。",
+      "difficulty": "hard",
+      "errorTypes": ["article"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090207",
+      "chapterId": "c09",
+      "kpId": "k0902",
+      "type": "single",
+      "stem": "My grandpa often goes fishing in ______ morning, but he never goes out at ______ night.",
+      "options": [
+        { "key": "A", "text": "the; the" },
+        { "key": "B", "text": "the; /" },
+        { "key": "C", "text": "/; the" },
+        { "key": "D", "text": "a; /" }
+      ],
+      "answer": "B",
+      "explanation": "固定搭配 in the morning 要加 the，at night 不加冠词，所以是 the; /。A 在 at night 前多加了 the；C 在 in the morning 中漏掉了 the；D 在 morning 前用 a，不符合固定搭配。",
+      "difficulty": "hard",
+      "errorTypes": ["article"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090301",
+      "chapterId": "c09",
+      "kpId": "k0903",
+      "type": "single",
+      "stem": "Between you and ______, I don't think the plan will work.",
+      "options": [
+        { "key": "A", "text": "I" },
+        { "key": "B", "text": "me" },
+        { "key": "C", "text": "my" },
+        { "key": "D", "text": "mine" }
+      ],
+      "answer": "B",
+      "explanation": "between 是介词，介词后面要用宾格，所以填 me。A I 是主格，不能作介词宾语，这是中国学生最常见的错误之一；C my 是形容词性物主代词，后面必须接名词；D mine 是名词性物主代词，用在这里语义不通。",
+      "difficulty": "easy",
+      "errorTypes": ["part_of_speech", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090302",
+      "chapterId": "c09",
+      "kpId": "k0903",
+      "type": "single",
+      "stem": "This is not my dictionary. ______ is over there on the desk.",
+      "options": [
+        { "key": "A", "text": "My" },
+        { "key": "B", "text": "Mine" },
+        { "key": "C", "text": "Me" },
+        { "key": "D", "text": "I" }
+      ],
+      "answer": "B",
+      "explanation": "这里需要一个名词性物主代词单独作主语，mine 等于 my dictionary，所以选 Mine。A My 是形容词性物主代词，后面必须接名词；C Me 是宾格，不能作主语；D I 是主格，但不能表示「我的字典」。",
+      "difficulty": "easy",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090303",
+      "chapterId": "c09",
+      "kpId": "k0903",
+      "type": "single",
+      "stem": "The old man often talks to ______ when he is alone.",
+      "options": [
+        { "key": "A", "text": "him" },
+        { "key": "B", "text": "himself" },
+        { "key": "C", "text": "his" },
+        { "key": "D", "text": "he" }
+      ],
+      "answer": "B",
+      "explanation": "句子的主语 the old man 和介词 to 的宾语是同一个人，要用反身代词 himself，表示「自言自语」。A him 指别人，与原句意思不符；C his 是物主代词，不能作介词宾语；D he 是主格，不能放在介词后。",
+      "difficulty": "medium",
+      "errorTypes": ["part_of_speech", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q090304",
+      "chapterId": "c09",
+      "kpId": "k0903",
+      "type": "single",
+      "stem": "I have two brothers. One is a doctor, and ______ is a teacher.",
+      "options": [
+        { "key": "A", "text": "another" },
+        { "key": "B", "text": "other" },
+        { "key": "C", "text": "the other" },
+        { "key": "D", "text": "others" }
+      ],
+      "answer": "C",
+      "explanation": "前面说有两个兄弟，已经提到其中一个，两者中的另一个要用 the other。A another 表示三者以上中泛指的另一个；B other 后面必须接名词；D others 表示「别的（一些）」，不能作单数主语。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090305",
+      "chapterId": "c09",
+      "kpId": "k0903",
+      "type": "single",
+      "stem": "Some students like maths, while ______ prefer English.",
+      "options": [
+        { "key": "A", "text": "other" },
+        { "key": "B", "text": "others" },
+        { "key": "C", "text": "the other" },
+        { "key": "D", "text": "another" }
+      ],
+      "answer": "B",
+      "explanation": "这里泛指「另一些学生」，others 相当于 other students，可以单独作主语，所以选 others。A other 后面必须接名词；C the other 指两者中的另一个，是单数；D another 表示「另外一个」，与 prefer 的复数主语不符。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q090306",
+      "chapterId": "c09",
+      "kpId": "k0903",
+      "type": "single",
+      "stem": "— Which of the two jackets do you want? — ______ is OK. I like both of them.",
+      "options": [
+        { "key": "A", "text": "Both" },
+        { "key": "B", "text": "Either" },
+        { "key": "C", "text": "Neither" },
+        { "key": "D", "text": "All" }
+      ],
+      "answer": "B",
+      "explanation": "两件夹克都喜欢，说明「哪一件都行」，两者中任一个用 either，作主语时谓语用单数 is。A Both 作主语时谓语要用复数 are；C Neither 表示两件都不喜欢，与 I like both 矛盾；D All 用于三者或三者以上。",
+      "difficulty": "hard",
+      "errorTypes": ["agreement", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q090307",
+      "chapterId": "c09",
+      "kpId": "k0903",
+      "type": "single",
+      "stem": "— How many of the students took part in the activity? — ______, because it was raining heavily.",
+      "options": [
+        { "key": "A", "text": "None" },
+        { "key": "B", "text": "Neither" },
+        { "key": "C", "text": "No one" },
+        { "key": "D", "text": "Nothing" }
+      ],
+      "answer": "A",
+      "explanation": "问句用 How many 问数量，答语要用 none，表示「一个也没有」。B Neither 只用于两者都不；C No one 回答 Who 的提问，不用于回答数量；D Nothing 指物，不能指学生。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    }
+  ]
+}

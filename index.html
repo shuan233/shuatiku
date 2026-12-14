@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f6fc" />
+    <meta name="description" content="广东普通专升本英语离线刷题库：语法课程、单选刷题、错题本与间隔复习，断网可用。" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="icon" href="%BASE_URL%icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="%BASE_URL%icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="专升本英语" />
+    <title>广东专升本英语 · 刷题库</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #f5f6fc; }
+      .splash {
+        min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 18px; color: #191a2e; font-family: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      }
+      .splash-mark {
+        width: 58px; height: 58px; border-radius: 16px;
+        background: linear-gradient(135deg, #24234a 0%, #625bff 58%, #8b5cf6 100%); color: #f5f6fc;
+        display: flex; align-items: center; justify-content: center;
+        font-family: Inter, "PingFang SC", system-ui, sans-serif; font-size: 30px; font-weight: 700;
+        box-shadow: 0 12px 28px -14px rgba(98, 91, 255, .9);
+      }
+      .splash-title { font-size: 16px; font-weight: 600; letter-spacing: .02em; }
+      .splash-sub { font-size: 12px; color: #8b8fa8; }
+      .splash-bar { width: 132px; height: 3px; border-radius: 999px; background: #e7e9f5; overflow: hidden; }
+      .splash-bar span {
+        display: block; height: 100%; width: 40%; border-radius: 999px;
+        background: linear-gradient(90deg, #65b9ff, #8b5cf6, #625bff);
+        animation: slide 1.1s ease-in-out infinite;
+      }
+      @keyframes slide { 0% { transform: translateX(-110%); } 100% { transform: translateX(360%); } }
+      @media (prefers-color-scheme: dark) {
+        html, body { background: #0b0d1a; }
+        .splash { color: #f2f3fc; }
+        .splash-sub { color: #7e83a6; }
+        .splash-bar { background: #262b4a; }
+        .splash-bar span { background: linear-gradient(90deg, #7cc8ff, #b79cff, #9a96ff); }
+      }
+      html.dark, html.dark body { background: #0b0d1a; }
+      .dark .splash { color: #f2f3fc; }
+      .dark .splash-sub { color: #7e83a6; }
+      .dark .splash-bar { background: #262b4a; }
+      .dark .splash-bar span { background: linear-gradient(90deg, #7cc8ff, #b79cff, #9a96ff); }
+    </style>
+    <script>
+      try {
+        var stored = localStorage.getItem('gd-english-theme');
+        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="splash">
+        <div class="splash-mark">E</div>
+        <div class="splash-title">广东专升本英语 · 刷题库</div>
+        <div class="splash-bar"><span></span></div>
+        <div class="splash-sub">首次打开正在准备离线课程题库…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main-offline.tsx"></script>
+  </body>
+</html>

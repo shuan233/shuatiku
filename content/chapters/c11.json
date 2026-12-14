@@ -1,0 +1,556 @@
+{
+  "chapter": {
+    "id": "c11",
+    "title": "介词与连词",
+    "subtitle": "介词靠搭配记忆，连词靠结构判断",
+    "summary": "介词考的是搭配记忆：in、on、at 怎么分时间地点，by、with、in 怎么分方式工具。连词考的是结构判断：后面接句子还是接名词短语，哪两个关联词必须成对。本章重点处理 although 与 but 同现、because 与 so 同现这类中式直译错误。",
+    "examNote": "单选题通常安排一道介词搭配题和一道连词逻辑题，选项中会同时出现连接词和介词短语。although 与 but 同现、because 与 so 同现是最常见的错项设置方式。",
+    "knowledgePoints": [
+      {
+        "id": "k1101",
+        "title": "常用介词的意义与固定搭配",
+        "oneLiner": "时间地点看 in、on、at，方式工具看 by、with、in。",
+        "content": {
+          "core": [
+            "时间介词按范围大小分级：in 用于年、月、季节和一天中的时段；on 用于具体某一天或某天的上下午；at 用于具体时刻和 night。",
+            "地点介词按范围分级：in 表示在某个范围内部，on 表示在表面或线上，at 表示在某一个点。",
+            "for 后面接一段时间，since 后面接过去的时间点并常与完成时连用，during 后面接名词表示「在……期间」。",
+            "表示方式工具：by 接交通工具或动名词（by bus、by working hard），with 接具体工具，in 接语言、材料或方式。",
+            "很多形容词和动词有固定的介词搭档，如 be interested in、be good at、depend on、praise sb for sth，只能整组记忆。"
+          ],
+          "structure": [
+            { "pattern": "in + 年 / 月 / 季节；on + 具体日期；at + 时刻", "note": "时间介词的三级划分，判断依据是时间单位的大小。" },
+            { "pattern": "by + 交通工具（名词前不加冠词）", "note": "by bus、by bike、by subway 表示出行方式，不能写成 by a bus。" },
+            { "pattern": "since + 过去时间点 / for + 一段时间", "note": "两者都常与完成时连用，但后面接的内容完全不同。" },
+            { "pattern": "形容词或动词 + 固定介词", "note": "搭配要整组记，如 be strict with sb、succeed in doing sth。" }
+          ],
+          "usage": [
+            "说具体日期、星期、某天的上午下午时用 on。",
+            "说月份、年份、季节和不限定某天的上下午时用 in。",
+            "说明用什么交通工具、什么手段做事时用 by。",
+            "描述持续多久用 for，从过去某一点算起用 since。"
+          ],
+          "changes": [
+            "介词后面接动词时，动词要变成动名词：by reading、instead of crying。",
+            "since 引导的从句常用一般过去时，主句用现在完成时。"
+          ],
+          "pitfalls": [
+            "错：I was born in May 5th. 对：I was born on May 5th. —— 具体到某一天用 on，只有月份才用 in。",
+            "错：He has lived here for 2010. 对：He has lived here since 2010. —— 2010 是时间点，要用 since。",
+            "错：She goes to school by a bike. 对：She goes to school by bike. —— by 表示交通方式时名词前不加冠词。",
+            "错：I am interested on history. 对：I am interested in history. —— 形容词搭配的介词是固定的，不能按中文猜。",
+            "错：He succeeded to pass the exam. 对：He succeeded in passing the exam. —— succeed 后面接 in 加动名词。"
+          ],
+          "examples": [
+            { "en": "The meeting will begin at nine on Monday morning.", "cn": "会议将在周一上午九点开始。", "note": "at 接时刻，on 接具体某天的上午。" },
+            { "en": "She has worked in this hospital since 2018.", "cn": "她从 2018 年起就在这家医院工作。", "note": "since 接过去的时间点，与完成时连用。" },
+            { "en": "We usually go to the park by bus on Sundays.", "cn": "我们通常在周日坐公共汽车去公园。", "note": "by bus 表交通方式，on Sundays 表多次重复的某天。" },
+            { "en": "He opened the box with a small knife.", "cn": "他用一把小刀打开了盒子。", "note": "with 后面接具体的工具。" },
+            { "en": "My grandfather is good at telling stories.", "cn": "我爷爷很会讲故事。", "note": "be good at 后面接名词或动名词。" }
+          ],
+          "contrast": [
+            { "a": "in 2024 / in May", "b": "on May 5th", "diff": "范围较大的时间用 in，具体到某一天用 on。" },
+            { "a": "for three years", "b": "since 2020", "diff": "for 后接时间段，since 后接时间点。" },
+            { "a": "by bus", "b": "with a knife", "diff": "by 接交通方式或抽象手段，with 接具体工具并带冠词。" }
+          ]
+        }
+      },
+      {
+        "id": "k1102",
+        "title": "并列连词与从属连词",
+        "oneLiner": "并列连词连接对等成分，从属连词引导一个从句。",
+        "content": {
+          "core": [
+            "并列连词 and、but、or、so、for 连接两个地位相等的词、短语或句子，前后结构要对称。",
+            "从属连词 because、although、while、if、unless、since 引导从句，从句既可放在主句前面，也可放在后面。",
+            "判断用哪个连接词，先看前后两部分的逻辑关系：并列、转折、选择、因果、让步、条件。",
+            "关联连词必须成对出现：both ... and、either ... or、neither ... nor、not only ... but also，不能和别的词配对。",
+            "so 是并列连词，so that 引导目的或结果状语从句；because 后面接从句，because of 后面接名词或动名词。"
+          ],
+          "structure": [
+            { "pattern": "句子 A + and / but / or / so + 句子 B", "note": "并列连词连接两个完整句子时，前面通常加逗号。" },
+            { "pattern": "从属连词 + 从句, 主句", "note": "从句在前时用逗号与主句隔开；从句在后一般不加逗号。" },
+            { "pattern": "both A and B / either A or B / neither A nor B / not only A but also B", "note": "四组关联连词必须成对使用，A 与 B 的形式要一致。" },
+            { "pattern": "because of / despite / in spite of + 名词或动名词", "note": "这些是介词短语，后面不能接完整的句子。" }
+          ],
+          "usage": [
+            "补充同类信息用 and，转折用 but，选择或否定并列用 or。",
+            "说明原因用 because，让步用 although，同时或对比用 while，条件用 if 或 unless。",
+            "强调两个成分都成立用 both ... and 或 not only ... but also，强调二选一用 either ... or。"
+          ],
+          "changes": [
+            "关联连词连接主语时，谓语的数由离它最近的那个主语决定。",
+            "not only 放在句首时，所在分句要部分倒装：Not only did he sing, but he also danced。"
+          ],
+          "pitfalls": [
+            "错：Although he was tired, but he kept working. 对：Although he was tired, he kept working. —— 一个句子里只能用一种连接手段。",
+            "错：Because it rained, so we stayed at home. 对：Because it rained, we stayed at home. —— because 与 so 不能同时出现。",
+            "错：Despite he was ill, he came. 对：Although he was ill, he came. 或 Despite his illness, he came. —— despite 是介词，后面不能接句子。",
+            "错：He is both a teacher and teaches well. 对：He is both a teacher and a writer. —— 关联词连接的两部分形式必须一致。",
+            "错：I like swimming, my brother likes running. 对：I like swimming, but my brother likes running. —— 逗号不能连接两个句子，必须补连词。"
+          ],
+          "examples": [
+            { "en": "She was tired, but she finished the report on time.", "cn": "她很累，但还是按时完成了报告。", "note": "but 连接两个对等的分句。" },
+            { "en": "Although it was raining, the children played outside.", "cn": "虽然在下雨，孩子们还是在外面玩。", "note": "although 引导让步状语从句，后面不再加 but。" },
+            { "en": "You can either walk there or take the No. 5 bus.", "cn": "你可以走过去，也可以坐 5 路公共汽车。", "note": "either ... or 连接两个动词短语，形式对称。" },
+            { "en": "Because of the heavy traffic, we arrived late.", "cn": "因为交通拥堵，我们迟到了。", "note": "because of 后面接名词短语。" },
+            { "en": "My mother was cooking while I was doing my homework.", "cn": "我在做作业的时候，妈妈在做饭。", "note": "while 表示两个动作同时进行。" }
+          ],
+          "contrast": [
+            { "a": "because + 从句", "b": "because of + 名词", "diff": "前者后面接完整的句子，后者只接名词或动名词。" },
+            { "a": "although + 从句", "b": "despite / in spite of + 名词", "diff": "意思相近，但词性不同，后面接的内容也不同。" },
+            { "a": "so（并列连词）", "b": "so that（从属连词）", "diff": "so 连接两个句子，so that 引导目的或结果从句。" }
+          ]
+        }
+      },
+      {
+        "id": "k1103",
+        "title": "连词易错点：although/but 不能连用",
+        "oneLiner": "中文成对出现的关联词，英语里往往只能留一个。",
+        "content": {
+          "core": [
+            "英语里 although / though 与 but 不能同时出现，because 与 so 也不能同时出现，一个句子只用一个连接手段。",
+            "中文「虽然……但是……」「因为……所以……」是成对使用的，逐字直译成英语就会出现重复连接。",
+            "关联连词必须成对：not only ... but also、either ... or、neither ... nor、both ... and，前后搭档不能更换。",
+            "关联连词连接的两个成分形式要对称：名词配名词，形容词配形容词，动词配动词。",
+            "either ... or、neither ... nor、not only ... but also 连接主语时，谓语与最近的那个主语保持一致。"
+          ],
+          "structure": [
+            { "pattern": "Although + 从句, 主句", "note": "让步从句在前时不加 but，主句直接用陈述句。" },
+            { "pattern": "Because + 从句, 主句", "note": "原因从句在前时不加 so，主句直接说结果。" },
+            { "pattern": "not only A but also B / either A or B / neither A nor B", "note": "A 与 B 必须是同类成分，配对词不能更换。" }
+          ],
+          "usage": [
+            "表达让步时只用 although 或 but 中的一个，看是用从句形式还是并列句形式。",
+            "表达因果时只用 because 或 so 中的一个，不能同时标原因和结果。",
+            "说明两项都成立、二选一或两项都不成立时，分别用 not only ... but also、either ... or、neither ... nor。"
+          ],
+          "changes": [
+            "not only 放在句首时，后面分句要部分倒装：Not only does he sing well, but he also dances well。",
+            "关联连词连接主语时，谓语的数按就近原则变化。"
+          ],
+          "pitfalls": [
+            "错：Though he is young, but he knows a lot. 对：Though he is young, he knows a lot. —— though 与 but 不能连用。",
+            "错：Because he was ill, so he didn't come. 对：Because he was ill, he didn't come. —— because 与 so 不能连用。",
+            "错：He is not only a teacher and a writer. 对：He is not only a teacher but also a writer. —— not only 必须与 but also 配对。",
+            "错：Neither he or his sister is at home. 对：Neither he nor his sister is at home. —— neither 与 nor 配对，不能换成 or。",
+            "错：He not only speaks English but also French. 对：He speaks not only English but also French. —— 关联词连接的成分结构要一致。"
+          ],
+          "examples": [
+            { "en": "Although the task was hard, they finished it in two days.", "cn": "虽然任务很难，他们还是在两天内完成了。", "note": "although 从句后直接接主句，没有 but。" },
+            { "en": "Because the bus was late, we missed the first class.", "cn": "因为公共汽车晚点，我们错过了第一节课。", "note": "because 从句后直接说结果，没有 so。" },
+            { "en": "She is not only a good singer but also a fine dancer.", "cn": "她不仅歌唱得好，舞也跳得好。", "note": "not only ... but also 连接两个名词短语，形式对称。" },
+            { "en": "Either you or your brother has to clean the room today.", "cn": "今天要么你，要么你弟弟得打扫房间。", "note": "either ... or 连接主语时谓语与最近的主语一致。" },
+            { "en": "Neither the students nor the teacher was told about the change.", "cn": "学生和老师都没有被告知这项变动。", "note": "neither ... nor 用就近原则，谓语与 teacher 一致。" }
+          ],
+          "contrast": [
+            { "a": "although（从属连词）", "b": "but（并列连词）", "diff": "都能表转折，但一个引导从句、一个连接并列句，同一句中只能留一个。" },
+            { "a": "because（从属连词）", "b": "so（并列连词）", "diff": "前者引出原因，后者引出结果，不能同时出现。" },
+            { "a": "either ... or", "b": "neither ... nor", "diff": "前者表示两者中任选其一，后者表示两者都不。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q110101",
+      "chapterId": "c11",
+      "kpId": "k1101",
+      "type": "single",
+      "stem": "My birthday is ______ May 5th, and we always have a small party that day.",
+      "options": [
+        { "key": "A", "text": "in" },
+        { "key": "B", "text": "on" },
+        { "key": "C", "text": "at" },
+        { "key": "D", "text": "for" }
+      ],
+      "answer": "B",
+      "explanation": "时间具体到某一天（5 月 5 日）要用介词 on。A in 用于月份、年份、季节等较大的时间范围，如 in May；C at 用于具体时刻；D for 后面接一段时间的长度，三个都不能表示「在某一天」。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110102",
+      "chapterId": "c11",
+      "kpId": "k1101",
+      "type": "single",
+      "stem": "The library opens ______ nine o'clock every morning.",
+      "options": [
+        { "key": "A", "text": "in" },
+        { "key": "B", "text": "on" },
+        { "key": "C", "text": "at" },
+        { "key": "D", "text": "for" }
+      ],
+      "answer": "C",
+      "explanation": "具体时刻前面用 at，nine o'clock 是明确的时间点，所以选 at。A in 用于年、月、季节等时间段；B on 用于具体某一天；D for 后面接持续时间，都不能表示「在九点」这个点。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110103",
+      "chapterId": "c11",
+      "kpId": "k1101",
+      "type": "single",
+      "stem": "She has worked in this company ______ she left college.",
+      "options": [
+        { "key": "A", "text": "for" },
+        { "key": "B", "text": "since" },
+        { "key": "C", "text": "from" },
+        { "key": "D", "text": "during" }
+      ],
+      "answer": "B",
+      "explanation": "后面 she left college 是一个过去的时间点，主句用现在完成时表示「从那时起一直到现在」，要用 since。A for 后面接一段时间，如 for five years；C from 常与 to 搭配表示起止；D during 后面接名词短语，不能接句子。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110104",
+      "chapterId": "c11",
+      "kpId": "k1101",
+      "type": "single",
+      "stem": "A: “How do you usually go to work?” B: “I go to work ______ bike, because it is faster than the bus.”",
+      "options": [
+        { "key": "A", "text": "with" },
+        { "key": "B", "text": "on" },
+        { "key": "C", "text": "in" },
+        { "key": "D", "text": "by" }
+      ],
+      "answer": "D",
+      "explanation": "表示交通方式用 by 加交通工具，名词前不加冠词，所以是 by bike。A with 后面接具体工具，而且需要冠词；B on 后面接交通工具时要加冠词，如 on the bus；C in 用于语言、材料或时间段，都不能构成出行方式。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "vocabulary"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q110105",
+      "chapterId": "c11",
+      "kpId": "k1101",
+      "type": "single",
+      "stem": "Our English teacher is very strict ______ us, but she is also friendly after class.",
+      "options": [
+        { "key": "A", "text": "to" },
+        { "key": "B", "text": "for" },
+        { "key": "C", "text": "with" },
+        { "key": "D", "text": "on" }
+      ],
+      "answer": "C",
+      "explanation": "be strict with sb 是固定搭配，表示「对某人要求严格」，所以选 with。选项 A 的 to、B 的 for、D 的 on 与 strict 搭配都不是英语的固定说法，介词必须跟着形容词一起整体记忆，不能按中文意思猜。",
+      "difficulty": "medium",
+      "errorTypes": ["vocabulary", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110106",
+      "chapterId": "c11",
+      "kpId": "k1101",
+      "type": "single",
+      "stem": "The accident happened ______ a cold winter morning, when few people were on the road.",
+      "options": [
+        { "key": "A", "text": "in" },
+        { "key": "B", "text": "on" },
+        { "key": "C", "text": "at" },
+        { "key": "D", "text": "by" }
+      ],
+      "answer": "B",
+      "explanation": "morning 前面通常用 in，但一旦有限定语（a cold winter morning，指具体的某一个早晨），就要改用 on。A in 只用于泛指的上下午；C at 用于 night 或具体时刻；D by 表示「在……之前」，与句意不符。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110107",
+      "chapterId": "c11",
+      "kpId": "k1101",
+      "type": "single",
+      "stem": "He finally succeeded ______ passing the driving test at his second attempt.",
+      "options": [
+        { "key": "A", "text": "on" },
+        { "key": "B", "text": "at" },
+        { "key": "C", "text": "with" },
+        { "key": "D", "text": "in" }
+      ],
+      "answer": "D",
+      "explanation": "succeed in doing sth 是固定搭配，in 后面接动名词，表示「成功做成某事」。选项 A 的 on、B 的 at、C 的 with 与 succeed 搭配都不是英语的固定说法；at 常见于 be good at、be surprised at 这类形容词搭配中。",
+      "difficulty": "hard",
+      "errorTypes": ["vocabulary", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110201",
+      "chapterId": "c11",
+      "kpId": "k1102",
+      "type": "single",
+      "stem": "A: “Would you like tea ______ coffee?” B: “Coffee, please. I never drink tea.”",
+      "options": [
+        { "key": "A", "text": "and" },
+        { "key": "B", "text": "or" },
+        { "key": "C", "text": "but" },
+        { "key": "D", "text": "so" }
+      ],
+      "answer": "B",
+      "explanation": "向对方提供两个选项让其挑选时用 or，构成选择疑问句。A and 表示两者都要，与 B 只选咖啡的回答矛盾；C but 表转折，D so 表结果，都不能连接两个并列的选择项。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q110202",
+      "chapterId": "c11",
+      "kpId": "k1102",
+      "type": "single",
+      "stem": "He is ______ a good teacher ______ a warm friend, and all the students like him.",
+      "options": [
+        { "key": "A", "text": "both; and" },
+        { "key": "B", "text": "both; or" },
+        { "key": "C", "text": "either; and" },
+        { "key": "D", "text": "not only; or" }
+      ],
+      "answer": "A",
+      "explanation": "both ... and 表示「既是……又是……」，两个身份都成立，符合后面「所有学生都喜欢他」的语境。B 把 both 与 or 配对，C 把 either 与 and 配对，D 把 not only 与 or 配对，都是关联词被拆开。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q110203",
+      "chapterId": "c11",
+      "kpId": "k1102",
+      "type": "single",
+      "stem": "______ he was very tired, he finished the report on time.",
+      "options": [
+        { "key": "A", "text": "Despite" },
+        { "key": "B", "text": "In spite of" },
+        { "key": "C", "text": "Although" },
+        { "key": "D", "text": "Because of" }
+      ],
+      "answer": "C",
+      "explanation": "空格后面 he was very tired 是一个完整的句子，只有从属连词 although 才能引导从句并表示让步关系。A、B、D 都是介词或介词短语，后面只能接名词、代词或动名词，不能接主谓结构完整的句子。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110204",
+      "chapterId": "c11",
+      "kpId": "k1102",
+      "type": "single",
+      "stem": "My father was reading a newspaper ______ my mother was cooking in the kitchen.",
+      "options": [
+        { "key": "A", "text": "while" },
+        { "key": "B", "text": "until" },
+        { "key": "C", "text": "because" },
+        { "key": "D", "text": "so" }
+      ],
+      "answer": "A",
+      "explanation": "两个动作同时进行，用 while 引导时间状语从句，表示「在……的同时」。B until 表示「直到」，句子需要有终点含义；C because 表原因，读报纸与做饭之间没有因果关系；D so 表结果，同样不合逻辑。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110205",
+      "chapterId": "c11",
+      "kpId": "k1102",
+      "type": "single",
+      "stem": "It was raining hard, ______ we decided to take a taxi home instead of walking.",
+      "options": [
+        { "key": "A", "text": "so" },
+        { "key": "B", "text": "because" },
+        { "key": "C", "text": "although" },
+        { "key": "D", "text": "unless" }
+      ],
+      "answer": "A",
+      "explanation": "前一分句是原因，后一分句是结果，用并列连词 so 连接，表示「所以」。B because 后面应当引原因而不是结果；C although 表让步，与句意相反；D unless 表条件，本句并没有条件关系。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110206",
+      "chapterId": "c11",
+      "kpId": "k1102",
+      "type": "single",
+      "stem": "The little girl can ______ sing English songs ______ dance to them.",
+      "options": [
+        { "key": "A", "text": "both; or" },
+        { "key": "B", "text": "either; and" },
+        { "key": "C", "text": "neither; or" },
+        { "key": "D", "text": "not only; but also" }
+      ],
+      "answer": "D",
+      "explanation": "not only ... but also 表示「不仅……而且……」，两个动作都成立，结构也完整。A 把 both 与 or 搭配，B 把 either 与 and 搭配，C 把 neither 与 or 搭配，四组关联连词各有固定搭档，拆开配错就是语法错误。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q110207",
+      "chapterId": "c11",
+      "kpId": "k1102",
+      "type": "single",
+      "stem": "______ the bad weather, the football match went on as planned.",
+      "options": [
+        { "key": "A", "text": "Despite" },
+        { "key": "B", "text": "Although" },
+        { "key": "C", "text": "Because" },
+        { "key": "D", "text": "Since" }
+      ],
+      "answer": "A",
+      "explanation": "空格后面 the bad weather 是名词短语，要用介词 despite 表示让步。B although、C because、D since 都是连词，后面必须接主谓结构完整的句子；本句只给了名词短语，所以三个连词都用不上。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110301",
+      "chapterId": "c11",
+      "kpId": "k1103",
+      "type": "single",
+      "stem": "______ he is only ten years old, he can cook very well.",
+      "options": [
+        { "key": "A", "text": "But" },
+        { "key": "B", "text": "Although" },
+        { "key": "C", "text": "And" },
+        { "key": "D", "text": "So" }
+      ],
+      "answer": "B",
+      "explanation": "前半句是让步，意为「虽然他只有十岁」，要用从属连词 although 引导从句，后面直接接主句。A But 是并列连词，不能这样引出从句，否则后面的半句就没有主句可依附；C And、D So 分别表并列和结果，与句意不符。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110302",
+      "chapterId": "c11",
+      "kpId": "k1103",
+      "type": "single",
+      "stem": "______ it was raining hard, we stayed at home all day.",
+      "options": [
+        { "key": "A", "text": "Because" },
+        { "key": "B", "text": "Because of" },
+        { "key": "C", "text": "Because so" },
+        { "key": "D", "text": "So" }
+      ],
+      "answer": "A",
+      "explanation": "空格后面 it was raining hard 是完整的句子，要用 because 引导原因状语从句。B because of 是介词短语，只能接名词或动名词；C 把 because 与 so 叠用，英语一个句子只能用一个连接手段；D so 表结果，不能放在句首引出原因。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110303",
+      "chapterId": "c11",
+      "kpId": "k1103",
+      "type": "single",
+      "stem": "下列句子中，关联词使用完全正确的是 ______",
+      "options": [
+        { "key": "A", "text": "He is both a poet or a painter." },
+        { "key": "B", "text": "He is either a poet and a painter." },
+        { "key": "C", "text": "He is not only a poet but also a painter." },
+        { "key": "D", "text": "He is not only a poet and a painter." }
+      ],
+      "answer": "C",
+      "explanation": "not only 必须与 but also 配对，C 是唯一配对正确的句子。A 把 both 与 or 搭配，B 把 either 与 and 搭配，D 把 not only 与 and 搭配，都是关联词被打乱配对，属于典型的中式搭配错误。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q110304",
+      "chapterId": "c11",
+      "kpId": "k1103",
+      "type": "single",
+      "stem": "She not only sings well but also ______ beautifully.",
+      "options": [
+        { "key": "A", "text": "dance" },
+        { "key": "B", "text": "dancing" },
+        { "key": "C", "text": "to dance" },
+        { "key": "D", "text": "dances" }
+      ],
+      "answer": "D",
+      "explanation": "not only ... but also 连接两个对等的谓语，前面是 sings well（第三人称单数），后面也要用第三人称单数形式 dances。A dance 与主语 she 不一致；B dancing 是现在分词，不能单独作谓语；C to dance 是不定式，也不能与 sings 并列。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q110305",
+      "chapterId": "c11",
+      "kpId": "k1103",
+      "type": "single",
+      "stem": "A: “Why didn't you come to the party last night?” B: “______ I had to finish my report.”",
+      "options": [
+        { "key": "A", "text": "Although" },
+        { "key": "B", "text": "Because of" },
+        { "key": "C", "text": "Because" },
+        { "key": "D", "text": "So" }
+      ],
+      "answer": "C",
+      "explanation": "B 在回答「为什么」，后面 I had to finish my report 是完整的句子，要用 because 引导原因从句。A although 表让步，与问答逻辑相反；B because of 是介词短语，后面不能接句子；D so 表结果，不能用来回答 why 的提问。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q110306",
+      "chapterId": "c11",
+      "kpId": "k1103",
+      "type": "single",
+      "stem": "下列句子中，没有连词使用错误的是 ______",
+      "options": [
+        { "key": "A", "text": "Because it was raining hard, so we stayed at home." },
+        { "key": "B", "text": "Although it was raining hard, but we stayed at home." },
+        { "key": "C", "text": "Though it was raining hard, so we stayed at home." },
+        { "key": "D", "text": "Because it was raining hard, we stayed at home." }
+      ],
+      "answer": "D",
+      "explanation": "英语里一个句子只能用一个连接手段，D 只用了 because，结构正确。A 把 because 与 so 连用，B 把 although 与 but 连用，两者都是中英直译造成的重复连接；C 把 though 与 so 混搭，让步与因果的逻辑也相互矛盾。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q110307",
+      "chapterId": "c11",
+      "kpId": "k1103",
+      "type": "single",
+      "stem": "You can ______ tell him the truth now ______ wait until he asks you, but you must do one of them.",
+      "options": [
+        { "key": "A", "text": "neither; nor" },
+        { "key": "B", "text": "both; and" },
+        { "key": "C", "text": "either; or" },
+        { "key": "D", "text": "not only; but also" }
+      ],
+      "answer": "C",
+      "explanation": "两个动作是二选一的关系，用 either ... or 连接，而且句末 but you must do one of them 明确要求只做其中一个。A neither ... nor 表示两个都不做，与「必须做一个」矛盾；B、D 都表示两个都做，同样与语境冲突。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

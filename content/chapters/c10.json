@@ -1,0 +1,565 @@
+{
+  "chapter": {
+    "id": "c10",
+    "title": "形容词、副词与比较级",
+    "subtitle": "形容词与副词的分工，比较结构的固定搭配",
+    "summary": "本章先解决形容词和副词的分工：什么时候用 good，什么时候用 well。再把比较级和最高级的构成规则讲清，最后集中练习程度修饰、倍数表达和 the more ... the more 三类结构。这些考点在单选题里几乎每年出现，是最稳定的得分板块。",
+    "examNote": "单选的常见设置是：系动词后接形容词、-ed 与 -ing 形容词互换、much 修饰比较级、as ... as 中间用原级。改错题喜欢把比较级写成 more + -er 的双重形式。",
+    "knowledgePoints": [
+      {
+        "id": "k1001",
+        "title": "形容词与副词的位置和功能",
+        "oneLiner": "形容词管名词和系动词，副词管动词、形容词和整句。",
+        "content": {
+          "core": [
+            "形容词修饰名词时放在名词前作定语，放在系动词（be、look、feel、taste、sound、smell、become、get）后面作表语，说明主语的状态。",
+            "副词主要修饰实义动词、形容词或另一个副词；修饰动词时位置较灵活，可以放在动词前、动词后或句末。",
+            "-ly 是副词的常见标志，但 hard 本身既是形容词也是副词（努力地），hardly 的意思却是「几乎不」，两者不是同一个词。",
+            "good 是形容词，well 是副词；well 只在表示「身体好」时才作形容词。",
+            "-ed 形容词说明「人感到……」，-ing 形容词说明「事物令人……」，主语是人还是物决定用哪一个。",
+            "形容词修饰 something、anything、nothing、everything 等不定代词时必须后置，构成 something strange 这样的语序。"
+          ],
+          "structure": [
+            { "pattern": "主语 + 系动词 + 形容词", "note": "be、look、feel、sound、taste、smell、become、get、turn 后面的词说明主语的状态，要用形容词。" },
+            { "pattern": "主语 + 实义动词 + 副词", "note": "动作是怎么做的要用副词；此时动词是实义动词，不是系动词。" },
+            { "pattern": "something / anything / nothing + 形容词", "note": "形容词修饰不定代词时必须放在其后，不能前置。" },
+            { "pattern": "观点 + 大小 + 年龄 + 颜色 + 材料 + 名词", "note": "多个形容词同时作定语时的基本排列顺序，如 a lovely small old wooden desk。" }
+          ],
+          "usage": [
+            "描述人或事物的性质、状态时，用形容词作定语或表语。",
+            "说明动作的方式、程度、频率时用副词，如 run quickly、very cold、quite often。",
+            "表达感受时先判断主体：人感到用 -ed 形式，事物令人用 -ing 形式。"
+          ],
+          "changes": [
+            "多数形容词加 -ly 变副词：quick → quickly，careful → carefully。",
+            "以辅音字母加 y 结尾的形容词，变 y 为 i 再加 -ly：happy → happily，easy → easily。",
+            "以 -le 结尾的形容词，去 e 加 -y：simple → simply。",
+            "hard、fast、early、late、high 形副同形，不能加 -ly。",
+            "good 的副词形式是 well，不是 goodly；deep 的副词通常仍是 deep。"
+          ],
+          "pitfalls": [
+            "错：The soup smells well. 对：The soup smells good. —— 系动词 smell 后面接形容词说明味道，well 是副词，不能作表语。",
+            "错：He worked hardly all night. 对：He worked hard all night. —— hardly 是「几乎不」，与「努力地」意思相反，是形近词陷阱。",
+            "错：I am interesting in music. 对：I am interested in music. —— 人「感兴趣」用 -ed 形式，-ing 表示「令人感兴趣的」。",
+            "错：She sang beautiful. 对：She sang beautifully. —— 修饰实义动词 sing 必须用副词。",
+            "错：Strange something happened. 对：Something strange happened. —— 形容词修饰不定代词要后置，前置就错了。"
+          ],
+          "examples": [
+            { "en": "The children looked happy when they opened the presents.", "cn": "孩子们打开礼物时看起来很开心。", "note": "look 是系动词，后面接形容词 happy。" },
+            { "en": "She explained the rule clearly to the new students.", "cn": "她向新生清楚地解释了这条规则。", "note": "clearly 修饰实义动词 explained。" },
+            { "en": "The long journey made everyone tired.", "cn": "漫长的旅程让每个人都累了。", "note": "tired 说明人的感受，用 -ed 形式。" },
+            { "en": "It was a surprisingly difficult question for the beginners.", "cn": "对初学者来说这是一道出奇地难的题。", "note": "surprisingly 修饰形容词 difficult。" },
+            { "en": "Everything interesting in the shop was too expensive for him.", "cn": "店里所有有意思的东西对他来说都太贵了。", "note": "形容词修饰 everything 时放在它后面。" }
+          ],
+          "contrast": [
+            { "a": "look 作系动词 + 形容词", "b": "look at 作实义动词 + 副词", "diff": "look 后直接跟形容词表示「看起来」，带 at 时是「看」的动作，要用副词修饰。" },
+            { "a": "-ed 形容词（interested）", "b": "-ing 形容词（interesting）", "diff": "前者说明「人感到」，后者说明「事物令人」，判断依据是感受的主体。" },
+            { "a": "hard（努力地）", "b": "hardly（几乎不）", "diff": "形式只差 -ly，意思却相反，是最高频的形近词陷阱。" }
+          ]
+        }
+      },
+      {
+        "id": "k1002",
+        "title": "比较级与最高级的构成",
+        "oneLiner": "单音节加 -er/-est，多音节用 more/most，比较对象要同类。",
+        "content": {
+          "core": [
+            "两者比较用比较级，三者及以上比较用最高级；比较级常与 than 连用，最高级前要加 the 并给出比较范围。",
+            "单音节和部分双音节形容词加 -er/-est；三个音节以上或多数双音节词用 more/most，一个词里不能同时出现两种标记。",
+            "不规则变化必须单独记：good/well → better → best，bad → worse → worst，many/much → more → most，little → less → least，far → farther/further。",
+            "比较的对象必须一致：the population of Shanghai 只能和 that of Nanjing 相比，用 that / those 替代重复的名词。",
+            "最高级常见两种结构：the + 最高级 + 名词 + in/of 范围，以及 one of the + 最高级 + 复数名词。"
+          ],
+          "structure": [
+            { "pattern": "A + 比较级 + than + B", "note": "两者相比的固定位置，than 后面接被比较的对象。" },
+            { "pattern": "the + 最高级 + 名词 + in / of + 范围", "note": "三者以上比较，in 后接地名或团体，of 后接同类对象。" },
+            { "pattern": "one of the + 最高级 + 复数名词", "note": "「最……的之一」，后面的名词必须用复数。" },
+            { "pattern": "A + be + 比较级 + than + that / those of + B", "note": "比较对象是同类事物时，用 that 替代单数名词、those 替代复数名词。" }
+          ],
+          "usage": [
+            "两者之间比较差异、句中出现 than 或 of the two 时用比较级。",
+            "在三者或更多对象中排第一时用最高级，句中出现 in、of、among 等范围词。",
+            "写作中用 one of the most ... 表达「最……之一」，比绝对的最高级更稳妥。"
+          ],
+          "changes": [
+            "一般形容词直接加 -er/-est：tall → taller → tallest。",
+            "以 e 结尾的形容词去 e 加 -er/-est：large → larger → largest。",
+            "重读闭音节形容词双写末尾辅音字母再加：big → bigger → biggest，hot → hotter → hottest。",
+            "辅音字母加 y 结尾，变 y 为 i 再加 -er/-est：heavy → heavier → heaviest。",
+            "三个音节及以上用 more/most：difficult → more difficult → most difficult。"
+          ],
+          "pitfalls": [
+            "错：more easier。对：easier。 —— 比较级只能有一种标记，more 与 -er 不能叠加。",
+            "错：The population of Shanghai is larger than Nanjing. 对：The population of Shanghai is larger than that of Nanjing. —— 人口不能和城市比，比较对象要同类。",
+            "错：He is the tallest of the two boys. 对：He is the taller of the two boys. —— 两者比较用比较级，不用最高级。",
+            "错：This is most interesting book I have read. 对：This is the most interesting book I have read. —— 最高级前必须加 the。",
+            "错：There are less students than last year. 对：There are fewer students than last year. —— 可数名词复数用 fewer，不可数名词才用 less。"
+          ],
+          "examples": [
+            { "en": "This road is wider and safer than the old one.", "cn": "这条路比那条老路更宽也更安全。", "note": "两者比较，用比较级加 than。" },
+            { "en": "Of all the seasons, I like autumn best.", "cn": "在所有季节中，我最喜欢秋天。", "note": "of all 给出三者以上的范围，用最高级。" },
+            { "en": "The Yangtze is one of the longest rivers in the world.", "cn": "长江是世界上最长的河流之一。", "note": "one of the 加最高级，rivers 用复数。" },
+            { "en": "Her handwriting is much neater than mine.", "cn": "她的字比我的整洁得多。", "note": "mine 等于 my handwriting，比较对象一致。" },
+            { "en": "This winter is colder than last winter.", "cn": "今年冬天比去年冬天冷。", "note": "两个冬天相比，用比较级 colder。" }
+          ],
+          "contrast": [
+            { "a": "比较级 + than", "b": "最高级 + in / of 范围", "diff": "两者相比用比较级，三者以上在范围内排第一用最高级。" },
+            { "a": "fewer + 可数名词复数", "b": "less + 不可数名词", "diff": "都表示「更少」，但所修饰的名词可数与否不同。" },
+            { "a": "that of", "b": "those of", "diff": "替代前面出现的单数名词用 that，替代复数名词用 those。" }
+          ]
+        }
+      },
+      {
+        "id": "k1003",
+        "title": "比较结构：as...as、than、the more...the more",
+        "oneLiner": "as ... as 用原级，than 用比较级，程度词只修饰比较级。",
+        "content": {
+          "core": [
+            "as + 形容词或副词原级 + as 表示「和……一样」，否定式 not as ... as 表示「不如……」。",
+            "比较级前可以用 much、far、even、a little、a lot、still 修饰程度，不能用 very、too、so。",
+            "倍数表达有两种完整结构：「倍数 + as + 原级 + as」和「倍数 + 比较级 + than」，两种不能混用。",
+            "the + 比较级 ..., the + 比较级 ... 表示「越……越……」，两个分句都要有 the 和比较级。",
+            "比较级 + and + 比较级 表示「越来越……」：单音节用 -er and -er，多音节用 more and more + 原级。",
+            "than 前后结构要平衡：前面是 to do，后面也用 to do；前面是句子，后面也用句子。"
+          ],
+          "structure": [
+            { "pattern": "A + be + as + 形容词原级 + as + B", "note": "两者程度相同，中间必须是原级，不能换成比较级。" },
+            { "pattern": "A + be + not as / so + 原级 + as + B", "note": "表示「A 不如 B」，可与 less ... than 互换。" },
+            { "pattern": "much / far / even + 比较级 + than", "note": "用来说明差距的大小，much 一类词只能放在比较级前。" },
+            { "pattern": "The + 比较级 + 主语 + 谓语, the + 比较级 + 主语 + 谓语", "note": "「越……越……」结构，两个分句都用比较级，从句常用一般现在时。" }
+          ],
+          "usage": [
+            "说明两个人或物在某方面程度相同时用 as ... as。",
+            "要强调差距很大或很小时，在比较级前加 much、far、a little、even。",
+            "表达倍数、递增趋势、正比关系时，分别用倍数结构、-er and -er、the more ... the more。"
+          ],
+          "changes": [
+            "as ... as 中间一律用原级：as tall as，不能写成 as taller as。",
+            "the more ... the more 结构中两个比较级必须同时出现，缺一不可。",
+            "more and more 后面接原级形容词，不能再接比较级形式。"
+          ],
+          "pitfalls": [
+            "错：He runs as faster as his brother. 对：He runs as fast as his brother. —— as ... as 中间只能用原级。",
+            "错：This box is very heavier than that one. 对：This box is much heavier than that one. —— very 不能修饰比较级，程度用 much。",
+            "错：Our school is three times as bigger as theirs. 对：Our school is three times as big as theirs. —— 倍数结构中间用原级。",
+            "错：The more you read, you will learn more. 对：The more you read, the more you will learn. —— 两个分句都要用 the 加比较级。",
+            "错：It is getting more and more colder. 对：It is getting colder and colder. —— more and more 与 -er 不能叠加。"
+          ],
+          "examples": [
+            { "en": "This question is not as difficult as it looks.", "cn": "这道题没有看上去那么难。", "note": "not as ... as 表示「不如」。" },
+            { "en": "The train runs much faster than the bus.", "cn": "火车比公共汽车快得多。", "note": "much 修饰比较级 faster。" },
+            { "en": "The more carefully you listen, the more you will remember.", "cn": "你听得越仔细，记住的就越多。", "note": "the more ... the more 结构，前后都用比较级。" },
+            { "en": "Our new playground is twice as large as the old one.", "cn": "我们的新操场是旧操场的两倍大。", "note": "倍数加 as 加原级加 as。" },
+            { "en": "The city is becoming more and more crowded.", "cn": "这座城市变得越来越拥挤。", "note": "多音节词用 more and more 加原级。" }
+          ],
+          "contrast": [
+            { "a": "as ... as（原级）", "b": "than（比较级）", "diff": "表示程度相同用 as ... as 加原级，表示一方超过另一方用比较级加 than。" },
+            { "a": "much + 比较级", "b": "very + 原级", "diff": "much 修饰比较级，very 修饰原级，两者不能互换位置。" },
+            { "a": "倍数 + as + 原级 + as", "b": "倍数 + 比较级 + than", "diff": "两种倍数结构各自完整，前后嵌套混用就是错的。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q100101",
+      "chapterId": "c10",
+      "kpId": "k1001",
+      "type": "single",
+      "stem": "The flowers in the garden smell ______ , especially after the rain.",
+      "options": [
+        { "key": "A", "text": "sweetness" },
+        { "key": "B", "text": "sweetly" },
+        { "key": "C", "text": "sweeten" },
+        { "key": "D", "text": "sweet" }
+      ],
+      "answer": "D",
+      "explanation": "smell 在这里是系动词「闻起来」，后面要接形容词说明主语的状态，所以填 sweet。A sweetness 是名词，不能作表语；B sweetly 是副词，只能修饰实义动词；C sweeten 是动词，也不能放在系动词之后。",
+      "difficulty": "easy",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100102",
+      "chapterId": "c10",
+      "kpId": "k1001",
+      "type": "single",
+      "stem": "She worked ______ on the project and finished it two days ahead of time.",
+      "options": [
+        { "key": "A", "text": "hardly" },
+        { "key": "B", "text": "hard" },
+        { "key": "C", "text": "hardness" },
+        { "key": "D", "text": "hardy" }
+      ],
+      "answer": "B",
+      "explanation": "work hard 表示「努力工作」，hard 本身既可作形容词也可作副词，修饰 worked 时不需要加 -ly。A hardly 是「几乎不」，与后面「提前两天完成」矛盾；C hardness 是名词；D hardy 是形容词「耐寒的」，都不能修饰动词。",
+      "difficulty": "easy",
+      "errorTypes": ["part_of_speech", "vocabulary"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100103",
+      "chapterId": "c10",
+      "kpId": "k1001",
+      "type": "single",
+      "stem": "A: “The kettle is boiling.” B: “Please pour the water ______ into the cup.”",
+      "options": [
+        { "key": "A", "text": "careful" },
+        { "key": "B", "text": "care" },
+        { "key": "C", "text": "carefully" },
+        { "key": "D", "text": "carefulness" }
+      ],
+      "answer": "C",
+      "explanation": "空格修饰动词 pour，说明「小心地倒」，要用副词 carefully。A careful 是形容词，只能修饰名词或作表语；B care 可作名词或动词；D carefulness 是名词，三者都不能作状语修饰动作。",
+      "difficulty": "medium",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q100104",
+      "chapterId": "c10",
+      "kpId": "k1001",
+      "type": "single",
+      "stem": "I have ______ to tell you before the meeting starts.",
+      "options": [
+        { "key": "A", "text": "something important" },
+        { "key": "B", "text": "important something" },
+        { "key": "C", "text": "something importantly" },
+        { "key": "D", "text": "importantly something" }
+      ],
+      "answer": "A",
+      "explanation": "形容词修饰 something、anything、nothing 等不定代词时必须放在它的后面，所以是 something important。B 把形容词放到不定代词前面，语序错误；C 用了副词 importantly，副词不能作定语；D 的位置和词性都不对。",
+      "difficulty": "medium",
+      "errorTypes": ["part_of_speech", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q100105",
+      "chapterId": "c10",
+      "kpId": "k1001",
+      "type": "single",
+      "stem": "He looked ______ at the broken window and said nothing.",
+      "options": [
+        { "key": "A", "text": "angrily" },
+        { "key": "B", "text": "angry" },
+        { "key": "C", "text": "anger" },
+        { "key": "D", "text": "angered" }
+      ],
+      "answer": "A",
+      "explanation": "look 后面有介词 at，说明它是实义动词「看」，修饰这个动作要用副词 angrily。B angry 是形容词，只用于 look 作系动词「看起来」的句型；C anger 是名词；D angered 是过去分词，都不能修饰 looked at 这个动作。",
+      "difficulty": "medium",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100106",
+      "chapterId": "c10",
+      "kpId": "k1001",
+      "type": "single",
+      "stem": "The students were ______ by the ______ news that the trip had been cancelled.",
+      "options": [
+        { "key": "A", "text": "disappointing; disappointed" },
+        { "key": "B", "text": "disappointed; disappointing" },
+        { "key": "C", "text": "disappointed; disappointed" },
+        { "key": "D", "text": "disappointing; disappointing" }
+      ],
+      "answer": "B",
+      "explanation": "学生是「感到失望」的一方，用 -ed 形容词 disappointed；news 是「令人失望的」，用 -ing 形容词 disappointing，所以两处依次是 disappointed 和 disappointing，选 B。A 把两者对调了；C 两个都是 -ed，消息不会「感到」失望；D 两个都是 -ing，学生不是令人失望的那一方。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q100107",
+      "chapterId": "c10",
+      "kpId": "k1001",
+      "type": "single",
+      "stem": "The medicine tastes ______ , but it works ______ on my headache.",
+      "options": [
+        { "key": "A", "text": "bitterly; good" },
+        { "key": "B", "text": "bitter; good" },
+        { "key": "C", "text": "bitterly; well" },
+        { "key": "D", "text": "bitter; well" }
+      ],
+      "answer": "D",
+      "explanation": "taste 是系动词，后面接形容词 bitter 说明药的味道；work 是实义动词「起作用」，修饰它要用副词 well，所以两处依次是 bitter 和 well。A、C 用了副词 bitterly，不能作表语；B 的 good 是形容词，不能修饰 works。",
+      "difficulty": "hard",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q100201",
+      "chapterId": "c10",
+      "kpId": "k1002",
+      "type": "single",
+      "stem": "This box is ______ than that one, so it can hold more books.",
+      "options": [
+        { "key": "A", "text": "heavier" },
+        { "key": "B", "text": "heavy" },
+        { "key": "C", "text": "heaviest" },
+        { "key": "D", "text": "more heavy" }
+      ],
+      "answer": "A",
+      "explanation": "句中有 than，说明是两者比较，要用比较级；heavy 以「辅音字母加 y」结尾，变 y 为 i 再加 -er，所以是 heavier。B heavy 是原级，不能与 than 连用；C 是最高级，用于三者以上；D more heavy 是双音节词误用 more 的典型错误。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100202",
+      "chapterId": "c10",
+      "kpId": "k1002",
+      "type": "single",
+      "stem": "This is ______ lesson in the book, so we will spend two weeks on it.",
+      "options": [
+        { "key": "A", "text": "difficult" },
+        { "key": "B", "text": "more difficult" },
+        { "key": "C", "text": "the most difficult" },
+        { "key": "D", "text": "much difficult" }
+      ],
+      "answer": "C",
+      "explanation": "in the book 给出了整本书内的比较范围，三者以上要用最高级，而且最高级前必须加 the，所以是 the most difficult。A 是原级，缺少比较范围；B 是比较级，必须有 than 才能用；D 的 much 只能修饰比较级，不能修饰原级形容词。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "article"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100203",
+      "chapterId": "c10",
+      "kpId": "k1002",
+      "type": "single",
+      "stem": "I am afraid the situation is getting ______ instead of better.",
+      "options": [
+        { "key": "A", "text": "bad" },
+        { "key": "B", "text": "worse" },
+        { "key": "C", "text": "worst" },
+        { "key": "D", "text": "badly" }
+      ],
+      "answer": "B",
+      "explanation": "instead of better 说明空格处要和 better 形成对比，bad 的比较级是不规则的 worse，所以选 worse。A bad 是原级，不能与 better 对应；C worst 是最高级，句子没有给出比较范围；D badly 是副词，不能作 get 的表语。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100204",
+      "chapterId": "c10",
+      "kpId": "k1002",
+      "type": "single",
+      "stem": "The population of Shanghai is larger than ______ of Nanjing.",
+      "options": [
+        { "key": "A", "text": "it" },
+        { "key": "B", "text": "this" },
+        { "key": "C", "text": "that" },
+        { "key": "D", "text": "those" }
+      ],
+      "answer": "C",
+      "explanation": "比较的对象必须一致：前面比的是人口，后面要用 that 代替 the population，构成 that of Nanjing。A it 指代不明，不能构成同类比较；B this 是近指代词，与句子指代关系不符；D those 代替复数名词，而 population 是单数。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100205",
+      "chapterId": "c10",
+      "kpId": "k1002",
+      "type": "single",
+      "stem": "There are two ways to the airport; the ______ one takes about an hour.",
+      "options": [
+        { "key": "A", "text": "short" },
+        { "key": "B", "text": "shorter" },
+        { "key": "C", "text": "shortest" },
+        { "key": "D", "text": "more short" }
+      ],
+      "answer": "B",
+      "explanation": "two ways 说明只在两条路线之间比较，两者相比用比较级 shorter，表示「较短的那一条」。A short 是原级，无法表示两者中的比较；C shortest 用于三者以上；D more short 是错误形式，单音节形容词的比较级直接加 -er。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q100206",
+      "chapterId": "c10",
+      "kpId": "k1002",
+      "type": "single",
+      "stem": "This is ______ film I have ever seen in the cinema.",
+      "options": [
+        { "key": "A", "text": "a best" },
+        { "key": "B", "text": "best" },
+        { "key": "C", "text": "the best" },
+        { "key": "D", "text": "the better" }
+      ],
+      "answer": "C",
+      "explanation": "I have ever seen 表示「到目前为止看过的全部影片中」，是三者以上的范围，要用最高级，而且最高级前必须加 the，所以是 the best。A 用不定冠词修饰最高级；B 缺少定冠词；D 的 the better 是比较级，句中并没有 than 与之呼应。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "article"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100207",
+      "chapterId": "c10",
+      "kpId": "k1002",
+      "type": "single",
+      "stem": "The doctor advised me to eat ______ meat and ______ vegetables than before.",
+      "options": [
+        { "key": "A", "text": "fewer; more" },
+        { "key": "B", "text": "less; much" },
+        { "key": "C", "text": "little; many" },
+        { "key": "D", "text": "less; more" }
+      ],
+      "answer": "D",
+      "explanation": "meat 是不可数名词，比较级用 less；vegetables 是可数名词复数，表示「更多」用 more，所以是 less ... more。A 用 fewer 修饰不可数名词 meat，搭配错误；B 后一个空用了 much，不能和 than 构成比较；C 两个都是原级，与 than 冲突。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "vocabulary"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q100301",
+      "chapterId": "c10",
+      "kpId": "k1003",
+      "type": "single",
+      "stem": "This novel is not as ______ as the one I read last month.",
+      "options": [
+        { "key": "A", "text": "interesting" },
+        { "key": "B", "text": "more interesting" },
+        { "key": "C", "text": "most interesting" },
+        { "key": "D", "text": "much interesting" }
+      ],
+      "answer": "A",
+      "explanation": "as ... as 结构中间必须用形容词或副词的原级，所以是 not as interesting as。B 是比较级，C 是最高级，都不能放在 as ... as 之间；D 的 much 只能修饰比较级，不能修饰原级形容词。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100302",
+      "chapterId": "c10",
+      "kpId": "k1003",
+      "type": "single",
+      "stem": "The final exam was ______ easier than I had expected.",
+      "options": [
+        { "key": "A", "text": "very" },
+        { "key": "B", "text": "much" },
+        { "key": "C", "text": "more" },
+        { "key": "D", "text": "so" }
+      ],
+      "answer": "B",
+      "explanation": "比较级 easier 前面表示程度要用 much、far、even 一类词，所以选 much。A very 只能修饰原级形容词或副词，不能修饰比较级；C more 与 -er 重复，构成双重比较级；D so 同样不能修饰比较级，只能说 so easy。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100303",
+      "chapterId": "c10",
+      "kpId": "k1003",
+      "type": "single",
+      "stem": "Please run as ______ as you can, or we will miss the train.",
+      "options": [
+        { "key": "A", "text": "quick" },
+        { "key": "B", "text": "quicker" },
+        { "key": "C", "text": "quickly" },
+        { "key": "D", "text": "more quickly" }
+      ],
+      "answer": "C",
+      "explanation": "空格修饰动词 run，要用副词，而 as ... as 中间必须用原级，所以是 as quickly as you can。A quick 是形容词，不能修饰 run；B quicker 是比较级，不能用于 as ... as；D more quickly 也是比较级形式，同样不符合结构。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100304",
+      "chapterId": "c10",
+      "kpId": "k1003",
+      "type": "single",
+      "stem": "Our new library is ______ the old one, and it can hold 800 readers at a time.",
+      "options": [
+        { "key": "A", "text": "three times as big as" },
+        { "key": "B", "text": "as three times big as" },
+        { "key": "C", "text": "three times bigger as" },
+        { "key": "D", "text": "bigger three times than" }
+      ],
+      "answer": "A",
+      "explanation": "倍数表达的标准结构是「倍数 + as + 原级 + as」，所以是 three times as big as。B 把倍数放到了 as 后面，语序错误；C 用了 bigger，后面却跟 as，比较级应该接 than；D 的倍数位置和连接词都错了。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q100305",
+      "chapterId": "c10",
+      "kpId": "k1003",
+      "type": "single",
+      "stem": "______ you practise, ______ progress you will make.",
+      "options": [
+        { "key": "A", "text": "More; greater" },
+        { "key": "B", "text": "The more; the great" },
+        { "key": "C", "text": "The much; the more" },
+        { "key": "D", "text": "The more; the greater" }
+      ],
+      "answer": "D",
+      "explanation": "「越……越……」的固定结构是 the 加比较级在前一分句，the 加比较级在后一分句，两个分句都要有 the 和比较级，progress 这里是不可数名词，用 greater，所以选 the more ... the greater。A 两个 the 都缺；B 的 great 是原级；C 把 much 当成比较级。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q100306",
+      "chapterId": "c10",
+      "kpId": "k1003",
+      "type": "single",
+      "stem": "With the development of the city, the traffic is becoming ______ .",
+      "options": [
+        { "key": "A", "text": "more and more heavy" },
+        { "key": "B", "text": "heavier and heavier" },
+        { "key": "C", "text": "more heavier and heavier" },
+        { "key": "D", "text": "more and more heavier" }
+      ],
+      "answer": "B",
+      "explanation": "「越来越……」用「比较级 + and + 比较级」；heavy 是以 y 结尾的双音节词，比较级是 heavier，所以是 heavier and heavier。A 给这类词套用了 more and more 加原级的形式；C、D 都同时用了 more 和 -er，属于双重比较级。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q100307",
+      "chapterId": "c10",
+      "kpId": "k1003",
+      "type": "single",
+      "stem": "Nothing is ______ than a friend who helps you when you are in trouble.",
+      "options": [
+        { "key": "A", "text": "most valuable" },
+        { "key": "B", "text": "as valuable" },
+        { "key": "C", "text": "more valuable" },
+        { "key": "D", "text": "the most valuable" }
+      ],
+      "answer": "C",
+      "explanation": "句中有 than，说明是两者相比，要用比较级 more valuable；nothing 虽然含否定意义，比较级结构并不改变。A、D 都是最高级，不能和 than 连用；B 的 as valuable 后面必须再接一个 as，本句结构不完整。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

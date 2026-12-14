@@ -1,0 +1,973 @@
+{
+  "chapter": {
+    "id": "c13",
+    "title": "动词不定式",
+    "subtitle": "to do 的句子成分与特殊结构",
+    "summary": "本章讲动词不定式 to do 的用法：它可以作主语、宾语、表语、定语和状语，也能在 make、see 等动词后不带 to。掌握 It is + adj + to do、疑问词 + to do 等高频结构，就能应对单选题里大部分非谓语题。",
+    "examNote": "广东专升本单选题常考 it 作形式主语、疑问词 + to do、不定式作定语，以及使役动词和感官动词后不带 to 的结构。",
+    "knowledgePoints": [
+      {
+        "id": "k1301",
+        "title": "不定式作主语、宾语、表语",
+        "oneLiner": "不定式可作主语、宾语和表语，it 常作形式主语占位。",
+        "content": {
+          "core": [
+            "不定式 to do 具有名词性质，可以在句中作主语、宾语和表语，to 后面必须接动词原形。",
+            "不定式作主语时，常用 it 作形式主语，把真正的主语放到句末，构成 It is + adj + (for sb) + to do。",
+            "want、hope、decide、plan、agree、refuse、learn 等动词后接不定式作宾语，不能接动名词。",
+            "be to do 作表语，表示按计划、安排或注定要做的事，如 The president is to visit our school。",
+            "疑问词 what、how、where、when 后可接不定式，构成「疑问词 + to do」，在句中作主语、宾语或表语。",
+            "不定式作表语时说明主语的内容，主语常是 dream、job、wish、plan 这类抽象名词。"
+          ],
+          "structure": [
+            {
+              "pattern": "It is + adj + (for sb) + to do sth",
+              "note": "不定式太长时，用 it 占主语位置，真正的主语放到句子后面"
+            },
+            {
+              "pattern": "主语 + 动词 want/hope/decide/plan/agree + to do",
+              "note": "这些动词后面只能接不定式，不能接 doing"
+            },
+            {
+              "pattern": "主语 + be + to do",
+              "note": "作表语，表示按计划、安排或注定要做的事"
+            },
+            {
+              "pattern": "疑问词 what/how/where/when + to do",
+              "note": "相当于一个名词短语，可作主语、宾语或表语"
+            }
+          ],
+          "usage": [
+            "表达「做某事是……的」这类评价时，用 It is + adj + to do。",
+            "表示想要、决定、计划、同意做某事时，用动词 + to do。",
+            "回答「该做什么、怎么做」时，用疑问词 + to do 构成简洁的名词短语。"
+          ],
+          "changes": [
+            "不定式没有人称和数的变化，但可以带自己的宾语和状语，如 to learn English well。",
+            "否定形式在 to 前加 not，如 not to smoke。",
+            "完成式 to have done 表示不定式的动作发生在谓语动词之前。"
+          ],
+          "pitfalls": [
+            "错：I hope you to come. 正确：I hope that you will come. hope 不能接「人 + to do」，只能接 that 从句或 hope to do。",
+            "错：It is difficult to learn English for me. 正确：It is difficult for me to learn English. for me 要放在 to do 之前。",
+            "错：He decided going abroad. 正确：He decided to go abroad. decide 后接不定式，不接动名词。",
+            "错：I don't know how should I do it. 正确：I don't know how to do it. 疑问词后接不定式，不用疑问句语序。"
+          ],
+          "examples": [
+            {
+              "en": "It is not easy for beginners to pronounce these words correctly.",
+              "cn": "对初学者来说，把这些单词读准并不容易。",
+              "note": "it 是形式主语，真正的主语是 to pronounce 这个不定式短语。"
+            },
+            {
+              "en": "She decided to take the exam again next year.",
+              "cn": "她决定明年再考一次。",
+              "note": "decide 后接不定式作宾语。"
+            },
+            {
+              "en": "My dream is to become a primary school teacher.",
+              "cn": "我的梦想是当一名小学老师。",
+              "note": "不定式作表语，说明主语 dream 的内容。"
+            },
+            {
+              "en": "The students are learning how to use the dictionary.",
+              "cn": "学生们正在学怎样使用词典。",
+              "note": "how to use 是疑问词 + 不定式，作 learning 的宾语。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "It is kind of you to help me.",
+              "b": "It is important for you to help me.",
+              "diff": "of 用于 kind、nice 这类描述人的品质的形容词，for 用于 important、hard 这类描述事情本身性质的形容词。"
+            },
+            {
+              "a": "He wants to go.",
+              "b": "He enjoys going.",
+              "diff": "want 后接不定式，enjoy 后接动名词，动词的固定搭配不同。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k1302",
+        "title": "不定式作定语、状语",
+        "oneLiner": "不定式作定语要后置，作状语可表目的、结果和原因。",
+        "content": {
+          "core": [
+            "不定式作定语时放在被修饰的名词后面，表示将要发生的动作，如 the first to come、something to eat。",
+            "不定式作定语时，如果动词是不及物动词，后面要保留相应的介词，如 a room to live in。",
+            "have something to do、have nothing to do 表示有或没有事情可做，是「名词 + 不定式」作定语的常见结构。",
+            "不定式作目的状语，表示「为了做某事」，可以放在句首或句末，也可以用 in order to、so as to。",
+            "不定式作结果状语，常与 only、never 连用，表示出乎意料的结果，如 only to find。",
+            "不定式作原因状语，多用在形容词后面，说明产生某种情绪的原因，如 I'm glad to see you。"
+          ],
+          "structure": [
+            {
+              "pattern": "名词 + to do（+ 介词）",
+              "note": "定语后置；被修饰的名词就是不定式的宾语，介词不能丢"
+            },
+            {
+              "pattern": "to do / in order to do / so as to do, 主句",
+              "note": "目的状语；so as to 一般不放在句首"
+            },
+            {
+              "pattern": "only to do",
+              "note": "表示出乎意料的结果，常与 only 连用"
+            },
+            {
+              "pattern": "主语 + be + adj + to do",
+              "note": "原因状语，形容词多是 glad、sorry、happy 这类情绪词"
+            }
+          ],
+          "usage": [
+            "名词前需要说明「要做的动作」时，用不定式后置作定语。",
+            "表达目的时用 to do 或 in order to do，否定目的用 in order not to do。",
+            "表示情绪的原因或出乎意料的结果时，用不定式。"
+          ],
+          "changes": [
+            "不定式作定语表示将来；若动作已经发生，常改用现在分词或定语从句。",
+            "目的状语的否定式把 not 放在 to 前面，如 in order not to be late。",
+            "结果状语常用 only to do、never to do 这类搭配。"
+          ],
+          "pitfalls": [
+            "错：I have a lot of homework to do it. 正确：I have a lot of homework to do. 被修饰的名词就是不定式的宾语，不能再加 it。",
+            "错：He is looking for a house to live. 正确：He is looking for a house to live in. live 是不及物动词，介词 in 必须保留。",
+            "错：She opened the box, only finding it empty. 正确：She opened the box, only to find it empty. only + 不定式表示出乎意料的结果，不用分词。",
+            "错：He is always the first one arriving at the office. 正确：He is always the first one to arrive at the office. 序数词 first 后常用不定式作定语。"
+          ],
+          "examples": [
+            {
+              "en": "She was the first student to answer the teacher's question.",
+              "cn": "她是第一个回答老师问题的学生。",
+              "note": "序数词 first 后用不定式作后置定语。"
+            },
+            {
+              "en": "I need something to write with.",
+              "cn": "我需要一件写字用的东西。",
+              "note": "write 后要保留介词 with，something 是 with 的宾语。"
+            },
+            {
+              "en": "He hurried to the station, only to find the train had left.",
+              "cn": "他赶到车站，结果发现火车已经开走了。",
+              "note": "only to find 表示出乎意料的结果。"
+            },
+            {
+              "en": "We are glad to hear the good news.",
+              "cn": "听到这个好消息我们很高兴。",
+              "note": "不定式说明高兴的原因。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "He stopped to drink some water.",
+              "b": "He stopped drinking some water.",
+              "diff": "stop to do 是停下来去做另一件事，作目的状语；stop doing 是停止正在做的事，作宾语。"
+            },
+            {
+              "a": "something to eat",
+              "b": "something eating",
+              "diff": "不定式作定语表示「要吃的东西」，eating 不能表达这个意思。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k1303",
+        "title": "不带 to 的不定式与省略",
+        "oneLiner": "make、see 等动词后的不定式不带 to，变被动时要还原。",
+        "content": {
+          "core": [
+            "使役动词 make、let、have 后接「宾语 + 动词原形」，不带 to，表示让某人做某事。",
+            "感官动词 see、hear、watch、notice、feel 后接「宾语 + do」，表示看到或听到动作的完整过程；接 doing 则强调动作正在进行。",
+            "why not + 动词原形表示建议，why not do 相当于 why don't you do。",
+            "had better、would rather、would sooner 后接动词原形；had better not do 表示「最好不要」。",
+            "这些结构变成被动语态时，make、see、hear 后的 to 要还原，如 be made to do。",
+            "两个不定式由 and 或 or 连接时，第二个 to 常不再重复，如 decide to sit down and rest。"
+          ],
+          "structure": [
+            {
+              "pattern": "make / let / have + sb + do sth",
+              "note": "使役动词后不带 to"
+            },
+            {
+              "pattern": "see / hear / watch / notice + sb + do sth",
+              "note": "看到动作全过程用原形；看到动作正在进行用 doing"
+            },
+            {
+              "pattern": "Why not + 动词原形?",
+              "note": "提出建议"
+            },
+            {
+              "pattern": "had better (not) / would rather + 动词原形",
+              "note": "固定搭配后一律用动词原形"
+            }
+          ],
+          "usage": [
+            "表示「让某人做某事」时，用 make、let、have。",
+            "描述亲眼看到或亲耳听到某个动作时，用感官动词 + 宾语 + 原形或 doing。",
+            "提建议时用 Why not do、had better do、would rather do。"
+          ],
+          "changes": [
+            "使役动词和感官动词的句子变为被动时，原来不带 to 的不定式要加回 to，如 He was made to work late。",
+            "否定形式在动词原形前加 not，如 had better not go。",
+            "感官动词后用 doing 表示动作正在进行，用 do 表示动作全过程。"
+          ],
+          "pitfalls": [
+            "错：My mother made me to clean my room. 正确：My mother made me clean my room. 使役动词后不带 to。",
+            "错：I saw him to cross the street. 正确：I saw him cross the street. 感官动词后接原形或 doing，不加 to。",
+            "错：You had better to see a doctor. 正确：You had better see a doctor. had better 后接动词原形。",
+            "错：He was made work all night. 正确：He was made to work all night. 变成被动后 to 要还原。",
+            "错：Why not going out for a walk? 正确：Why not go out for a walk? why not 后接动词原形。"
+          ],
+          "examples": [
+            {
+              "en": "The teacher made us read the passage aloud twice.",
+              "cn": "老师让我们把课文大声读了两遍。"
+            },
+            {
+              "en": "I heard someone knock at the door just now.",
+              "cn": "我刚才听到有人敲门。",
+              "note": "用原形表示听到了敲门的完整过程。"
+            },
+            {
+              "en": "You had better take an umbrella with you.",
+              "cn": "你最好带把伞。"
+            },
+            {
+              "en": "Why not ask your teacher for help?",
+              "cn": "为什么不向老师求助呢？"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "I saw him cross the road.",
+              "b": "I saw him crossing the road.",
+              "diff": "原形强调看见整个动作过程，doing 强调看见动作正在进行。"
+            },
+            {
+              "a": "make sb do sth",
+              "b": "ask sb to do sth",
+              "diff": "使役动词 make 后不带 to，普通动词 ask 后必须带 to。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q130101",
+      "chapterId": "c13",
+      "kpId": "k1301",
+      "type": "single",
+      "stem": "It is important ______ the safety rules before the experiment.",
+      "options": [
+        {
+          "key": "A",
+          "text": "reading"
+        },
+        {
+          "key": "B",
+          "text": "read"
+        },
+        {
+          "key": "C",
+          "text": "to read"
+        },
+        {
+          "key": "D",
+          "text": "reads"
+        }
+      ],
+      "answer": "C",
+      "explanation": "It is + 形容词 + to do 是形式主语结构，it 只是占位，真正的主语是后面的不定式，所以填 to read。A 的动名词不能跟在 it is important 后面作真正主语；B、D 把不定式写成动词原形或第三人称单数，都不能作主语。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130102",
+      "chapterId": "c13",
+      "kpId": "k1301",
+      "type": "single",
+      "stem": "They decided ______ the meeting until next Monday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to put off"
+        },
+        {
+          "key": "B",
+          "text": "putting off"
+        },
+        {
+          "key": "C",
+          "text": "put off"
+        },
+        {
+          "key": "D",
+          "text": "to putting off"
+        }
+      ],
+      "answer": "A",
+      "explanation": "decide 后接不定式作宾语，表示决定去做某事，所以用 to put off。B 把 decide 当成 enjoy 一类接动名词的动词，是常见混淆；C 缺少 to，两个动词直接相连不符合英语句子结构；D 在 to 后面又加 -ing，形式错误。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130103",
+      "chapterId": "c13",
+      "kpId": "k1301",
+      "type": "single",
+      "stem": "I don't know ______ next, so I need your advice.",
+      "options": [
+        {
+          "key": "A",
+          "text": "what should I do"
+        },
+        {
+          "key": "B",
+          "text": "what doing"
+        },
+        {
+          "key": "C",
+          "text": "to do what"
+        },
+        {
+          "key": "D",
+          "text": "what to do"
+        }
+      ],
+      "answer": "D",
+      "explanation": "疑问词 what 后接不定式 to do，构成 what to do，在句中作 know 的宾语，语序是「疑问词 + to do」。A 用了疑问句语序 should I do，这个结构要用陈述语序；B 缺少 to；C 把疑问词放到 to do 后面，语序颠倒。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "sentence_structure",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130104",
+      "chapterId": "c13",
+      "kpId": "k1301",
+      "type": "single",
+      "stem": "下列哪一句的表语使用正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "The first thing is make a study plan."
+        },
+        {
+          "key": "B",
+          "text": "The first thing is to make a study plan."
+        },
+        {
+          "key": "C",
+          "text": "The first thing is to making a study plan."
+        },
+        {
+          "key": "D",
+          "text": "The first thing is made a study plan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "不定式可以作表语，说明主语 the first thing 的内容，结构是「主语 + be + to do」，因此 B 正确。A 在 is 后直接接动词原形，缺少 to；C 在 to 后又加 -ing，不定式形式错误；D 用过去分词 made，与主语搭配后句意不通。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "sentence_structure",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q130105",
+      "chapterId": "c13",
+      "kpId": "k1301",
+      "type": "single",
+      "stem": "It is necessary for us ______ a plan before we start.",
+      "options": [
+        {
+          "key": "A",
+          "text": "making"
+        },
+        {
+          "key": "B",
+          "text": "make"
+        },
+        {
+          "key": "C",
+          "text": "to make"
+        },
+        {
+          "key": "D",
+          "text": "made"
+        }
+      ],
+      "answer": "C",
+      "explanation": "It is + 形容词 + for sb + to do 是形式主语结构，for us 说明不定式的逻辑主语，空格处用 to make。A 在 for us 后接动名词不能构成这个句式；B 缺少 to；D 用过去分词，既不能作真正主语，也与主动含义不符。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130106",
+      "chapterId": "c13",
+      "kpId": "k1301",
+      "type": "single",
+      "stem": "It was careless ______ him to leave the door unlocked.",
+      "options": [
+        {
+          "key": "A",
+          "text": "of"
+        },
+        {
+          "key": "B",
+          "text": "for"
+        },
+        {
+          "key": "C",
+          "text": "to"
+        },
+        {
+          "key": "D",
+          "text": "with"
+        }
+      ],
+      "answer": "A",
+      "explanation": "careless 是描述人的品质的形容词，这类形容词后用 of sb to do，表示「某人做某事真是粗心」，所以选 of。B 的 for 用于 important、necessary 这类描述事情本身性质的形容词；C、D 与这个句式不搭配。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130107",
+      "chapterId": "c13",
+      "kpId": "k1301",
+      "type": "single",
+      "stem": "The sports meeting ______ next Friday if it doesn't rain.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is to be taken place"
+        },
+        {
+          "key": "B",
+          "text": "is to take place"
+        },
+        {
+          "key": "C",
+          "text": "is to hold"
+        },
+        {
+          "key": "D",
+          "text": "is taken place to"
+        }
+      ],
+      "answer": "B",
+      "explanation": "be to do 表示按计划、安排将要发生的事，next Friday 说明是将来安排；take place 是不及物动词短语，没有被动语态，所以用 is to take place。A 错在把不及物短语变成被动；C 的会议不能自己 hold；D 结构混乱。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130201",
+      "chapterId": "c13",
+      "kpId": "k1302",
+      "type": "single",
+      "stem": "I'm hungry. Is there anything ______ in the fridge?",
+      "options": [
+        {
+          "key": "A",
+          "text": "eating"
+        },
+        {
+          "key": "B",
+          "text": "to eat"
+        },
+        {
+          "key": "C",
+          "text": "eat"
+        },
+        {
+          "key": "D",
+          "text": "to eating"
+        }
+      ],
+      "answer": "B",
+      "explanation": "不定式作定语修饰 anything 时要后置，anything to eat 表示「可以吃的东西」。A 的 eating 作定语表示「正在吃东西的」，不能修饰 anything 表示食物；C 缺少 to；D 在 to 后加 -ing，形式错误。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130202",
+      "chapterId": "c13",
+      "kpId": "k1302",
+      "type": "single",
+      "stem": "She went to the library ______ some books on history.",
+      "options": [
+        {
+          "key": "A",
+          "text": "borrowing"
+        },
+        {
+          "key": "B",
+          "text": "borrow"
+        },
+        {
+          "key": "C",
+          "text": "borrowed"
+        },
+        {
+          "key": "D",
+          "text": "to borrow"
+        }
+      ],
+      "answer": "D",
+      "explanation": "to borrow 在句中作目的状语，说明她去图书馆的目的。A 用现在分词不能表示目的；B 的动词原形不能直接跟在主句后作状语；C 的过去分词与主语 she 构成被动关系，句意不通。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130203",
+      "chapterId": "c13",
+      "kpId": "k1302",
+      "type": "single",
+      "stem": "下面哪一句的定语使用正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is always the first to arrive at the office in the morning."
+        },
+        {
+          "key": "B",
+          "text": "He is always the first arrives at the office in the morning."
+        },
+        {
+          "key": "C",
+          "text": "He is always the first arrive at the office in the morning."
+        },
+        {
+          "key": "D",
+          "text": "He is always the first arrived at the office in the morning."
+        }
+      ],
+      "answer": "A",
+      "explanation": "the first、the last、the only 等词后常用不定式作后置定语，the first to arrive 表示「第一个到的」。B 中 arrives 是谓语形式，不能直接作定语；C 缺少 to；D 的过去分词与 he 的主动关系不符。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q130204",
+      "chapterId": "c13",
+      "kpId": "k1302",
+      "type": "single",
+      "stem": "Please give me a chair ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to sit"
+        },
+        {
+          "key": "B",
+          "text": "to sit on it"
+        },
+        {
+          "key": "C",
+          "text": "to sit on"
+        },
+        {
+          "key": "D",
+          "text": "sitting on"
+        }
+      ],
+      "answer": "C",
+      "explanation": "不定式作定语修饰 a chair，sit 是不及物动词，必须保留介词 on，构成 a chair to sit on。A 少了介词，chair 无法成为 sit 的落点；B 多了 it，因为被修饰的 chair 已经是介词 on 的宾语；D 的分词不能表示「用来坐」的用途。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130205",
+      "chapterId": "c13",
+      "kpId": "k1302",
+      "type": "single",
+      "stem": "He hurried to the airport, only ______ that the flight had been cancelled.",
+      "options": [
+        {
+          "key": "A",
+          "text": "finding"
+        },
+        {
+          "key": "B",
+          "text": "to find"
+        },
+        {
+          "key": "C",
+          "text": "find"
+        },
+        {
+          "key": "D",
+          "text": "found"
+        }
+      ],
+      "answer": "B",
+      "explanation": "only to do 是固定搭配，表示出乎意料的结果：他赶到机场，结果却发现航班取消了。A 用现在分词表自然结果，不能与 only 搭配表达这种意外；C 缺少 to；D 的过去分词与 he 构成被动关系，句意不通。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130206",
+      "chapterId": "c13",
+      "kpId": "k1302",
+      "type": "single",
+      "stem": "She opened the door quietly ______ wake the baby.",
+      "options": [
+        {
+          "key": "A",
+          "text": "so as not wake"
+        },
+        {
+          "key": "B",
+          "text": "in order not wake"
+        },
+        {
+          "key": "C",
+          "text": "not so as to"
+        },
+        {
+          "key": "D",
+          "text": "so as not to"
+        }
+      ],
+      "answer": "D",
+      "explanation": "目的状语的否定形式要把 not 放在 to 前面，即 so as not to do 或 in order not to do。A、B 都缺少 to，结构不完整；C 把 not 放在 so as 之前，不符合固定结构。本句表示「为了不吵醒孩子」，所以选 D。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130207",
+      "chapterId": "c13",
+      "kpId": "k1302",
+      "type": "single",
+      "stem": "The box is too heavy for the little boy ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to carry"
+        },
+        {
+          "key": "B",
+          "text": "to carry it"
+        },
+        {
+          "key": "C",
+          "text": "carrying"
+        },
+        {
+          "key": "D",
+          "text": "carry"
+        }
+      ],
+      "answer": "A",
+      "explanation": "在 too + 形容词 + to do 结构中，不定式表示结果，too heavy to carry 意为「重得搬不动」。B 多了 it，因为 the box 已经是不定式的宾语；C 用分词不能与这个结构搭配；D 缺少 to，该结构后面必须接不定式。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130301",
+      "chapterId": "c13",
+      "kpId": "k1303",
+      "type": "single",
+      "stem": "The teacher made the students ______ the text again.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to read"
+        },
+        {
+          "key": "B",
+          "text": "reading"
+        },
+        {
+          "key": "C",
+          "text": "reads"
+        },
+        {
+          "key": "D",
+          "text": "read"
+        }
+      ],
+      "answer": "D",
+      "explanation": "make 是使役动词，结构是 make sb do sth，后面的不定式不带 to，所以用动词原形 read。A 是最常见的错误，把使役动词当成普通动词加 to；B 用现在分词不能表示使役；C 的第三人称单数与 students 不符。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130302",
+      "chapterId": "c13",
+      "kpId": "k1303",
+      "type": "single",
+      "stem": "You had better ______ a doctor at once.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to see"
+        },
+        {
+          "key": "B",
+          "text": "see"
+        },
+        {
+          "key": "C",
+          "text": "seeing"
+        },
+        {
+          "key": "D",
+          "text": "saw"
+        }
+      ],
+      "answer": "B",
+      "explanation": "had better 后接动词原形，表示「最好做某事」，所以填 see。A 加 to 是常见错误，had better 后不加 to；C 用动名词不符合这个搭配；D 用过去式，had better 后不能接谓语形式。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130303",
+      "chapterId": "c13",
+      "kpId": "k1303",
+      "type": "single",
+      "stem": "I saw him ______ the room and turn on the light.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to enter"
+        },
+        {
+          "key": "B",
+          "text": "entering"
+        },
+        {
+          "key": "C",
+          "text": "enter"
+        },
+        {
+          "key": "D",
+          "text": "entered"
+        }
+      ],
+      "answer": "C",
+      "explanation": "感官动词 see 后接宾语 + 动词原形，表示看到动作的完整过程；and 后面的 turn 是原形，前面也必须保持一致，所以用 enter。A 多加了 to，感官动词后不用 to；B 用 entering 与后面的 turn 结构不平行；D 与 him 的主动关系不符。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130304",
+      "chapterId": "c13",
+      "kpId": "k1303",
+      "type": "single",
+      "stem": "Why not ______ the chance to study abroad?",
+      "options": [
+        {
+          "key": "A",
+          "text": "take"
+        },
+        {
+          "key": "B",
+          "text": "to take"
+        },
+        {
+          "key": "C",
+          "text": "taking"
+        },
+        {
+          "key": "D",
+          "text": "took"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Why not + 动词原形？是提建议的固定句式，not 后直接跟动词原形，所以用 take。B 加 to、C 用动名词，都是受「动词后接不定式或动名词」的思维影响而写错；D 用过去式，不能用于这个句式。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130305",
+      "chapterId": "c13",
+      "kpId": "k1303",
+      "type": "single",
+      "stem": "下列哪一句中 would rather 的用法正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "He would rather to stay at home than go shopping with us."
+        },
+        {
+          "key": "B",
+          "text": "He would rather staying at home than go shopping with us."
+        },
+        {
+          "key": "C",
+          "text": "He would rather stayed at home than go shopping with us."
+        },
+        {
+          "key": "D",
+          "text": "He would rather stay at home than go shopping with us."
+        }
+      ],
+      "answer": "D",
+      "explanation": "would rather do sth than do sth 是固定搭配，rather 和 than 后都用动词原形，与后面的 go 保持一致，所以 D 正确。A 在 rather 后加 to；B 用动名词与 than 后的 go 不平行；C 用过去式，would rather 后不接谓语形式。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q130306",
+      "chapterId": "c13",
+      "kpId": "k1303",
+      "type": "single",
+      "stem": "The workers were made ______ twelve hours a day last year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "work"
+        },
+        {
+          "key": "B",
+          "text": "working"
+        },
+        {
+          "key": "C",
+          "text": "to work"
+        },
+        {
+          "key": "D",
+          "text": "worked"
+        }
+      ],
+      "answer": "C",
+      "explanation": "make 用于被动语态时，原来不带 to 的不定式要还原 to，结构是 be made to do sth，所以用 to work。A 直接接原形只适用于主动语态；B 用现在分词不能作主语补足语；D 的过去分词与 workers 的主动关系不符。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q130307",
+      "chapterId": "c13",
+      "kpId": "k1303",
+      "type": "single",
+      "stem": "She was heard ______ an English song in the next room just now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sing"
+        },
+        {
+          "key": "B",
+          "text": "to sing"
+        },
+        {
+          "key": "C",
+          "text": "sang"
+        },
+        {
+          "key": "D",
+          "text": "to singing"
+        }
+      ],
+      "answer": "B",
+      "explanation": "感官动词 hear 用于被动语态时，原来不带 to 的不定式要还原 to，结构是 be heard to do sth，所以选 to sing。A 直接接原形只用于主动语态；C 用过去式，被动结构里不能再出现谓语动词；D 在 to 后加 -ing，形式错误。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

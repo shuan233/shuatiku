@@ -1,0 +1,974 @@
+{
+  "chapter": {
+    "id": "c15",
+    "title": "分词与非谓语动词",
+    "subtitle": "抓主动被动，定 doing 还是 done",
+    "summary": "本章讲分词 doing 与 done 的区别：doing 表主动、进行，done 表被动、完成。分词可以作定语和状语，作状语时它的逻辑主语必须与主句主语一致。最后用「主动还是被动、动作先后」三步法做完形和单选中的非谓语题。",
+    "examNote": "常考分词作定语和状语、悬垂分词的判断，以及 to do、doing、done 三选一的综合非谓语题。",
+    "knowledgePoints": [
+      {
+        "id": "k1501",
+        "title": "现在分词与过去分词的形式与意义",
+        "oneLiner": "doing 表主动进行，done 表被动完成，也构成 -ing/-ed 形容词。",
+        "content": {
+          "core": [
+            "现在分词 doing 表示主动、正在进行的动作；过去分词 done 表示被动、已经完成的动作。",
+            "及物动词的 -ing 形式修饰「使人……的」事物，-ed 形式修饰「感到……」的人或人的表情，如 surprising news 与 a surprised look。",
+            "不及物动词的过去分词只表完成，不表被动，如 fallen leaves、the risen sun。",
+            "分词的否定形式是在分词前加 not，如 not knowing what to say。",
+            "分词的完成式 having done 表示动作发生在谓语动词之前，被动式 being done 表示正在被做。"
+          ],
+          "structure": [
+            {
+              "pattern": "doing + 名词",
+              "note": "单个现在分词前置作定语，表主动、进行，如 a crying baby"
+            },
+            {
+              "pattern": "done + 名词",
+              "note": "单个过去分词前置作定语，表被动、完成，如 a broken window"
+            },
+            {
+              "pattern": "sb + be + -ed 形容词",
+              "note": "描述人的感受，如 I am interested in history"
+            },
+            {
+              "pattern": "sth + be + -ing 形容词",
+              "note": "描述事物令人产生的感受，如 The story is interesting"
+            }
+          ],
+          "usage": [
+            "修饰的名词是动作的发出者时，用现在分词。",
+            "修饰的名词是动作的承受者时，用过去分词。",
+            "描述人的感受用 -ed 形容词，描述引起感受的事物用 -ing 形容词。"
+          ],
+          "changes": [
+            "动词加 -ing 时注意双写和去 e 的规则，如 running、making。",
+            "规则动词的过去分词与过去式同形；不规则动词需要单独记，如 break-broken。",
+            "分词短语作定语时放在名词后面，相当于一个定语从句。"
+          ],
+          "pitfalls": [
+            "错：The news is really surprised. 正确：The news is really surprising. 消息令人惊讶，用 -ing 形式。",
+            "错：I am interesting in history. 正确：I am interested in history. 人感到兴趣，用 -ed 形式。",
+            "错：The falling leaves on the ground told us that autumn had come. 正确：The fallen leaves on the ground told us that autumn had come. 叶子已经落地，用过去分词 fallen 表完成。",
+            "错：The problem is very worried. 正确：The problem is very worrying. 事物令人担忧，用 -ing 形式。"
+          ],
+          "examples": [
+            {
+              "en": "The little girl came in, crying loudly.",
+              "cn": "小女孩大声哭着走了进来。",
+              "note": "现在分词作伴随状语，girl 主动哭。"
+            },
+            {
+              "en": "The broken cup was thrown into the rubbish bin.",
+              "cn": "那个破杯子被扔进了垃圾桶。",
+              "note": "broken 表被动完成。"
+            },
+            {
+              "en": "The lecture was so boring that half the students fell asleep.",
+              "cn": "讲座太无聊，一半学生睡着了。",
+              "note": "boring 修饰物，表令人无聊。"
+            },
+            {
+              "en": "We were excited to hear that our team had won.",
+              "cn": "听说我们队赢了，我们很激动。",
+              "note": "excited 修饰人，表感到激动。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "a developing country",
+              "b": "a developed country",
+              "diff": "developing 表正在发展（主动进行），developed 表已经发达（完成）。"
+            },
+            {
+              "a": "He is interested in music.",
+              "b": "Music is interesting to him.",
+              "diff": "人作主语用 -ed 形容词，事物作主语用 -ing 形容词。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k1502",
+        "title": "分词作定语与状语",
+        "oneLiner": "分词可作定语和状语，状语的逻辑主语要与主句主语一致。",
+        "content": {
+          "core": [
+            "单个分词作定语放在名词前面：a sleeping baby 是正在睡觉的婴儿，a broken window 是被打破的窗户。",
+            "分词短语作定语要放在名词后面，相当于一个定语从句：the boy standing at the door。",
+            "分词作状语可以表示时间、原因、条件、伴随或结果，它的逻辑主语必须与主句主语一致。",
+            "现在分词作状语时与主语是主动关系，过去分词作状语时与主语是被动关系。",
+            "分词的动作与谓语动作同时或几乎同时发生时用 doing；动作先发生则用 having done。"
+          ],
+          "structure": [
+            {
+              "pattern": "doing / done + 名词",
+              "note": "单个分词前置作定语"
+            },
+            {
+              "pattern": "名词 + doing / done 短语",
+              "note": "分词短语后置作定语，可改写为定语从句"
+            },
+            {
+              "pattern": "Doing / Done 短语, 主句",
+              "note": "分词作状语，逻辑主语等于主句主语"
+            },
+            {
+              "pattern": "Having done 短语, 主句",
+              "note": "分词动作先于主句动作发生"
+            }
+          ],
+          "usage": [
+            "修饰名词、说明其状态或特征时，用分词作定语。",
+            "表示时间、原因、条件、伴随时用分词作状语，让句子更简洁。",
+            "两个动作有明显先后关系时，用 having done 作状语。"
+          ],
+          "changes": [
+            "分词短语作定语可改写为定语从句：the man standing there = the man who is standing there。",
+            "分词作状语可改写为状语从句：Walking in the street, I met him = When I was walking in the street, I met him。",
+            "分词的完成被动式 having been done 表示「已经被……之后」。"
+          ],
+          "pitfalls": [
+            "错：Walking in the street, a car hit me. 正确：Walking in the street, I was hit by a car. 分词的逻辑主语必须与主句主语一致。",
+            "错：The girl stood there, cried. 正确：The girl stood there, crying. 伴随状语要用现在分词。",
+            "错：Having finished the work, the lights were turned off. 正确：Having finished the work, we turned off the lights. 完成工作的是人，不是 the lights。",
+            "错：The book writing by Lu Xun is popular. 正确：The book written by Lu Xun is popular. 书是被写的，用过去分词。"
+          ],
+          "examples": [
+            {
+              "en": "The baby sleeping in the cradle is only three months old.",
+              "cn": "睡在摇篮里的婴儿才三个月大。",
+              "note": "现在分词短语后置作定语。"
+            },
+            {
+              "en": "The window broken by the boys has been repaired.",
+              "cn": "被男孩们打破的窗户已经修好了。",
+              "note": "过去分词短语后置作定语，表被动。"
+            },
+            {
+              "en": "Hearing the news, they all jumped with joy.",
+              "cn": "听到这个消息，他们都高兴得跳了起来。",
+              "note": "they 与 hear 是主动关系。"
+            },
+            {
+              "en": "Given more time, we could finish the task better.",
+              "cn": "如果多给些时间，我们能把任务完成得更好。",
+              "note": "we 与 give 是被动关系，用过去分词。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "a sleeping baby",
+              "b": "a broken window",
+              "diff": "sleeping 表婴儿主动在睡，broken 表窗户被打破；主动用 doing，被动用 done。"
+            },
+            {
+              "a": "Seeing from the hill, we found the town beautiful.",
+              "b": "Seen from the hill, the town looks beautiful.",
+              "diff": "we 与 see 是主动关系用 seeing，the town 与 see 是被动关系用 seen。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k1503",
+        "title": "非谓语动词的综合辨析",
+        "oneLiner": "用主动被动、动作先后三步法，综合判断该用哪种非谓语。",
+        "content": {
+          "core": [
+            "判断非谓语的三步法：先看句子是否已有谓语，再判断逻辑主语是主动还是被动，最后看动作与谓语谁先谁后。",
+            "目的、将来、一次性的动作用 to do；主动、正在进行的动作用 doing；被动、已完成的动作用 done。",
+            "Given、Compared with、Generally speaking、Judging from 是固定分词结构，形式不随主语变化。",
+            "分词作状语时，它的逻辑主语必须与主句主语一致，否则就是悬垂分词，句子不成立。",
+            "独立主格结构中，分词前有自己的名词或代词作逻辑主语，如 Weather permitting, we will go out。",
+            "有些动词后接 to do 还是 doing 取决于固定搭配，需要整体记忆。"
+          ],
+          "structure": [
+            {
+              "pattern": "找谓语 → 看主动被动 → 看动作先后",
+              "note": "三步法，先确定空格处不是谓语"
+            },
+            {
+              "pattern": "Given / Compared with / Judging from + 名词, 主句",
+              "note": "固定分词结构，直接套用"
+            },
+            {
+              "pattern": "名词 / 代词 + doing / done, 主句",
+              "note": "独立主格，分词自带逻辑主语"
+            },
+            {
+              "pattern": "to do（目的、将来）｜doing（主动、进行）｜done（被动、完成）",
+              "note": "三选一的口诀"
+            }
+          ],
+          "usage": [
+            "句子里已经有谓语时，第二个动词要变成非谓语。",
+            "表示目的或将要发生的动作，用 to do。",
+            "表示原因、条件、伴随等状语时，根据主动被动选 doing 或 done。"
+          ],
+          "changes": [
+            "非谓语的否定式在 to、doing、done 前加 not，如 not to go、not knowing、not given。",
+            "非谓语的完成式 to have done、having done 表示动作先于谓语发生。",
+            "独立主格中的逻辑主语用名词普通格或代词主格，如 He being ill, we had to go without him。"
+          ],
+          "pitfalls": [
+            "错：Having no money, the bus couldn't be taken. 正确：Having no money, I couldn't take the bus. 分词的主语必须是人，不能与 the bus 不一致。",
+            "错：Judged from his accent, he must be from Guangdong. 正确：Judging from his accent, he must be from Guangdong. 这个固定结构用现在分词。",
+            "错：The homework finishing, he went out. 正确：The homework finished, he went out. 作业是被完成的，独立主格里用过去分词。",
+            "错：Comparing with last year, the price has risen. 正确：Compared with last year, the price has risen. 价格是被比较的对象，用过去分词。"
+          ],
+          "examples": [
+            {
+              "en": "Compared with last year, the number of applicants has doubled.",
+              "cn": "与去年相比，申请人数翻了一番。",
+              "note": "Compared with 是固定分词结构。"
+            },
+            {
+              "en": "Judging from his expression, he must have known the truth.",
+              "cn": "从他的表情判断，他一定已经知道真相了。",
+              "note": "Judging from 形式固定，不随主语变化。"
+            },
+            {
+              "en": "Weather permitting, the sports meeting will be held on Saturday.",
+              "cn": "天气允许的话，运动会将在周六举行。",
+              "note": "独立主格，weather 是 permitting 的逻辑主语。"
+            },
+            {
+              "en": "Not having received a reply, she wrote another letter.",
+              "cn": "由于没有收到回复，她又写了一封信。",
+              "note": "完成式的否定形式，动作先于谓语。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "Seeing the teacher, the students stood up.",
+              "b": "Seen from the moon, the earth looks blue.",
+              "diff": "主语与分词是主动关系用 doing，被动关系用 done。"
+            },
+            {
+              "a": "He sat by the window, reading a book.",
+              "b": "He sat by the window, his head bent over a book.",
+              "diff": "分词主语与主句主语一致时直接连用，不一致时用独立主格。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q150101",
+      "chapterId": "c15",
+      "kpId": "k1501",
+      "type": "single",
+      "stem": "The film was so ______ that I fell asleep in the cinema.",
+      "options": [
+        {
+          "key": "A",
+          "text": "bored"
+        },
+        {
+          "key": "B",
+          "text": "boring"
+        },
+        {
+          "key": "C",
+          "text": "bore"
+        },
+        {
+          "key": "D",
+          "text": "to bore"
+        }
+      ],
+      "answer": "B",
+      "explanation": "boring 是现在分词转化来的形容词，表示「令人无聊的」，修饰事物 the film。A 的 bored 表示「感到无聊的」，只能修饰人；C 的 bore 是动词原形，不能作表语；D 的不定式与 so + 形容词 + that 的结构不搭配。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "part_of_speech",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150102",
+      "chapterId": "c15",
+      "kpId": "k1501",
+      "type": "single",
+      "stem": "The children were ______ when they saw the pandas.",
+      "options": [
+        {
+          "key": "A",
+          "text": "excited"
+        },
+        {
+          "key": "B",
+          "text": "exciting"
+        },
+        {
+          "key": "C",
+          "text": "excite"
+        },
+        {
+          "key": "D",
+          "text": "to excite"
+        }
+      ],
+      "answer": "A",
+      "explanation": "excited 表示「感到兴奋的」，主语是人 the children，所以用 -ed 形式。B 的 exciting 表示「令人兴奋的」，修饰事物；C 是动词原形，不能作表语；D 的不定式不能直接作表语表示感受。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "part_of_speech",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150103",
+      "chapterId": "c15",
+      "kpId": "k1501",
+      "type": "single",
+      "stem": "下面哪一句中分词作定语的形式正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do you know the girl sat by the window?"
+        },
+        {
+          "key": "B",
+          "text": "Do you know the girl sit by the window?"
+        },
+        {
+          "key": "C",
+          "text": "Do you know the girl sitting by the window?"
+        },
+        {
+          "key": "D",
+          "text": "Do you know the girl to sitting by the window?"
+        }
+      ],
+      "answer": "C",
+      "explanation": "the girl 与 sit 是主动关系，用现在分词短语 sitting by the window 作后置定语，相当于 who is sitting by the window，因此 C 正确。A 中 sat 是谓语形式，不能直接作定语；B 的 sit 缺少关系词；D 的 to sitting 形式混乱，不能作定语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q150104",
+      "chapterId": "c15",
+      "kpId": "k1501",
+      "type": "single",
+      "stem": "The ______ leaves on the ground told us that autumn had come.",
+      "options": [
+        {
+          "key": "A",
+          "text": "falling"
+        },
+        {
+          "key": "B",
+          "text": "fall"
+        },
+        {
+          "key": "C",
+          "text": "fell"
+        },
+        {
+          "key": "D",
+          "text": "fallen"
+        }
+      ],
+      "answer": "D",
+      "explanation": "on the ground 和「秋天已经到来」说明叶子已经落下，用过去分词 fallen 表示完成。A 的 falling 表示「正在飘落的」，与已经落在地上的语境不符；B 是动词原形，不能作定语；C 是谓语形式。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150105",
+      "chapterId": "c15",
+      "kpId": "k1501",
+      "type": "single",
+      "stem": "Not ______ what to say, the boy kept silent.",
+      "options": [
+        {
+          "key": "A",
+          "text": "known"
+        },
+        {
+          "key": "B",
+          "text": "knowing"
+        },
+        {
+          "key": "C",
+          "text": "know"
+        },
+        {
+          "key": "D",
+          "text": "to know"
+        }
+      ],
+      "answer": "B",
+      "explanation": "the boy 与 know 是主动关系，用现在分词；分词的否定式是 not + doing，所以填 knowing。A 的 known 表被动，与 boy 不符；C 是动词原形，不能作状语；D 的不定式表示目的，与句意不符。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "part_of_speech"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150106",
+      "chapterId": "c15",
+      "kpId": "k1501",
+      "type": "single",
+      "stem": "下列哪一句中分词的形式正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "The meeting being held now is about the new teaching plan."
+        },
+        {
+          "key": "B",
+          "text": "The meeting holding now is about the new teaching plan."
+        },
+        {
+          "key": "C",
+          "text": "The meeting to hold now is about the new teaching plan."
+        },
+        {
+          "key": "D",
+          "text": "The meeting held now is about the new teaching plan."
+        }
+      ],
+      "answer": "A",
+      "explanation": "meeting 与 hold 是被动关系，且动作正在进行，用现在分词的被动式 being held 作后置定语，所以 A 正确。B 用主动形式，会议不能自己举行；C 的不定式表示将来，与 now 矛盾；D 的过去分词表完成，与正在进行的语境不符。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q150107",
+      "chapterId": "c15",
+      "kpId": "k1501",
+      "type": "single",
+      "stem": "______ the exam twice, he still felt nervous.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Taking"
+        },
+        {
+          "key": "B",
+          "text": "Taken"
+        },
+        {
+          "key": "C",
+          "text": "Having taken"
+        },
+        {
+          "key": "D",
+          "text": "To take"
+        }
+      ],
+      "answer": "C",
+      "explanation": "take 的动作发生在 felt 之前，用现在分词的完成式 having taken 作状语，表示「已经考过两次」。A 的 taking 表示与谓语同时发生；B 的 taken 与 he 是被动关系，句意不通；D 的不定式表示目的，不符合逻辑。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150201",
+      "chapterId": "c15",
+      "kpId": "k1502",
+      "type": "single",
+      "stem": "Look at the baby ______ in the cradle. It looks so peaceful.",
+      "options": [
+        {
+          "key": "A",
+          "text": "slept"
+        },
+        {
+          "key": "B",
+          "text": "to sleep"
+        },
+        {
+          "key": "C",
+          "text": "sleep"
+        },
+        {
+          "key": "D",
+          "text": "sleeping"
+        }
+      ],
+      "answer": "D",
+      "explanation": "baby 与 sleep 是主动关系，且动作正在进行，用现在分词 sleeping 作后置定语。A 的 slept 是过去分词，与主动含义不符；B 的不定式不能表示正在进行的动作；C 的动词原形不能作定语。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150202",
+      "chapterId": "c15",
+      "kpId": "k1502",
+      "type": "single",
+      "stem": "The window ______ by the storm last night has been repaired.",
+      "options": [
+        {
+          "key": "A",
+          "text": "breaking"
+        },
+        {
+          "key": "B",
+          "text": "to break"
+        },
+        {
+          "key": "C",
+          "text": "broken"
+        },
+        {
+          "key": "D",
+          "text": "break"
+        }
+      ],
+      "answer": "C",
+      "explanation": "window 与 break 是被动关系，用过去分词短语 broken by the storm 作后置定语，相当于 which was broken by the storm。A 用现在分词表主动，窗户不能自己打破；B 的不定式表示将来；D 的动词原形不能作定语。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150203",
+      "chapterId": "c15",
+      "kpId": "k1502",
+      "type": "single",
+      "stem": "The man ______ with our teacher is my uncle.",
+      "options": [
+        {
+          "key": "A",
+          "text": "talking"
+        },
+        {
+          "key": "B",
+          "text": "talked"
+        },
+        {
+          "key": "C",
+          "text": "to talking"
+        },
+        {
+          "key": "D",
+          "text": "talk"
+        }
+      ],
+      "answer": "A",
+      "explanation": "the man 与 talk 是主动关系，用现在分词短语 talking with our teacher 作后置定语，相当于 who is talking with our teacher。B 的 talked 表被动或完成，与主动关系不符；C 的 to talking 形式错误；D 的动词原形不能作定语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150204",
+      "chapterId": "c15",
+      "kpId": "k1502",
+      "type": "single",
+      "stem": "______ from the top of the tower, the city looks like a big garden.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Seeing"
+        },
+        {
+          "key": "B",
+          "text": "Seen"
+        },
+        {
+          "key": "C",
+          "text": "To see"
+        },
+        {
+          "key": "D",
+          "text": "See"
+        }
+      ],
+      "answer": "B",
+      "explanation": "the city 与 see 是被动关系——城市是「被看」的对象，用过去分词 seen 作状语。A 的 seeing 表主动，城市不能自己看；C 的不定式表示目的，不能作这个状语；D 的动词原形不能作状语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150205",
+      "chapterId": "c15",
+      "kpId": "k1502",
+      "type": "single",
+      "stem": "______ the bad news, she couldn't help crying.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Heard"
+        },
+        {
+          "key": "B",
+          "text": "To hear"
+        },
+        {
+          "key": "C",
+          "text": "Hear"
+        },
+        {
+          "key": "D",
+          "text": "Hearing"
+        }
+      ],
+      "answer": "D",
+      "explanation": "she 与 hear 是主动关系，用现在分词 hearing 作原因状语，表示「听到这个坏消息」。A 的 heard 表被动，她不是「被听到」；B 的不定式表示目的，与已发生的情绪反应不符；C 的动词原形不能作状语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150206",
+      "chapterId": "c15",
+      "kpId": "k1502",
+      "type": "single",
+      "stem": "______ in 1937, the bridge is still in use today.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Building"
+        },
+        {
+          "key": "B",
+          "text": "To build"
+        },
+        {
+          "key": "C",
+          "text": "Built"
+        },
+        {
+          "key": "D",
+          "text": "Being built"
+        }
+      ],
+      "answer": "C",
+      "explanation": "the bridge 与 build 是被动关系，且 1937 年建成表示动作已完成，用过去分词 built 作状语。A 的 building 表主动，桥不能自己建造；B 的不定式表示目的；D 的 being built 表示正在被建造，与 1937 年建成的事实矛盾。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150207",
+      "chapterId": "c15",
+      "kpId": "k1502",
+      "type": "single",
+      "stem": "下面哪一句中分词的逻辑主语正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Walking along the river, I saw a beautiful bridge."
+        },
+        {
+          "key": "B",
+          "text": "Walking along the river, a beautiful bridge was seen."
+        },
+        {
+          "key": "C",
+          "text": "Walking along the river, the bridge looked beautiful."
+        },
+        {
+          "key": "D",
+          "text": "Walking along the river, there was a bridge."
+        }
+      ],
+      "answer": "A",
+      "explanation": "分词 walking 的逻辑主语必须与主句主语一致。A 中 I 既是 walking 的执行者，也是 saw 的主语，句子成立。B、C 的主语分别是 a beautiful bridge 和 the bridge，桥不能沿着河走；D 是 there be 结构，没有主语能与 walking 对应，属于悬垂分词。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "sentence_structure",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q150301",
+      "chapterId": "c15",
+      "kpId": "k1503",
+      "type": "single",
+      "stem": "______ from his accent, he must come from the south.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Judging"
+        },
+        {
+          "key": "B",
+          "text": "Judged"
+        },
+        {
+          "key": "C",
+          "text": "To judge"
+        },
+        {
+          "key": "D",
+          "text": "Judge"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Judging from 是固定的分词结构，意为「从……判断」，形式固定为现在分词。B 的 judged 表被动，不符合这个固定结构；C 的不定式不能用于该结构；D 的动词原形不能作状语。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150302",
+      "chapterId": "c15",
+      "kpId": "k1503",
+      "type": "single",
+      "stem": "______ with the old one, the new machine works much better.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Comparing"
+        },
+        {
+          "key": "B",
+          "text": "Compared"
+        },
+        {
+          "key": "C",
+          "text": "Compare"
+        },
+        {
+          "key": "D",
+          "text": "To compare"
+        }
+      ],
+      "answer": "B",
+      "explanation": "the new machine 与 compare 是被动关系，用过去分词 compared 作状语，compared with 表示「与……相比」。A 的 comparing 表主动，机器不能自己去比较；C 是动词原形，不能作状语；D 的不定式表目的，句意不通。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150303",
+      "chapterId": "c15",
+      "kpId": "k1503",
+      "type": "single",
+      "stem": "下列哪一句中分词的状语用法正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Known that the train had left, they decided to take a taxi."
+        },
+        {
+          "key": "B",
+          "text": "To know that the train had left, they decided to take a taxi."
+        },
+        {
+          "key": "C",
+          "text": "Know that the train had left, they decided to take a taxi."
+        },
+        {
+          "key": "D",
+          "text": "Knowing that the train had left, they decided to take a taxi."
+        }
+      ],
+      "answer": "D",
+      "explanation": "they 与 know 是主动关系，用现在分词 knowing 作原因状语，表示「知道火车已经开走」。A 的 known 表被动，与 they 的逻辑关系不符；B 的不定式表目的，与「已经知道」的语境矛盾；C 的动词原形不能作状语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q150304",
+      "chapterId": "c15",
+      "kpId": "k1503",
+      "type": "single",
+      "stem": "Weather ______, we will go hiking this weekend.",
+      "options": [
+        {
+          "key": "A",
+          "text": "permitted"
+        },
+        {
+          "key": "B",
+          "text": "to permit"
+        },
+        {
+          "key": "C",
+          "text": "permitting"
+        },
+        {
+          "key": "D",
+          "text": "permit"
+        }
+      ],
+      "answer": "C",
+      "explanation": "这是独立主格结构，weather 是 permit 的逻辑主语，两者是主动关系，用现在分词 permitting，weather permitting 意为「天气允许的话」。A 的 permitted 表被动，天气不能「被允许」；B 的不定式不符合独立主格结构；D 的动词原形不能作独立成分。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150305",
+      "chapterId": "c15",
+      "kpId": "k1503",
+      "type": "single",
+      "stem": "______ more time, we would have done it better.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Given"
+        },
+        {
+          "key": "B",
+          "text": "Giving"
+        },
+        {
+          "key": "C",
+          "text": "To give"
+        },
+        {
+          "key": "D",
+          "text": "Give"
+        }
+      ],
+      "answer": "A",
+      "explanation": "we 与 give 是被动关系——「如果被给予更多时间」，用过去分词 given 作条件状语。B 的 giving 表主动，我们不是给时间的一方；C 的不定式表示目的，与虚拟语气不搭配；D 的动词原形不能作状语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150306",
+      "chapterId": "c15",
+      "kpId": "k1503",
+      "type": "single",
+      "stem": "The homework ______, the students went out to play basketball.",
+      "options": [
+        {
+          "key": "A",
+          "text": "finishing"
+        },
+        {
+          "key": "B",
+          "text": "finished"
+        },
+        {
+          "key": "C",
+          "text": "to finish"
+        },
+        {
+          "key": "D",
+          "text": "finish"
+        }
+      ],
+      "answer": "B",
+      "explanation": "homework 与 finish 是被动关系，且作业先完成、学生后出去，所以用过去分词 finished 构成独立主格。A 的 finishing 表主动，作业不能自己完成；C 的不定式表示将来；D 的动词原形不能作独立成分。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q150307",
+      "chapterId": "c15",
+      "kpId": "k1503",
+      "type": "single",
+      "stem": "下面哪一句中分词的逻辑主语与主句一致？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Having no money, the book couldn't be bought."
+        },
+        {
+          "key": "B",
+          "text": "Having no money, buying the book was impossible."
+        },
+        {
+          "key": "C",
+          "text": "Having no money, it was impossible for me to buy the book."
+        },
+        {
+          "key": "D",
+          "text": "Having no money, I couldn't buy the book I wanted."
+        }
+      ],
+      "answer": "D",
+      "explanation": "分词 having 的逻辑主语必须与主句主语一致。D 中 I 既是没有钱的人，也是买书的人，句子成立。A 的主语 the book 不能「没有钱」；B 的主语是 buying 这个动作；C 的主语是形式主语 it，都无法与 having no money 形成逻辑关系，属于悬垂分词。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "sentence_structure",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

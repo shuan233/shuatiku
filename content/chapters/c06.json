@@ -1,0 +1,374 @@
+{
+  "chapter": {
+    "id": "c06",
+    "title": "一般将来时",
+    "subtitle": "分清预测、打算与早已安排好的将来",
+    "summary": "英语里表达将来的方式不止 will 一种，选错往往不是语法错，而是语境错。本章把 will、be going to、现在进行时、一般现在时、be to 和 be about to 放在一起对比，再讲透主将从现规则，让你看到时间标志和语境就能选出答案。",
+    "examNote": "常以 if、when、as soon as 引导的从句考主将从现，也用临时决定与事先打算的语境区分 will 和 be going to，be about to 常考能否接时间状语。",
+    "knowledgePoints": [
+      {
+        "id": "k0601",
+        "title": "will / be going to / 现在进行表将来",
+        "oneLiner": "三种最常见的将来表达在什么语境下各司其职",
+        "content": {
+          "core": [
+            "will 加动词原形表示说话那一刻临时做出的决定、对将来的预测或对他人的承诺，所有人称都用 will，不需要变化。",
+            "be going to 加动词原形表示说话之前已经想好的打算，或者根据眼前迹象做出的判断，例如看到乌云说快下雨了。",
+            "现在进行时表示已经安排好的、时间和地点都确定的将来活动，常与 come、go、leave、arrive、fly、meet、have 等动词连用。",
+            "三者的共同要求是后面接动词原形，都不能接过去式或 doing；will 后面也不能加 to。",
+            "shall 主要用于第一人称的疑问句征求意见，例如 Shall we go now，其他情况现代英语一般用 will。"
+          ],
+          "structure": [
+            { "pattern": "主语 + will + 动词原形", "note": "临时决定、预测、承诺，否定用 won't + 动词原形" },
+            { "pattern": "主语 + am/is/are going to + 动词原形", "note": "事先打算好的事，或有迹象表明马上要发生的事" },
+            { "pattern": "主语 + am/is/are + doing + 将来时间", "note": "已经安排好的行程或约会，动词多为 come、go、leave、fly、meet" }
+          ],
+          "usage": [
+            "当场做出决定或主动帮忙：The phone is ringing. I will answer it。",
+            "说事先已经想好的打算：I am going to visit my aunt this weekend。",
+            "根据迹象预测：Look at the sky! It is going to snow。",
+            "说已经定好的行程：We are flying to Beijing on Friday。"
+          ],
+          "changes": [
+            "will 的否定是 will not，缩写为 won't，疑问句把 will 提到主语前面。",
+            "be going to 里的 be 动词随人称和数变化，主语是 I 用 am，单数用 is，复数用 are。",
+            "三者后面一律接动词原形，不能接 to do 或 doing。",
+            "现在进行时表将来时，句中必须有表示将来的时间状语，否则会和正在做的意思混淆。"
+          ],
+          "pitfalls": [
+            "will 后面加了 to：错在把情态动词当不定式，正确说法是 I will go，will 后面直接跟原形。",
+            "有明显迹象却用 will：错在忽略 be going to 的迹象用法，看到乌云更地道的说法是 It is going to rain。",
+            "be going to 漏掉 to：错在结构不完整，正确说法是 She is going to visit her uncle。",
+            "will 后面接过去式：错在时态叠加，正确说法是 He will go，不能写成 He will went。",
+            "把已经安排好的行程用 will 表达：这样听起来像临时决定，更贴切的说法是 We are leaving at seven tomorrow。"
+          ],
+          "examples": [
+            { "en": "The bag looks heavy. I will carry it for you.", "cn": "这个包看起来很重，我来帮你提。", "note": "说话时临时决定，用 will。" },
+            { "en": "We are going to build a new library in our school next year.", "cn": "我们学校明年打算建一座新图书馆。", "note": "事先已经计划好，用 be going to。" },
+            { "en": "They are leaving for Hong Kong early tomorrow morning.", "cn": "他们明天一早动身去香港。", "note": "行程已经安排好，用现在进行时表将来。" }
+          ],
+          "contrast": [
+            { "a": "will：I will open the window.", "b": "be going to：I am going to open the window.", "diff": "前者是说话那一刻的决定，后者是说话之前已经想好的打算。" },
+            { "a": "be going to：It is going to rain.", "b": "现在进行时：We are meeting at six.", "diff": "前者是迹象或打算，后者是已经安排好的具体行程。" }
+          ]
+        }
+      },
+      {
+        "id": "k0602",
+        "title": "一般现在表将来、be to、be about to",
+        "oneLiner": "时刻表安排、主将从现，以及 be to 与 be about to 的分工",
+        "content": {
+          "core": [
+            "一般现在时可以表示按时刻表、日程表确定要发生的将来事情，例如火车发车、课程开始、航班起飞。",
+            "在 if、unless、when、as soon as、before、after、until 引导的条件或时间状语从句里，用一般现在时表示将来，主句用将来时，这就是主将从现。",
+            "be to do 表示按计划、安排或规定要发生的事情，常见于通知、说明和规定，具体时间可以写明。",
+            "be about to do 表示马上就要做某事，通常不与具体时间状语连用，句子的意思是动作马上发生。",
+            "主将从现只约束从句：从句用一般现在时，主句照样用 will 或 be going to，两者不能互换位置。"
+          ],
+          "structure": [
+            { "pattern": "主语 + 一般现在时 + 将来时间状语（时刻表）", "note": "按日程表确定要发生的事，如列车时刻、课程安排" },
+            { "pattern": "If/When/As soon as + 一般现在时，主句 + will + 动词原形", "note": "主将从现，从句表将来却用一般现在时" },
+            { "pattern": "主语 + be to + 动词原形", "note": "按计划、规定或命令要做的事，be 动词随人称变化" },
+            { "pattern": "主语 + be about to + 动词原形", "note": "马上就要做，后面通常不接具体时间" }
+          ],
+          "usage": [
+            "说明交通、课程等时刻安排：The plane takes off at nine twenty。",
+            "条件或时间从句里表示将来：I will call you as soon as I arrive。",
+            "写通知和规定：Students are to hand in the form before Friday。",
+            "说明即将发生的动作：Hurry up! The film is about to start。"
+          ],
+          "changes": [
+            "主将从现只影响从句，主句仍然用 will 或 be going to，不受从句影响。",
+            "be to 的 be 动词随人称变化，写成 am to、is to、are to，否定把 not 放在 to 前面。",
+            "be about to 一般不加具体时间状语，加了反而不自然。",
+            "从句主语是第三人称单数时，一般现在时的动词要加 -s 或 -es。"
+          ],
+          "pitfalls": [
+            "时间从句里也用了将来时：错在忽略主将从现，正确说法是 I will call you when I arrive。",
+            "把 be about to 和具体时间一起用：错在忽略搭配限制，按规定下周举行应说 The meeting is to be held next week。",
+            "时刻表用 be going to：这类安排更常用一般现在时，例如 The train leaves at seven thirty，比 is going to leave 更符合习惯。",
+            "漏掉 be 动词：错在结构不完整，正确说法是 The class is about to start，不能写成 is about start。"
+          ],
+          "examples": [
+            { "en": "The train to Guangzhou leaves at half past six every morning.", "cn": "去广州的火车每天早上六点半发车。", "note": "时刻表安排，用一般现在时表将来。" },
+            { "en": "I will send you the photos as soon as I get home.", "cn": "我一到家就把照片发给你。", "note": "as soon as 从句用一般现在时 get，主句用 will。" },
+            { "en": "The sports meeting is to take place next Friday.", "cn": "运动会定于下周五举行。", "note": "按计划规定要做的事，用 be to do。" },
+            { "en": "Hurry up! The bus is about to leave.", "cn": "快点！公交车马上就要开了。", "note": "be about to 表示即将发生，后面不接具体时间。" }
+          ],
+          "contrast": [
+            { "a": "主句：I will tell him.", "b": "从句：when I see him", "diff": "主句表将来用 will，时间从句表将来用一般现在时。" },
+            { "a": "be to do：The meeting is to start at nine.", "b": "be about to do：The meeting is about to start.", "diff": "前者可用于有具体时间的计划，后者表示马上开始且不接具体时间。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q060101",
+      "chapterId": "c06",
+      "kpId": "k0601",
+      "type": "single",
+      "stem": "— The phone is ringing. — I ______ it.",
+      "options": [
+        { "key": "A", "text": "answer" },
+        { "key": "B", "text": "am answering" },
+        { "key": "C", "text": "will answer" },
+        { "key": "D", "text": "answered" }
+      ],
+      "answer": "C",
+      "explanation": "电话正在响，接电话是说话那一刻当场做出的决定，要用 will 加动词原形，所以选 C。B 项现在进行时表示正在接，而此刻还没接起来；A 项缺少助动词，不能单独作谓语；D 项是过去时，与眼前的现场语境不符。",
+      "difficulty": "easy",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q060102",
+      "chapterId": "c06",
+      "kpId": "k0601",
+      "type": "single",
+      "stem": "Look at those dark clouds! It ______ rain soon.",
+      "options": [
+        { "key": "A", "text": "is going to" },
+        { "key": "B", "text": "is" },
+        { "key": "C", "text": "was going to" },
+        { "key": "D", "text": "will be" }
+      ],
+      "answer": "A",
+      "explanation": "乌云是眼前的迹象，根据迹象判断马上要下雨用 be going to，主语 it 后面用 is going to，所以选 A。B 项 is 后面缺少表语，句子不成立；C 项是过去将来，与 soon 矛盾；D 项 will be 后面不能直接接动词原形 rain。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060103",
+      "chapterId": "c06",
+      "kpId": "k0601",
+      "type": "single",
+      "stem": "We ______ a party next Saturday. Would you like to come?",
+      "options": [
+        { "key": "A", "text": "has" },
+        { "key": "B", "text": "are having" },
+        { "key": "C", "text": "had" },
+        { "key": "D", "text": "were having" }
+      ],
+      "answer": "B",
+      "explanation": "next Saturday 说明这是已经安排好的将来活动，用现在进行时 are having 表示计划中的事情，所以选 B。A 项 has 与复数主语 we 不一致，形式本身就是错的；C 项和 D 项是过去时，与 next Saturday 直接矛盾。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060104",
+      "chapterId": "c06",
+      "kpId": "k0601",
+      "type": "single",
+      "stem": "Don't worry. I ______ you with your luggage.",
+      "options": [
+        { "key": "A", "text": "will help" },
+        { "key": "B", "text": "will helping" },
+        { "key": "C", "text": "will to help" },
+        { "key": "D", "text": "am help" }
+      ],
+      "answer": "A",
+      "explanation": "这是为了安慰对方而当场做出的承诺，用 will 加动词原形 will help，所以选 A。B 项 will 后面不能接 doing；C 项 will 后面不能加不定式符号 to；D 项 be 动词和实义动词原形混用，结构不成立。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060105",
+      "chapterId": "c06",
+      "kpId": "k0601",
+      "type": "single",
+      "stem": "— Why have you bought so much food? — Because we ______ a picnic tomorrow.",
+      "options": [
+        { "key": "A", "text": "had" },
+        { "key": "B", "text": "are going to have" },
+        { "key": "C", "text": "were having" },
+        { "key": "D", "text": "are had" }
+      ],
+      "answer": "B",
+      "explanation": "食物已经买好，说明野餐是说话之前就想好的打算，要用 be going to 加动词原形，所以选 B。A 项和 C 项都是过去时，与 tomorrow 矛盾；D 项 are had 把 be 动词与实义动词的过去分词搭配在一起，结构不成立，意思也不通。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060106",
+      "chapterId": "c06",
+      "kpId": "k0601",
+      "type": "single",
+      "stem": "My parents ______ for Shanghai on the 8:15 flight tomorrow morning.",
+      "options": [
+        { "key": "A", "text": "are leaving" },
+        { "key": "B", "text": "leaves" },
+        { "key": "C", "text": "leaving" },
+        { "key": "D", "text": "are left" }
+      ],
+      "answer": "A",
+      "explanation": "航班时刻已经确定，属于安排好的行程，用现在进行时表将来；主语 my parents 是复数，be 动词用 are，所以选 A。B 项 leaves 是第三人称单数形式，与复数主语不一致；C 项缺少 be 动词，分词不能单独作谓语；D 项 are left 是被动结构，意思不对。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060107",
+      "chapterId": "c06",
+      "kpId": "k0601",
+      "type": "single",
+      "stem": "选出下列用 will 表示将来的句子中语法正确的一项。",
+      "options": [
+        { "key": "A", "text": "I will to go to the library after class." },
+        { "key": "B", "text": "I will going to the library after class." },
+        { "key": "C", "text": "I will go to the library after class." },
+        { "key": "D", "text": "I will went to the library after class." }
+      ],
+      "answer": "C",
+      "explanation": "will 是情态助动词，后面必须接动词原形，所以 C 项正确。A 项多加了不定式符号 to；B 项在 will 后面用了 doing；D 项在 will 后面用了过去式 went。三个错误项都是 will 后面接了不该接的动词形式。",
+      "difficulty": "hard",
+      "errorTypes": ["verb_form", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q060201",
+      "chapterId": "c06",
+      "kpId": "k0602",
+      "type": "single",
+      "stem": "If it ______ tomorrow, we will go to the park.",
+      "options": [
+        { "key": "A", "text": "won't rain" },
+        { "key": "B", "text": "doesn't rain" },
+        { "key": "C", "text": "isn't rain" },
+        { "key": "D", "text": "don't rain" }
+      ],
+      "answer": "B",
+      "explanation": "if 引导条件状语从句，从句表示将来要用一般现在时，也就是主将从现；rain 是实义动词，主语 it 用 doesn't rain，所以选 B。A 项在从句里用了 will；C 项把 be 动词和实义动词混在一起，结构不成立；D 项 don't 与第三人称单数主语 it 不一致。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060202",
+      "chapterId": "c06",
+      "kpId": "k0602",
+      "type": "single",
+      "stem": "Hurry up! The film ______. We are already five minutes late.",
+      "options": [
+        { "key": "A", "text": "is about to start" },
+        { "key": "B", "text": "is about to starting" },
+        { "key": "C", "text": "is to about start" },
+        { "key": "D", "text": "about to start" }
+      ],
+      "answer": "A",
+      "explanation": "be about to do 表示马上就要做某事，配合 hurry up 和已经迟到五分钟的语境，说的是电影即将开始，所以选 A。B 项 about to 后面误接了动名词；C 项词序错了，正确的顺序是 be about to do；D 项缺少 be 动词，结构不完整。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060203",
+      "chapterId": "c06",
+      "kpId": "k0602",
+      "type": "single",
+      "stem": "I will call you as soon as I ______ the airport.",
+      "options": [
+        { "key": "A", "text": "will reach" },
+        { "key": "B", "text": "reach" },
+        { "key": "C", "text": "reached" },
+        { "key": "D", "text": "am reaching" }
+      ],
+      "answer": "B",
+      "explanation": "as soon as 引导时间状语从句，主句用 will call 表示将来，从句要用一般现在时 reach，这就是主将从现，所以选 B。A 项在从句里用了将来时；C 项是过去时，与 will call 的时间层次冲突；D 项现在进行时强调正在进行，不适合表示到达这个一次性动作。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060204",
+      "chapterId": "c06",
+      "kpId": "k0602",
+      "type": "single",
+      "stem": "We won't start the meeting until everyone ______ here.",
+      "options": [
+        { "key": "A", "text": "will be" },
+        { "key": "B", "text": "is" },
+        { "key": "C", "text": "was" },
+        { "key": "D", "text": "be" }
+      ],
+      "answer": "B",
+      "explanation": "until 引导时间状语从句，主句 won't start 表将来，从句要用一般现在时；everyone 作主语视为单数，be 动词用 is，所以选 B。A 项在从句里用了 will，违反主将从现；C 项是过去时，与整句的将来语境不符；D 项 be 是原形，不能直接作谓语。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060205",
+      "chapterId": "c06",
+      "kpId": "k0602",
+      "type": "single",
+      "stem": "Students ______ their homework to the office before Friday.",
+      "options": [
+        { "key": "A", "text": "are to hand in" },
+        { "key": "B", "text": "are to handing in" },
+        { "key": "C", "text": "is to hand in" },
+        { "key": "D", "text": "are hand in" }
+      ],
+      "answer": "A",
+      "explanation": "be to do 表示按规定或安排要做的事，这里是学校对学生的要求；主语 students 是复数，be 动词用 are，所以选 A。B 项 to 后面接了动名词，be to 后面必须接动词原形；C 项 is 与复数主语不一致；D 项缺少 to，结构不成立。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060206",
+      "chapterId": "c06",
+      "kpId": "k0602",
+      "type": "single",
+      "stem": "According to the notice, the meeting ______ at nine tomorrow in Room 305.",
+      "options": [
+        { "key": "A", "text": "is to start" },
+        { "key": "B", "text": "is about to start" },
+        { "key": "C", "text": "is to starting" },
+        { "key": "D", "text": "about starts" }
+      ],
+      "answer": "A",
+      "explanation": "通知里的会议时间明确写在明天九点，属于按规定安排好的事情，用 be to do，所以选 A。B 项 be about to 表示马上就要开始，通常不与 tomorrow 这类具体时间连用；C 项 to 后面不能接动名词；D 项缺少 be 动词，结构不成立。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q060207",
+      "chapterId": "c06",
+      "kpId": "k0602",
+      "type": "single",
+      "stem": "— Has Tom decided to come? — Nobody knows if he ______ to the party next Friday.",
+      "options": [
+        { "key": "A", "text": "comes" },
+        { "key": "B", "text": "will come" },
+        { "key": "C", "text": "came" },
+        { "key": "D", "text": "has come" }
+      ],
+      "answer": "B",
+      "explanation": "句中的 if 意思是是否，引导的是宾语从句而不是条件从句，因此不受主将从现限制，按 next Friday 的将来时间用 will come，所以选 B。A 项把 if 误当成条件从句，从句里用了一般现在时；C 项是过去时；D 项现在完成时与 next Friday 矛盾。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    }
+  ]
+}

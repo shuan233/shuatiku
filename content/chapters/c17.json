@@ -1,0 +1,558 @@
+{
+  "chapter": {
+    "id": "c17",
+    "title": "定语从句",
+    "subtitle": "关系词怎么选，看先行词和从句缺什么",
+    "summary": "本章讲定语从句。做题只有两步：先看先行词指人还是指物，再看从句里缺什么成分。缺主语或宾语用关系代词，缺时间、地点、原因状语用关系副词；逗号后的非限制性从句不能用 that，which 还能指代整个主句。",
+    "examNote": "单选题主要考关系词的选择，常把 who、which、whose、when、where 放在一起比较；非限制性从句中误用 that 也是高频陷阱。",
+    "knowledgePoints": [
+      {
+        "id": "k1701",
+        "title": "关系代词 who / whom / which / that / whose",
+        "oneLiner": "关系代词的选择由先行词和它在从句中作的成分共同决定",
+        "content": {
+          "core": [
+            "定语从句跟在名词或代词后面，被修饰的词叫先行词；关系词一面连接主句和从句，一面在从句中充当一个成分。",
+            "先行词指人时用 who（作主语或宾语）或 whom（作宾语）；指物时用 which；whose 表示所属，指人指物都可以，后面直接加名词。",
+            "that 既能指人也能指物，可以代替 who 或 which 在从句中作主语或宾语；但在介词后面和逗号后的非限制性从句中不能用 that。",
+            "关系代词在从句中作宾语时可以省去，作主语时不能省去。",
+            "关系代词已经在从句中充当成分，从句里不能再加 he、it 之类的代词。"
+          ],
+          "structure": [
+            { "pattern": "先行词(人) + who/that + 谓语 + 其他", "note": "who 或 that 在从句中作主语。" },
+            { "pattern": "先行词(物) + which/that + 主语 + 谓语", "note": "which 或 that 在从句中作主语或宾语。" },
+            { "pattern": "先行词 + whose + 名词 + 谓语", "note": "whose 表所属，相当于「……的」。" },
+            { "pattern": "介词 + whom/which + 主语 + 谓语", "note": "介词提前时只能用 whom 或 which，不能用 that 或 who。" }
+          ],
+          "usage": [
+            "用来限定或说明前面的名词，告诉读者「是哪一个人、哪一样东西」。",
+            "先行词是人时优先考虑 who 或 whom，是物时优先考虑 which。",
+            "表示所属关系时用 whose，后面直接接名词。",
+            "正式文体中常把介词提到关系词前面，用 in which、to whom 等结构。"
+          ],
+          "changes": [
+            "关系代词在从句中作宾语时可以省去；作主语时不能省去。",
+            "who 在口语中可以代替 whom 作宾语，但介词后面只能用 whom。",
+            "whose 后直接接名词，名词前不再加 the 或 my：whose car，不能说 whose the car。"
+          ],
+          "pitfalls": [
+            "错：The man who he lives next door is a doctor. 对：The man who lives next door is a doctor. 关系词已作主语，不能再加 he。",
+            "错：The book which I bought it yesterday is interesting. 对：The book which I bought yesterday is interesting. 关系词已作宾语，不能再加 it。",
+            "错：This is the house in that he lives. 对：This is the house in which he lives. 介词后不能用 that。",
+            "错：I know a girl who's father is a teacher. 对：I know a girl whose father is a teacher. who's 是 who is 的缩写，不能表示「她的」。"
+          ],
+          "examples": [
+            { "en": "The girl who won the first prize is my cousin.", "cn": "获得一等奖的那个女孩是我的表妹。", "note": "who 在从句中作主语，不能省去。" },
+            { "en": "This is the book which I borrowed from the library.", "cn": "这就是我从图书馆借的那本书。", "note": "which 指物，在从句中作宾语。" },
+            { "en": "I met a writer whose novels are very popular.", "cn": "我遇到了一位小说很受欢迎的作家。", "note": "whose novels 表示「他的小说」。" },
+            { "en": "The teacher to whom I spoke gave me some advice.", "cn": "和我谈话的那位老师给了我一些建议。", "note": "介词 to 提前，指人只能用 whom。" },
+            { "en": "Do you know the man that is talking with our teacher?", "cn": "你认识正在和我们老师谈话的那个人吗？", "note": "that 指人，在从句中作主语。" }
+          ],
+          "contrast": [
+            { "a": "who / whom", "b": "which", "diff": "who 和 whom 指人，which 指物；作主语用 who，作宾语可用 whom。" },
+            { "a": "whose + 名词", "b": "of whom / of which", "diff": "whose 最简洁，正式文体中也可用 of whom 或 of which 表示所属。" },
+            { "a": "关系代词作主语", "b": "关系代词作宾语", "diff": "作宾语时可以省去，作主语时不能省去。" }
+          ]
+        }
+      },
+      {
+        "id": "k1702",
+        "title": "关系副词 when / where / why 与介词 + which",
+        "oneLiner": "从句不缺主语或宾语时，才轮到关系副词上场",
+        "content": {
+          "core": [
+            "关系副词 when 指时间，先行词常是 time、day、year 等；where 指地点，先行词常是 place、city、house 等；why 指原因，先行词是 reason。",
+            "关系副词在从句中作状语，所以从句本身不缺主语或宾语；如果从句缺主语或宾语，就要用关系代词 which 或 that。",
+            "关系副词常可换成「介词 + which」：the day when 等于 the day on which，the city where 等于 the city in which，the reason why 等于 the reason for which。",
+            "the way 后接定语从句时，用 that 或 in which，也可以不用关系词，但不能用 how。",
+            "先行词是 case、point、situation、stage 等抽象名词时，常用 where 引导定语从句。"
+          ],
+          "structure": [
+            { "pattern": "时间名词 + when + 完整从句", "note": "when 在从句中作时间状语，从句不缺主语或宾语。" },
+            { "pattern": "地点名词 + where + 完整从句", "note": "where 在从句中作地点状语。" },
+            { "pattern": "the reason + why + 完整从句", "note": "why 在从句中作原因状语。" },
+            { "pattern": "名词 + 介词 + which + 完整从句", "note": "介词加 which 可以替换关系副词，介词由搭配决定。" }
+          ],
+          "usage": [
+            "先行词是时间、地点、原因，且从句成分完整时用关系副词。",
+            "把关系副词换成介词加 which，可以让表达更正式。",
+            "抽象名词表示「某种境地、阶段」时，也可以用 where。",
+            "the way 后不用关系词或用 that、in which，是最常见的固定考法。"
+          ],
+          "changes": [
+            "关系副词换成介词加 which 时，介词要按搭配选择：the day on which、the reason for which、the city in which。",
+            "the way 后的关系词用 that 或 in which，也可以直接省去不用。",
+            "where 的先行词不限于具体地点，situation、point、stage 等抽象名词也可以。"
+          ],
+          "pitfalls": [
+            "错：This is the house where he bought last year. 对：This is the house which he bought last year. 从句缺宾语，要用关系代词。",
+            "错：I still remember the day when we spent together. 对：I still remember the day which we spent together. spent 缺宾语，不能用 when。",
+            "错：This is the reason why he gave. 对：This is the reason that he gave. gave 缺宾语，要用关系代词。",
+            "错：I don't like the way how he talks. 对：I don't like the way he talks. the way 后不能用 how。"
+          ],
+          "examples": [
+            { "en": "I still remember the day when we first met.", "cn": "我仍然记得我们初次见面的那一天。", "note": "从句 we first met 成分完整，when 作时间状语。" },
+            { "en": "This is the village where my grandparents live.", "cn": "这就是我祖父母居住的村子。", "note": "live 不及物，从句不缺宾语，用 where。" },
+            { "en": "Nobody knows the reason why he left so suddenly.", "cn": "没有人知道他为什么走得这么突然。", "note": "先行词是 reason，why 作原因状语。" },
+            { "en": "I don't like the way he talks to others.", "cn": "我不喜欢他跟别人说话的方式。", "note": "the way 后省去了 that 或 in which。" },
+            { "en": "The city in which I was born has changed a lot.", "cn": "我出生的那座城市变化很大。", "note": "in which 相当于 where。" }
+          ],
+          "contrast": [
+            { "a": "the house where he lives", "b": "the house which he bought", "diff": "live 不及物，从句不缺宾语，用 where；buy 及物，从句缺宾语，用 which。" },
+            { "a": "the day when we met", "b": "the day which we spent together", "diff": "meet 不及物，用 when；spend 需要宾语，用 which。" },
+            { "a": "the way that / in which he speaks", "b": "how he speaks", "diff": "the way 后不能用 how；how 本身已是副词，不能与先行词 the way 同时出现。" }
+          ]
+        }
+      },
+      {
+        "id": "k1703",
+        "title": "非限制性定语从句与 as / which 辨析",
+        "oneLiner": "逗号后的从句只作补充说明，that 退场，which 可以指整句",
+        "content": {
+          "core": [
+            "非限制性定语从句用逗号与主句隔开，只起补充说明作用，去掉后主句意思仍然完整；限制性定语从句不能去掉，去掉后意思会变。",
+            "非限制性定语从句不能用 that，指人用 who 或 whom，指物用 which。",
+            "which 可以指代前面整个主句的内容，这时 which 在从句中作主语或宾语，从句谓语用单数。",
+            "as 也可以指代整个主句，意思是「正如」，可以放在句首、句中或句末；which 引导的从句一般不能放在句首。",
+            "as 常见于 as is known、as we all know、as is often the case 等固定说法；which 多用于 which shows that、which means that 等表示结果的说法。"
+          ],
+          "structure": [
+            { "pattern": "主句, which + 谓语 + 其他", "note": "which 指代整个主句，从句里不能再用 it。" },
+            { "pattern": "As + be + 过去分词, 主句", "note": "as 引导的非限制性从句可以放在句首。" },
+            { "pattern": "主句, who/whom/whose + 从句", "note": "补充说明人时用 who 等，不能用 that。" }
+          ],
+          "usage": [
+            "对上文的人或物作补充说明，而不是限定范围。",
+            "对前面整个句子作评论，如 which made everyone happy。",
+            "用 as 引出「正如大家所知」这类公认说法。",
+            "书面语中让句子信息更紧凑，避免另起一句。"
+          ],
+          "changes": [
+            "非限制性从句中的关系词不能换成 that。",
+            "which 指代整个主句时，从句谓语按单数处理。",
+            "as 从句位置灵活，which 从句一般紧跟主句之后，不能放到句首。"
+          ],
+          "pitfalls": [
+            "错：He passed the exam, that made his parents happy. 对：He passed the exam, which made his parents happy. 逗号后不能用 that。",
+            "错：As everybody knows it, the earth is round. 对：As everybody knows, the earth is round. as 已在从句中作 knows 的宾语，不能再加 it。",
+            "错：The book, that I bought yesterday, is interesting. 对：The book, which I bought yesterday, is interesting. 非限制性从句不能用 that。",
+            "错：He was late, which make his teacher angry. 对：He was late, which made his teacher angry. which 指代整句时视为单数。"
+          ],
+          "examples": [
+            { "en": "He passed the exam, which made his parents very happy.", "cn": "他通过了考试，这让他的父母非常高兴。", "note": "which 指代前面整个主句。" },
+            { "en": "As is known to all, the earth moves around the sun.", "cn": "众所周知，地球绕着太阳转。", "note": "as 引导的从句放在句首，表示「正如」。" },
+            { "en": "My brother, who lives in Shenzhen, is a doctor.", "cn": "我哥哥住在深圳，他是一名医生。", "note": "非限制性从句补充说明，不能换成 that。" },
+            { "en": "She was late again, which made her teacher angry.", "cn": "她又迟到了，这让她的老师很生气。", "note": "which 作从句主语，谓语用单数。" },
+            { "en": "As we all know, practice makes perfect.", "cn": "正如我们都知道的，熟能生巧。", "note": "as we all know 是常见的固定说法。" }
+          ],
+          "contrast": [
+            { "a": "限制性：The students who passed the exam got prizes.", "b": "非限制性：The students, who passed the exam, got prizes.", "diff": "前者只奖励通过考试的学生，后者说明全体学生都通过了考试。" },
+            { "a": "as 从句可放句首", "b": "which 从句不能放句首", "diff": "as 表示「正如」，位置灵活；which 指代主句，只能放在主句后面。" },
+            { "a": "that", "b": "which", "diff": "非限制性从句和介词后只能用 which，不能用 that。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q170101",
+      "chapterId": "c17",
+      "kpId": "k1701",
+      "type": "single",
+      "stem": "The girl ______ won the first prize is my cousin.",
+      "options": [
+        { "key": "A", "text": "who" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "whose" },
+        { "key": "D", "text": "whom" }
+      ],
+      "answer": "A",
+      "explanation": "先行词 the girl 指人，关系词在从句中作 won 的主语，用 who，也可以用 that。B which 只能指物；D whom 只能作宾语，而这里从句缺的是主语。正确答案是 A。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170102",
+      "chapterId": "c17",
+      "kpId": "k1701",
+      "type": "single",
+      "stem": "This is the book ______ I borrowed from the library yesterday.",
+      "options": [
+        { "key": "A", "text": "who" },
+        { "key": "B", "text": "whose" },
+        { "key": "C", "text": "which" },
+        { "key": "D", "text": "whom" }
+      ],
+      "answer": "C",
+      "explanation": "先行词 the book 指物，关系词在从句中作 borrowed 的宾语，用 which，也可以用 that。A who 和 D whom 只能指人；B whose 后面必须接名词，不能单独作宾语。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170103",
+      "chapterId": "c17",
+      "kpId": "k1701",
+      "type": "single",
+      "stem": "I met a writer ______ novels are very popular among young people.",
+      "options": [
+        { "key": "A", "text": "who" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "whose" },
+        { "key": "D", "text": "that" }
+      ],
+      "answer": "C",
+      "explanation": "从句中 novels 是名词，前面缺少「他的」这层所属关系，用 whose 表所属，whose novels 相当于 his novels。A who 和 D that 都不能直接修饰名词；B which 指物，不能表示人的所属。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170104",
+      "chapterId": "c17",
+      "kpId": "k1701",
+      "type": "single",
+      "stem": "The teacher ______ I spoke yesterday gave me some advice.",
+      "options": [
+        { "key": "A", "text": "who" },
+        { "key": "B", "text": "that" },
+        { "key": "C", "text": "whom" },
+        { "key": "D", "text": "to whom" }
+      ],
+      "answer": "D",
+      "explanation": "speak to sb 是固定搭配，介词 to 不能丢；介词提到关系词前面时，指人只能用 whom，所以用 to whom。A who 和 B that 都不能放在介词后；C 缺少介词 to，spoke 后面要接 to 才能跟人连用。正确答案是 D。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170105",
+      "chapterId": "c17",
+      "kpId": "k1701",
+      "type": "single",
+      "stem": "下列句子中，定语从句使用正确的是",
+      "options": [
+        { "key": "A", "text": "The man who he lives next door is a doctor." },
+        { "key": "B", "text": "The man who lives next door is a doctor." },
+        { "key": "C", "text": "The man whom lives next door is a doctor." },
+        { "key": "D", "text": "The man which lives next door is a doctor." }
+      ],
+      "answer": "B",
+      "explanation": "B 中 who 在从句中作 lives 的主语，结构完整。A 在关系词后多了一个主语 he，主语重复；C whom 只能作宾语，不能作主语；D which 不能指人。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "error_spot"
+    },
+    {
+      "id": "q170106",
+      "chapterId": "c17",
+      "kpId": "k1701",
+      "type": "single",
+      "stem": "The song ______ he sang at the party last night touched everyone.",
+      "options": [
+        { "key": "A", "text": "who" },
+        { "key": "B", "text": "whose" },
+        { "key": "C", "text": "that" },
+        { "key": "D", "text": "what" }
+      ],
+      "answer": "C",
+      "explanation": "先行词 the song 指物，关系词在从句中作 sang 的宾语，用 that，也可以用 which。A who 只能指人；D what 不能引导定语从句，因为前面已经有了先行词 the song。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170107",
+      "chapterId": "c17",
+      "kpId": "k1701",
+      "type": "single",
+      "stem": "I have many friends, some of ______ are doctors.",
+      "options": [
+        { "key": "A", "text": "them" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "whom" },
+        { "key": "D", "text": "who" }
+      ],
+      "answer": "C",
+      "explanation": "逗号后是非限制性定语从句，介词 of 后面指人要用 whom，some of whom 意思是「其中一些」。A them 是代词，不能把两个句子连接起来；D who 不能作介词宾语；B which 只能指物。正确答案是 C。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170201",
+      "chapterId": "c17",
+      "kpId": "k1702",
+      "type": "single",
+      "stem": "I still remember the day ______ we first met in Beijing.",
+      "options": [
+        { "key": "A", "text": "which" },
+        { "key": "B", "text": "when" },
+        { "key": "C", "text": "where" },
+        { "key": "D", "text": "why" }
+      ],
+      "answer": "B",
+      "explanation": "先行词 the day 指时间，从句 we first met 结构完整，不缺主语或宾语，缺的是时间状语，所以用关系副词 when。A which 要在从句中作主语或宾语；C where 指地点；D why 指原因。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170202",
+      "chapterId": "c17",
+      "kpId": "k1702",
+      "type": "single",
+      "stem": "This is the village ______ my grandparents have lived for over thirty years.",
+      "options": [
+        { "key": "A", "text": "which" },
+        { "key": "B", "text": "that" },
+        { "key": "C", "text": "where" },
+        { "key": "D", "text": "when" }
+      ],
+      "answer": "C",
+      "explanation": "先行词 the village 指地点，live 是不及物动词，从句结构完整，缺地点状语，用 where，相当于 in which。A which 和 B that 必须充当主语或宾语；D when 指时间。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170203",
+      "chapterId": "c17",
+      "kpId": "k1702",
+      "type": "single",
+      "stem": "Nobody knows the reason ______ he refused such a good offer.",
+      "options": [
+        { "key": "A", "text": "which" },
+        { "key": "B", "text": "why" },
+        { "key": "C", "text": "where" },
+        { "key": "D", "text": "what" }
+      ],
+      "answer": "B",
+      "explanation": "先行词是 the reason，从句 he refused such a good offer 已经完整，缺的是原因状语，用 why，相当于 for which。A which 要在从句中作成分；C where 指地点；D what 不能引导定语从句。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170204",
+      "chapterId": "c17",
+      "kpId": "k1702",
+      "type": "single",
+      "stem": "This is the house ______ he bought last year.",
+      "options": [
+        { "key": "A", "text": "where" },
+        { "key": "B", "text": "when" },
+        { "key": "C", "text": "which" },
+        { "key": "D", "text": "why" }
+      ],
+      "answer": "C",
+      "explanation": "从句 he bought last year 中 bought 缺宾语，房子是被买的，所以要用关系代词 which，也可以用 that，不能用关系副词。A where 只能作地点状语，无法补足 bought 的宾语；B when 和 D why 更不符合。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170205",
+      "chapterId": "c17",
+      "kpId": "k1702",
+      "type": "single",
+      "stem": "下列句子中，关系词使用正确的是",
+      "options": [
+        { "key": "A", "text": "I still remember the day when we spent together." },
+        { "key": "B", "text": "I still remember the day which we spent together." },
+        { "key": "C", "text": "I still remember the day where we spent together." },
+        { "key": "D", "text": "I still remember the day why we spent together." }
+      ],
+      "answer": "B",
+      "explanation": "spend 是及物动词，从句 we spent together 缺宾语，要用 which 指代 the day。A 用 when 后从句仍然缺宾语；C where 指地点；D why 指原因，三者都不能补足 spend 的宾语。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q170206",
+      "chapterId": "c17",
+      "kpId": "k1702",
+      "type": "single",
+      "stem": "I don't like the way ______ he talks to his parents.",
+      "options": [
+        { "key": "A", "text": "how" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "that" },
+        { "key": "D", "text": "what" }
+      ],
+      "answer": "C",
+      "explanation": "the way 后接定语从句时用 that 或 in which，也可以不用关系词，但不能用 how。A how 不能与先行词 the way 同时使用；B which 需与介词 in 搭配成 in which；D what 不能引导定语从句。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170207",
+      "chapterId": "c17",
+      "kpId": "k1702",
+      "type": "single",
+      "stem": "He has reached a point ______ he can no longer control his temper.",
+      "options": [
+        { "key": "A", "text": "which" },
+        { "key": "B", "text": "where" },
+        { "key": "C", "text": "when" },
+        { "key": "D", "text": "that" }
+      ],
+      "answer": "B",
+      "explanation": "先行词 a point 是抽象名词，表示「某种境地」，从句结构完整，缺地点状语，用 where 引导定语从句。A which 和 D that 必须在从句中作主语或宾语；C when 指时间，不能表示「在某种境地中」。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170301",
+      "chapterId": "c17",
+      "kpId": "k1703",
+      "type": "single",
+      "stem": "He passed the exam, ______ made his parents very happy.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "what" },
+        { "key": "D", "text": "it" }
+      ],
+      "answer": "B",
+      "explanation": "逗号后是非限制性定语从句，指代前面整个主句「他通过了考试」这件事，用 which，且从句谓语用单数 made。A that 不能引导非限制性定语从句；D it 是代词，不能把两个句子连接起来。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170302",
+      "chapterId": "c17",
+      "kpId": "k1703",
+      "type": "single",
+      "stem": "My brother, ______ lives in Shenzhen, is a doctor.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "who" },
+        { "key": "D", "text": "whom" }
+      ],
+      "answer": "C",
+      "explanation": "逗号之间是非限制性定语从句，先行词 my brother 指人，关系词在从句中作 lives 的主语，用 who。A that 不能用于非限制性从句；B which 指物；D whom 只能作宾语。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170303",
+      "chapterId": "c17",
+      "kpId": "k1703",
+      "type": "single",
+      "stem": "______ is known to all, the earth moves around the sun.",
+      "options": [
+        { "key": "A", "text": "It" },
+        { "key": "B", "text": "Which" },
+        { "key": "C", "text": "As" },
+        { "key": "D", "text": "That" }
+      ],
+      "answer": "C",
+      "explanation": "句首需要一个能指代后面整个主句、表示「正如」的关系词，用 As，构成 As is known to all 这一固定结构。B which 引导的非限制性从句一般不放在句首；A It 和 D That 都不能这样连接两个分句。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170304",
+      "chapterId": "c17",
+      "kpId": "k1703",
+      "type": "single",
+      "stem": "The book, ______ I bought last week, is really worth reading.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "what" },
+        { "key": "D", "text": "whose" }
+      ],
+      "answer": "B",
+      "explanation": "逗号之间是非限制性定语从句，先行词 the book 指物，关系词作 bought 的宾语，用 which。A that 不能用于逗号后的非限制性从句；C what 不能引导定语从句；D whose 后面必须接名词。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170305",
+      "chapterId": "c17",
+      "kpId": "k1703",
+      "type": "single",
+      "stem": "下列句子中，非限制性定语从句使用正确的是",
+      "options": [
+        { "key": "A", "text": "The meeting, that lasted two hours, ended at five." },
+        { "key": "B", "text": "The meeting, which lasted two hours, ended at five." },
+        { "key": "C", "text": "The meeting, who lasted two hours, ended at five." },
+        { "key": "D", "text": "The meeting, what lasted two hours, ended at five." }
+      ],
+      "answer": "B",
+      "explanation": "B 中 which 指物，在非限制性从句中作 lasted 的主语，使用正确。A 在逗号后用了 that，非限制性从句不能用 that；C who 不能指物；D what 不能引导定语从句。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "error_spot"
+    },
+    {
+      "id": "q170306",
+      "chapterId": "c17",
+      "kpId": "k1703",
+      "type": "single",
+      "stem": "Mr. Li, ______ classes are always interesting, is loved by all his students.",
+      "options": [
+        { "key": "A", "text": "who" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "whose" },
+        { "key": "D", "text": "that" }
+      ],
+      "answer": "C",
+      "explanation": "逗号之间是非限制性定语从句，classes 与 Mr. Li 是所属关系，用 whose 修饰名词 classes。A who 后面不能直接接名词；B which 指物；D that 不能用于非限制性定语从句。正确答案是 C。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q170307",
+      "chapterId": "c17",
+      "kpId": "k1703",
+      "type": "single",
+      "stem": "The students, most of ______ had finished the test, left the classroom quietly.",
+      "options": [
+        { "key": "A", "text": "them" },
+        { "key": "B", "text": "whom" },
+        { "key": "C", "text": "which" },
+        { "key": "D", "text": "who" }
+      ],
+      "answer": "B",
+      "explanation": "逗号后是非限制性定语从句，介词 of 后面指人要用 whom，most of whom 意思是「其中大多数人」。A them 是代词，不能连接两个句子；D who 不能作介词宾语；C which 只能指物。正确答案是 B。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

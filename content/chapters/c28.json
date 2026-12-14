@@ -1,0 +1,170 @@
+{
+  "chapter": {
+    "id": "c28",
+    "title": "广东专升本真题训练",
+    "subtitle": "整卷限时训练与错题复盘法",
+    "summary": "本章按广东专升本英语的卷面结构做等效训练，不提供来源不明的所谓真题原文：讲清各题型的时间分配、整卷限时的做法、错题复盘的三步流程，并用真题风格的综合单选题练习时态、非谓语、从句、主谓一致等高频考点。",
+    "examNote": "整卷节奏比单题正确率更影响最终分数，本章题目全部为自编的真题风格综合题，重点练审题顺序与时间控制。",
+    "knowledgePoints": [
+      {
+        "id": "k2801",
+        "title": "真题训练策略与整卷节奏",
+        "oneLiner": "按考试时间做整卷并复盘错题的方法",
+        "content": {
+          "core": [
+            "广东专升本英语按题型分配时间：单选与词汇题每题控制在半分钟，阅读每篇八到十分钟，翻译与写作留足三十分钟。",
+            "限时训练要按整卷做，而不是拆开做单题，这样才能暴露时间分配和心态上的问题。",
+            "错题复盘分三步：记考点、写错因、隔三天重做，只对答案不算复盘。",
+            "没有真题原文时，用同一考点的自编题做等效训练，重点练审题顺序和时间感。",
+            "考场节奏：先易后难，遇到两分钟没有思路的题先标记跳过，最后统一检查。"
+          ],
+          "structure": [
+            { "pattern": "单选题四步：找谓语 → 定时态 → 查主谓 → 看特殊结构", "note": "按固定顺序走一遍，比凭语感更稳。" },
+            { "pattern": "阅读三遍：看题干 → 定位读句 → 核对选项", "note": "每篇控制在八到十分钟，不要逐词翻译。" },
+            { "pattern": "错题记录：考点 + 错因 + 重做日期", "note": "复盘时按考点归类，能看出重复出错的地方。" }
+          ],
+          "usage": [
+            "考前一个月每周做一套整卷，严格按考试时间开始和结束。",
+            "做完后先自己对答案，再回原文找每道错题的依据句。",
+            "把同类错题集中重做，直到连续两次全对再换考点。"
+          ],
+          "changes": [
+            "训练初期可以拆题型做，熟练后必须改成整卷限时，时间压力本身就是训练内容。",
+            "错题重做的间隔按三天、一周、两周逐步拉长，避免只记住答案。"
+          ],
+          "pitfalls": [
+            "只做题不复盘，错了就翻下一页。正确做法是每道错题写下考点和错因。",
+            "平时不限时，考场上才发现阅读做不完。正确做法是从第二次训练起就计时。",
+            "把自编题当成原题背答案。正确做法是把它们当作同考点的练习，重点记规则。",
+            "一篇阅读超过十五分钟还在死磕。正确做法是先标记，做完其他题再回来。"
+          ],
+          "examples": [
+            { "en": "By the time we got to the cinema, the film had already begun.", "cn": "我们到电影院时，电影已经开始了。", "note": "过去完成时表示「过去的过去」。" },
+            { "en": "It was not until midnight that the rain stopped.", "cn": "直到半夜雨才停。", "note": "not until 的强调句结构。" },
+            { "en": "The number of students taking the exam is increasing.", "cn": "参加考试的学生人数在增加。", "note": "the number of 后接单数谓语。" }
+          ],
+          "contrast": [
+            { "a": "the number of（单数谓语）", "b": "a number of（复数谓语）", "diff": "the number of 指「……的数量」，a number of 指「许多」，两处的谓语单复数不同。" },
+            { "a": "had done（过去完成时）", "b": "have done（现在完成时）", "diff": "had done 的参照点是过去，have done 的参照点是现在。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q280101",
+      "chapterId": "c28",
+      "kpId": "k2801",
+      "type": "single",
+      "stem": "When I arrived at the station, the train ______ already left.",
+      "options": [
+        { "key": "A", "text": "has" },
+        { "key": "B", "text": "had" },
+        { "key": "C", "text": "was" },
+        { "key": "D", "text": "is" }
+      ],
+      "answer": "B",
+      "explanation": "到达车站是过去的事，火车离开发生在「到达」之前，属于「过去的过去」，用过去完成时 had left。A 项现在完成时的参照点是现在；C 项 was left 表被动，火车不会「被离开」；D 项 is 与全句的过去语境冲突。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q280102",
+      "chapterId": "c28",
+      "kpId": "k2801",
+      "type": "single",
+      "stem": "______ the report twice, he found several spelling mistakes in it.",
+      "options": [
+        { "key": "A", "text": "To check" },
+        { "key": "B", "text": "Checking" },
+        { "key": "C", "text": "Having checked" },
+        { "key": "D", "text": "Checked" }
+      ],
+      "answer": "C",
+      "explanation": "句子的谓语是 found，前面用非谓语；检查报告发生在发现错误之前，所以用完成式 Having checked。B 项 Checking 表示正在检查，与已经检查两遍不符；A 项 To check 表目的；D 项 Checked 表被动，报告不会主动检查。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q280103",
+      "chapterId": "c28",
+      "kpId": "k2801",
+      "type": "single",
+      "stem": "Twenty percent of the students in our class ______ from the countryside, and most of them live in the school dormitory.",
+      "options": [
+        { "key": "A", "text": "come" },
+        { "key": "B", "text": "comes" },
+        { "key": "C", "text": "coming" },
+        { "key": "D", "text": "has come" }
+      ],
+      "answer": "A",
+      "explanation": "百分数 of 加复数名词作主语时，谓语用复数，所以是 come。B 项 comes 按单数处理；C 项 coming 不能单独作谓语；D 项 has come 既按单数又用完成时，与 from the countryside 表示状态的用法不符。",
+      "difficulty": "medium",
+      "errorTypes": ["agreement", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q280104",
+      "chapterId": "c28",
+      "kpId": "k2801",
+      "type": "single",
+      "stem": "Do you still remember the day ______ we first met in primary school?",
+      "options": [
+        { "key": "A", "text": "when" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "where" },
+        { "key": "D", "text": "what" }
+      ],
+      "answer": "A",
+      "explanation": "先行词 the day 表时间，定语从句 we first met in primary school 成分完整，只缺时间状语，所以用关系副词 when，相当于 on which。B 项 which 在从句中要作主语或宾语；C 项 where 表地点；D 项 what 不能引导定语从句。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q280105",
+      "chapterId": "c28",
+      "kpId": "k2801",
+      "type": "single",
+      "stem": "Had it not been for your timely help, we ______ the project on time.",
+      "options": [
+        { "key": "A", "text": "would not finish" },
+        { "key": "B", "text": "would not have finished" },
+        { "key": "C", "text": "did not finish" },
+        { "key": "D", "text": "will not finish" }
+      ],
+      "answer": "B",
+      "explanation": "Had it not been for 是 if it had not been for 的倒装形式，表示与过去事实相反的虚拟，主句用 would have done，所以是 would not have finished。A 项对应与现在相反；C 项是陈述语气；D 项是将来时，都不符合这个结构。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "tense"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q280106",
+      "chapterId": "c28",
+      "kpId": "k2801",
+      "type": "single",
+      "stem": "All things ______, the plan he made seems more practical than ours.",
+      "options": [
+        { "key": "A", "text": "considered" },
+        { "key": "B", "text": "considering" },
+        { "key": "C", "text": "to consider" },
+        { "key": "D", "text": "consider" }
+      ],
+      "answer": "A",
+      "explanation": "All things considered 是独立主格结构，things 与 consider 是被动关系，用过去分词 considered，意思是「从各方面考虑」。B 项 considering 表主动；C 项 to consider 表将来或目的；D 项动词原形不能与前面的名词构成独立结构。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

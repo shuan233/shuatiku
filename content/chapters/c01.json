@@ -1,0 +1,370 @@
+{
+  "chapter": {
+    "id": "c01",
+    "title": "词性与句子成分",
+    "subtitle": "先看懂每个词在句中的角色",
+    "summary": "本章先建立英语语法的坐标系：判断一个词属于哪种词性，再判断它在句中充当主语、谓语、宾语、表语、定语、状语还是补语。词性和句子成分是后面所有时态、从句和非谓语题目的地基，看懂成分才能判断空格该填什么。",
+    "examNote": "广东专升本单选题常用「空格在主语、宾语或定语位置」的方式考查词性判断，也会给出句子让考生指出某一部分充当什么成分，属于必须拿分的基础题。",
+    "knowledgePoints": [
+      {
+        "id": "k0101",
+        "title": "十大词性：名词、代词、动词、形容词、副词、介词、连词、冠词、数词、感叹词",
+        "oneLiner": "判断词性要看它在句中做什么，而不是只看词形。",
+        "content": {
+          "core": [
+            "英语的词性由它在句中的作用决定，同一个词在不同句子里可以属于不同词性，例如 water 既可作名词「水」，也可作动词「浇水」。",
+            "名词表示人、事物或概念，前面可以加冠词或形容词，后面可以加 -s 变复数；代词代替名词，有人称、格和数的变化。",
+            "动词表示动作或状态，是句子的核心，有时态和第三人称单数变化；形容词修饰名词或作表语，副词修饰动词、形容词或整个句子。",
+            "介词后面必须接名词、代词或动名词，构成介词短语；连词连接单词、短语或句子；冠词只有 a、an、the 三个。",
+            "数词表示数量或顺序，感叹词独立于句子之外表达情绪，不充当句子成分。"
+          ],
+          "structure": [
+            { "pattern": "形容词 + 名词", "note": "形容词作定语放在名词前，说明「什么样的」，如 a careful driver。" },
+            { "pattern": "动词 + 副词", "note": "副词修饰动作，说明方式、程度或时间，如 drive carefully。" },
+            { "pattern": "介词 + 名词 / 代词 / 动名词", "note": "介词后面必须是名词性成分，不能直接接动词原形，如 look forward to seeing you。" }
+          ],
+          "usage": [
+            "判断一个词是什么词性时，先看它在句中修饰谁、被谁修饰。",
+            "阅读长句时先标出名词和动词，句子的主干就清楚了。",
+            "写作时形容词和副词不能互换：修饰名词用形容词，修饰动词用副词。"
+          ],
+          "changes": [
+            "形容词后加 -ly 常变成副词：quick 变 quickly，careful 变 carefully；但 friendly、lovely 本身是形容词。",
+            "同一个词形可以兼属几类：fast 既可作形容词 a fast train，也可作副词 run fast；water 既可作名词也可作动词。",
+            "后缀可以提示词性：-tion、-ment、-ness 多为名词，-ful、-ous、-able 多为形容词，-ly 多为副词。"
+          ],
+          "pitfalls": [
+            "把 -ly 结尾的词一律当副词：friendly、lovely、lonely 是形容词，不能说 He smiled friendly，应说 He gave a friendly smile。",
+            "介词后接动词原形：look forward to see you 错，to 在这里是介词，应接 seeing。",
+            "系动词后误用副词：The soup tastes nicely 错，tastes 是系动词，应接形容词 nice。",
+            "只凭拼写判断词性：在 They water the flowers 中 water 是动词，不能译成「水」。"
+          ],
+          "examples": [
+            { "en": "The children water the flowers every morning before school.", "cn": "孩子们每天早上上学前给花浇水。", "note": "water 在这里作动词，意为「浇水」。" },
+            { "en": "She speaks English very fast, and her sister speaks slowly.", "cn": "她英语说得很快，而她妹妹说得很慢。", "note": "fast 和 slowly 都修饰动词 speak，作副词。" },
+            { "en": "The waiter gave us a friendly smile at the door.", "cn": "服务员在门口朝我们友好地笑了笑。", "note": "friendly 是形容词，修饰名词 smile。" },
+            { "en": "Reading English newspapers is a good way to learn new words.", "cn": "读英文报纸是学习新单词的好方法。", "note": "reading 是动名词，起名词作用。" }
+          ],
+          "contrast": [
+            { "a": "形容词作定语", "b": "副词作状语", "diff": "形容词修饰名词，说明人或物「什么样的」；副词修饰动词、形容词或整句，说明「怎样、何时、何地」。" },
+            { "a": "介词 to", "b": "不定式符号 to", "diff": "介词 to 后面接名词或动名词，如 look forward to seeing you；不定式符号 to 后面接动词原形，如 want to see you。" }
+          ]
+        }
+      },
+      {
+        "id": "k0102",
+        "title": "句子成分：主、谓、宾、表、定、状、补",
+        "oneLiner": "找谓语、划主干，再判断剩下的成分是什么。",
+        "content": {
+          "core": [
+            "主语是句子谈论的对象，常由名词、代词、数词、动名词、不定式或从句充当，通常位于句首。",
+            "谓语说明主语的动作或状态，由动词或动词短语充当，一个简单句只有一个谓语（并列谓语除外）。",
+            "宾语是动作的承受者，位于及物动词或介词之后；表语位于系动词之后，说明主语的身份、性质或状态。",
+            "定语修饰名词或代词，单个词放在名词前，介词短语、不定式或从句放在名词后；状语修饰动词、形容词或全句，位置比较灵活。",
+            "补语补充说明宾语或主语，去掉后句意不完整，例如 We made him happy 中的 happy。"
+          ],
+          "structure": [
+            { "pattern": "主语 + 谓语 + 宾语", "note": "先找谓语动词，再往前找主语、往后找宾语，这是句子的主干。" },
+            { "pattern": "主语 + 系动词 + 表语", "note": "be 动词和 become、look、smell 等系动词后面接表语，不是宾语。" },
+            { "pattern": "名词 + 后置定语（介词短语 / 分词 / 从句）", "note": "修饰名词的短语放在名词后面，如 the girl in red、the boy standing there。" },
+            { "pattern": "状语（时间 / 地点 / 方式）+ 主干", "note": "状语可以放在句首、句中或句末，句首状语后常用逗号隔开。" }
+          ],
+          "usage": [
+            "分析长句时先划出主谓宾或主系表，剩余部分再判断是定语还是状语。",
+            "判断修饰关系：修饰名词的是定语，修饰动词或整句的是状语。",
+            "写作时主语不能缺，也不能用介词短语或副词充当主语。"
+          ],
+          "changes": [
+            "定语的位置：单个词前置，短语和从句后置，如 a beautiful garden 与 the garden behind the house。",
+            "动名词或不定式作主语时，谓语动词用第三人称单数。",
+            "状语可以移到句首表示强调，如 Every morning he runs five kilometers."
+          ],
+          "pitfalls": [
+            "把句首的介词短语当主语：In the morning, he runs 中 in the morning 是状语，主语是 he。",
+            "把 be 动词后的成分当宾语：She is a teacher 中 a teacher 是表语。",
+            "把定语当状语：The man in the room is my uncle 中 in the room 修饰 the man，是定语。",
+            "认为主语只能是名词：Reading aloud helps 中 reading 是动名词作主语。"
+          ],
+          "examples": [
+            { "en": "Reading English aloud every morning helps you remember new words.", "cn": "每天早上朗读英语有助于你记住新单词。", "note": "Reading 是动名词作主语，谓语用 helps。" },
+            { "en": "The girl standing by the door is my cousin from Guangzhou.", "cn": "站在门口的那个女孩是我来自广州的表妹。", "note": "standing by the door 是现在分词短语作后置定语。" },
+            { "en": "He put the books on the desk carefully before leaving.", "cn": "他离开前小心地把书放在桌子上。", "note": "on the desk 是地点状语，carefully 是方式状语。" },
+            { "en": "What he said at the meeting surprised everyone.", "cn": "他在会上说的话让所有人都很惊讶。", "note": "What he said at the meeting 是主语从句。" }
+          ],
+          "contrast": [
+            { "a": "定语", "b": "状语", "diff": "定语修饰名词，回答「什么样的」；状语修饰动词、形容词或整句，回答「何时、何地、怎样」。" },
+            { "a": "表语", "b": "宾语", "diff": "表语在系动词后说明主语的身份或状态；宾语在及物动词后表示动作的对象。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q010101",
+      "chapterId": "c01",
+      "kpId": "k0101",
+      "type": "single",
+      "stem": "The students listened to the teacher ______ and took notes.",
+      "options": [
+        { "key": "A", "text": "careful" },
+        { "key": "B", "text": "care" },
+        { "key": "C", "text": "carefully" },
+        { "key": "D", "text": "carefulness" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。空格修饰动词 listened，说明听讲的方式，要用副词 carefully。A 项 careful 是形容词，只能修饰名词或作表语；B 项 care 是名词或动词；D 项 carefulness 是名词，都不能修饰动词。",
+      "difficulty": "easy",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q010102",
+      "chapterId": "c01",
+      "kpId": "k0101",
+      "type": "single",
+      "stem": "The word 'beautiful' in 'She has a beautiful voice' is a(n) ______.",
+      "options": [
+        { "key": "A", "text": "adjective" },
+        { "key": "B", "text": "adverb" },
+        { "key": "C", "text": "noun" },
+        { "key": "D", "text": "verb" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。beautiful 修饰名词 voice，说明声音的性质，是形容词作定语。B 项副词不能修饰名词，不能说 a beautifully voice；C 项的名词形式是 beauty；D 项动词形式是 beautify，都与 beautiful 的词形不符。",
+      "difficulty": "easy",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q010103",
+      "chapterId": "c01",
+      "kpId": "k0101",
+      "type": "single",
+      "stem": "The teacher explained the rule ______ so that everyone could understand it.",
+      "options": [
+        { "key": "A", "text": "clear" },
+        { "key": "B", "text": "clearly" },
+        { "key": "C", "text": "clearness" },
+        { "key": "D", "text": "clearing" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。空格修饰动词 explained，说明解释得清楚与否，要用副词 clearly。A 项 clear 是形容词，不能修饰动词；C 项 clearness 是名词；D 项 clearing 是动名词或名词，都不能充当方式状语。",
+      "difficulty": "medium",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q010104",
+      "chapterId": "c01",
+      "kpId": "k0101",
+      "type": "single",
+      "stem": "The old man gave us a ______ smile and invited us to sit down.",
+      "options": [
+        { "key": "A", "text": "friend" },
+        { "key": "B", "text": "friendliness" },
+        { "key": "C", "text": "friends" },
+        { "key": "D", "text": "friendly" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。空格在冠词 a 和名词 smile 之间，需要形容词修饰名词，friendly 虽然以 -ly 结尾，但它是形容词。A 项 friend 是名词；B 项 friendliness 是名词；C 项 friends 是名词复数，都不能直接修饰 smile。",
+      "difficulty": "medium",
+      "errorTypes": ["part_of_speech", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q010105",
+      "chapterId": "c01",
+      "kpId": "k0101",
+      "type": "single",
+      "stem": "She is looking forward to ______ from her pen friend in Canada.",
+      "options": [
+        { "key": "A", "text": "hear" },
+        { "key": "B", "text": "heard" },
+        { "key": "C", "text": "hearing" },
+        { "key": "D", "text": "be heard" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。look forward to 中的 to 是介词，介词后面要接名词或动名词，所以用 hearing。A 项 hear 是动词原形；B 项 heard 是过去式或过去分词；D 项 be heard 是被动形式，都不能作介词宾语。",
+      "difficulty": "medium",
+      "errorTypes": ["part_of_speech", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q010106",
+      "chapterId": "c01",
+      "kpId": "k0101",
+      "type": "single",
+      "stem": "In 'He is a hard worker and works hard every day', the second 'hard' is used as a(n) ______.",
+      "options": [
+        { "key": "A", "text": "adverb" },
+        { "key": "B", "text": "adjective" },
+        { "key": "C", "text": "noun" },
+        { "key": "D", "text": "verb" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。第二个 hard 修饰动词 works，说明工作的方式，是副词。B 项形容词 hard 用在第一个位置修饰名词 worker；C 项名词不能放在动词后作方式状语；D 项动词不能修饰另一个动词。",
+      "difficulty": "hard",
+      "errorTypes": ["part_of_speech", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q010107",
+      "chapterId": "c01",
+      "kpId": "k0101",
+      "type": "single",
+      "stem": "His ______ of the accident was so clear that everyone understood it at once.",
+      "options": [
+        { "key": "A", "text": "describe" },
+        { "key": "B", "text": "descriptive" },
+        { "key": "C", "text": "description" },
+        { "key": "D", "text": "descriptively" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。空格前有物主代词 His，后面有 of 短语，需要名词作主语的中心词，description 是 describe 的名词形式。A 项 describe 是动词；B 项 descriptive 是形容词；D 项 descriptively 是副词，都不能被 His 修饰。",
+      "difficulty": "hard",
+      "errorTypes": ["part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q010201",
+      "chapterId": "c01",
+      "kpId": "k0102",
+      "type": "single",
+      "stem": "______ is my favourite subject at school, so I spend an hour on it every day.",
+      "options": [
+        { "key": "A", "text": "In the morning" },
+        { "key": "B", "text": "English" },
+        { "key": "C", "text": "Very much" },
+        { "key": "D", "text": "Carefully" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。主语要由名词、代词、动名词、不定式或从句充当，English 是专有名词，可以作主语。A 项是介词短语，只能作状语；C 项是副词短语，表示程度；D 项是副词，都不能作主语。",
+      "difficulty": "easy",
+      "errorTypes": ["sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q010202",
+      "chapterId": "c01",
+      "kpId": "k0102",
+      "type": "single",
+      "stem": "In 'The little girl is reading a storybook on the sofa', the object is ______.",
+      "options": [
+        { "key": "A", "text": "The little girl" },
+        { "key": "B", "text": "on the sofa" },
+        { "key": "C", "text": "is reading" },
+        { "key": "D", "text": "a storybook" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。is reading 是谓语，动作的承受者是 a storybook，所以它是宾语。A 项 The little girl 是主语；B 项 on the sofa 说明地点，是状语；C 项 is reading 是谓语部分，不是宾语。",
+      "difficulty": "easy",
+      "errorTypes": ["sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q010203",
+      "chapterId": "c01",
+      "kpId": "k0102",
+      "type": "single",
+      "stem": "______ English aloud every morning helps you remember new words.",
+      "options": [
+        { "key": "A", "text": "Read" },
+        { "key": "B", "text": "Reads" },
+        { "key": "C", "text": "Reading" },
+        { "key": "D", "text": "To reading" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。空格处需要一个能作主语的成分，reading 是动名词，起名词作用，谓语用单数 helps。A 项 Read 是动词原形，不能作主语；B 项 Reads 是谓语形式；D 项 To reading 结构错误，不定式应为 to read。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q010204",
+      "chapterId": "c01",
+      "kpId": "k0102",
+      "type": "single",
+      "stem": "In 'His mother is a doctor in the city hospital', the phrase 'a doctor' serves as the ______.",
+      "options": [
+        { "key": "A", "text": "object" },
+        { "key": "B", "text": "predicative" },
+        { "key": "C", "text": "subject" },
+        { "key": "D", "text": "attribute" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。is 是系动词，后面的 a doctor 说明主语 His mother 的身份，是表语。A 项宾语出现在及物动词后，表示动作的承受者；C 项主语是句首的 His mother；D 项定语修饰名词，不能放在系动词后说明主语。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "be_verb"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q010205",
+      "chapterId": "c01",
+      "kpId": "k0102",
+      "type": "single",
+      "stem": "In 'The children are playing football happily on the playground', the word 'happily' serves as a(n) ______.",
+      "options": [
+        { "key": "A", "text": "attribute" },
+        { "key": "B", "text": "object" },
+        { "key": "C", "text": "complement" },
+        { "key": "D", "text": "adverbial" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。happily 修饰动词 playing，说明玩得怎么样，是方式状语。A 项定语修饰名词；B 项宾语是动作的承受者 football；C 项补语补充说明宾语的状态，happily 并不修饰 football。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q010206",
+      "chapterId": "c01",
+      "kpId": "k0102",
+      "type": "single",
+      "stem": "In 'What he said at the meeting surprised everyone', the subject is ______.",
+      "options": [
+        { "key": "A", "text": "What he said at the meeting" },
+        { "key": "B", "text": "he" },
+        { "key": "C", "text": "everyone" },
+        { "key": "D", "text": "at the meeting" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。surprised 是谓语，它前面的 What he said at the meeting 是整个主语从句，说明「他说的话」让所有人惊讶。B 项 he 只是从句里的主语；C 项 everyone 是谓语动词的宾语；D 项 at the meeting 是地点状语。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q010207",
+      "chapterId": "c01",
+      "kpId": "k0102",
+      "type": "single",
+      "stem": "In 'The girl in the red dress spoke to us in a low voice', the phrase 'in a low voice' serves as a(n) ______.",
+      "options": [
+        { "key": "A", "text": "attribute" },
+        { "key": "B", "text": "adverbial" },
+        { "key": "C", "text": "object" },
+        { "key": "D", "text": "predicative" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。in a low voice 修饰动词 spoke，说明说话的方式，是方式状语。A 项定语修饰名词，句中的 in the red dress 才是修饰 the girl 的定语；C 项宾语是介词 to 后面的 us；D 项表语出现在系动词之后，本句没有系动词。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "chapter": {
+    "id": "c25",
+    "title": "阅读理解基础",
+    "subtitle": "阅读靠定位与题型识别得分",
+    "summary": "阅读理解的分不靠逐词翻译，而靠定位与题型识别。本章讲清主旨题、细节题、推断题、词义题、态度题的问法与做法，训练用题干关键词回原文找依据句，再识别同义替换，避免凭印象和常识答题。",
+    "examNote": "广东专升本英语阅读以三到四篇短文配选择题的形式出现，细节题占比最高，主旨题与推断题次之，词义题也常出现。",
+    "knowledgePoints": [
+      {
+        "id": "k2501",
+        "title": "阅读理解题型与定位技巧",
+        "oneLiner": "按题型回原文找依据句的阅读方法",
+        "content": {
+          "core": [
+            "先读题干再读文章：题干里的人名、数字、大写词是最好的定位路标。",
+            "细节题用关键词回原文定位，答案句通常在关键词出现的那一句或紧邻的下一句。",
+            "主旨题看首段、各段首句和结尾，正确选项要能覆盖全文，不能只是某一段的细节。",
+            "推断题不能选原文原句，要选由原文能推出、且不超出原文的结论。",
+            "词义题回到词所在的那一句，先看前后文的解释、举例或对比关系，再判断词义。"
+          ],
+          "structure": [
+            { "pattern": "According to the passage, what / when / why?", "note": "细节题的典型问法，答案在原文有明确对应句。" },
+            { "pattern": "What is the passage mainly about?", "note": "主旨题的典型问法，答案要覆盖全文而不是某一段。" },
+            { "pattern": "What can we infer from the passage?", "note": "推断题的问法，答案必须由原文推出，不能照抄原句。" },
+            { "pattern": "What does the word 'X' in the passage most probably mean?", "note": "词义题的问法，先定位该词所在的句子。" }
+          ],
+          "usage": [
+            "考试时先花一分钟扫题干，圈出人名、时间、地点等定位词。",
+            "找不到定位词时，按段落顺序往下读，题目的顺序通常与原文顺序一致。",
+            "两个选项都像对的时候，选与原文表述最接近、范围最小的那个。"
+          ],
+          "changes": [
+            "题干关键词在原文里可能换成同义词，如 buy 换成 purchase，定位要按意思找而不是按形状找。",
+            "数字题要核对单位（分钟、小时、天），必要时做一步简单的加减。"
+          ],
+          "pitfalls": [
+            "凭常识选答案，不回到原文核对。正确做法是每个选项都在原文找到依据句。",
+            "把只在某一段出现的细节当成主旨。正确做法是看完首尾段和各段首句再定主旨。",
+            "推断题选了原文原句的同义改写，但这句话本身不是推断。正确做法是选需要结合两句以上信息才能得出的结论。",
+            "词义题按自己背过的第一个意思选。正确做法是按该词在句中的上下文判断。"
+          ],
+          "examples": [
+            { "en": "The library now closes at nine in the evening.", "cn": "图书馆现在晚上九点关门。", "note": "细节题的答案句，数字信息明确。" },
+            { "en": "What is the passage mainly about?", "cn": "这篇文章主要讲什么？", "note": "主旨题的典型问法。" },
+            { "en": "The word hesitant in the passage most probably means uncertain.", "cn": "文中的 hesitant 最可能表示「不确定」。", "note": "词义题要回到该词所在句判断。" }
+          ],
+          "contrast": [
+            { "a": "细节题", "b": "推断题", "diff": "细节题的答案能在原文直接找到，推断题的答案要由原文推出而不能照抄。" },
+            { "a": "主旨题", "b": "细节题", "diff": "主旨题看全篇结构，细节题只看定位到的那一句。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q250101",
+      "chapterId": "c25",
+      "kpId": "k2501",
+      "type": "single",
+      "stem": "The city library has extended its opening hours this summer. It now opens at eight in the morning and closes at nine in the evening, two hours later than before. According to the passage, when does the library close this summer?",
+      "options": [
+        { "key": "A", "text": "At six in the evening." },
+        { "key": "B", "text": "At eight in the evening." },
+        { "key": "C", "text": "At nine in the evening." },
+        { "key": "D", "text": "At ten in the evening." }
+      ],
+      "answer": "C",
+      "explanation": "原文明确写到 closes at nine in the evening，直接对应 C。B 项把原文的开馆时间 eight in the morning 误当成关门时间；D 项把「比原来晚两小时」这个信息再往后加两小时；A 项在原文没有依据。细节题要回到原文核对具体数字。",
+      "difficulty": "easy",
+      "errorTypes": ["careless", "vocabulary"],
+      "source": "自编·考试专项",
+      "pattern": "reading_detail"
+    },
+    {
+      "id": "q250102",
+      "chapterId": "c25",
+      "kpId": "k2501",
+      "type": "single",
+      "stem": "Every morning, Minnie writes down three things she wants to finish that day. She checks the list before bed and moves unfinished tasks to the next day. This habit helps her stay organized and feel less worried. What is the passage mainly about?",
+      "options": [
+        { "key": "A", "text": "Why Minnie gets up early every day." },
+        { "key": "B", "text": "A daily habit that helps Minnie stay organized." },
+        { "key": "C", "text": "How Minnie makes friends at work." },
+        { "key": "D", "text": "The best time to go to bed." }
+      ],
+      "answer": "B",
+      "explanation": "原文三句都围绕「写清单—核对—顺延」这一日常习惯及其作用展开，B 概括了全文。A 项只涉及 morning，原文并没有提起床时间；C 项与原文无关；D 项只是细节，而且原文说的是 before bed，并未讨论睡觉时间。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "careless"],
+      "source": "自编·考试专项",
+      "pattern": "reading_main"
+    },
+    {
+      "id": "q250103",
+      "chapterId": "c25",
+      "kpId": "k2501",
+      "type": "single",
+      "stem": "When the coach asked who wanted to try the new training programme, Jack was hesitant at first. He was not sure whether his knee could take the extra work. After talking with his doctor, however, he decided to give it a try. What does the word 'hesitant' most probably mean?",
+      "options": [
+        { "key": "A", "text": "Not sure and slow to decide." },
+        { "key": "B", "text": "Very excited and ready to start." },
+        { "key": "C", "text": "Angry and unwilling to talk." },
+        { "key": "D", "text": "Too tired to move." }
+      ],
+      "answer": "A",
+      "explanation": "紧接的一句 He was not sure whether his knee could take the extra work 就是在解释 hesitant，说明他拿不准，所以 A 正确。B 项与 not sure 矛盾；C 项「生气」在原文没有依据；D 项把「不确定」误解成身体太累。",
+      "difficulty": "medium",
+      "errorTypes": ["vocabulary", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "reading_vocab"
+    },
+    {
+      "id": "q250104",
+      "chapterId": "c25",
+      "kpId": "k2501",
+      "type": "single",
+      "stem": "Sarah's garden used to be covered with old boxes and broken chairs. Last spring she cleared the rubbish and planted tomatoes and flowers. Now she often sits there after work, and her neighbours stop to talk with her. What can we infer about Sarah?",
+      "options": [
+        { "key": "A", "text": "She sells vegetables for a living." },
+        { "key": "B", "text": "She has turned the garden into a pleasant place to relax." },
+        { "key": "C", "text": "She moved to a new house last year." },
+        { "key": "D", "text": "She dislikes talking with her neighbours." }
+      ],
+      "answer": "B",
+      "explanation": "原文说她清理垃圾、种菜种花，之后常在园子里坐，邻居也来聊天，由此可以推出园子变得舒适。A 项「卖菜为生」原文没有依据；C 项搬家原文未提；D 项与 her neighbours stop to talk with her 正好相反。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "careless"],
+      "source": "自编·考试专项",
+      "pattern": "reading_inference"
+    },
+    {
+      "id": "q250105",
+      "chapterId": "c25",
+      "kpId": "k2501",
+      "type": "single",
+      "stem": "Some students believe that reading fast is the same as reading well. In fact, speed only helps when the reader can still catch the main idea. A slow reader who understands a text is better off than a fast one who cannot explain what he has just read. What is the writer's attitude towards reading fast?",
+      "options": [
+        { "key": "A", "text": "It is the most important reading skill." },
+        { "key": "B", "text": "It is useful only when understanding is kept." },
+        { "key": "C", "text": "It should never be taught in schools." },
+        { "key": "D", "text": "It is much easier to learn than slow reading." }
+      ],
+      "answer": "B",
+      "explanation": "原文 speed only helps when the reader can still catch the main idea 直接表明只有理解还在，快读才有用，B 与之对应。A 项与作者观点相反；C 项语气过强，原文没有说完全不教快读；D 项把难易比较加进原文，属于无中生有。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "vocabulary"],
+      "source": "自编·考试专项",
+      "pattern": "reading_inference"
+    },
+    {
+      "id": "q250106",
+      "chapterId": "c25",
+      "kpId": "k2501",
+      "type": "single",
+      "stem": "In many Chinese cities, shared bicycles are easy to find near subway stations. Riders pay only a small fee for each trip, and they can leave the bike at any marked area. However, some people park them in the middle of the pavement, which troubles blind people and wheelchair users. What does the passage suggest about shared bicycles?",
+      "options": [
+        { "key": "A", "text": "They bring convenience as well as trouble." },
+        { "key": "B", "text": "They are too expensive for most people." },
+        { "key": "C", "text": "They should be kept only in parks." },
+        { "key": "D", "text": "They are no longer popular in cities." }
+      ],
+      "answer": "A",
+      "explanation": "前半部分讲随取随还、费用低，后半部分用 However 引出乱停带来的问题，所以 A 同时概括了两面。B 项与 only a small fee 矛盾；C 项原文只说停在 marked area，没有要求只放公园；D 项 popularity 在原文没有提到。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "careless"],
+      "source": "自编·考试专项",
+      "pattern": "reading_main"
+    }
+  ]
+}

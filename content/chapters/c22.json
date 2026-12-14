@@ -1,0 +1,663 @@
+{
+  "chapter": {
+    "id": "c22",
+    "title": "综合语法应用",
+    "subtitle": "先找主干再定考点，四步做完一道题",
+    "summary": "综合题不是新语法，而是把时态、主谓一致、非谓语、从句语序和冠词混在一个句子里考。本章训练四步解题顺序：先找谓语动词、再定时态、接着查主谓一致、最后看特殊结构，并集中处理专升本单选题里最高频的五个陷阱。",
+    "examNote": "题干常带插入语和从句，考主谓一致、时态呼应、非谓语逻辑主语和冠词，需要用还原法排除干扰。",
+    "knowledgePoints": [
+      {
+        "id": "k2201",
+        "title": "综合语法判断与句法分析",
+        "oneLiner": "四步解题法：找谓语、定时态、查主谓、看特殊结构",
+        "content": {
+          "core": [
+            "第一步找谓语动词：一句话里有几个谓语动词，就有几个分句，先确定哪个是主句的谓语。",
+            "第二步排除干扰：逗号之间的同位语、介词短语、非限制性定语从句往往只是插入成分，可以整体删去看主干。",
+            "第三步查主谓一致：找到真正的主语中心词，排除 together with、as well as、of 短语带来的干扰。",
+            "第四步定时态：看时间状语，也看上下文的时态呼应，尤其注意 by the time、when、since 这些标志。",
+            "最后查特殊结构：非谓语、倒装、虚拟语气、强调句、冠词等固定框架，逐项套用。"
+          ],
+          "structure": [
+            {
+              "pattern": "找谓语 → 定主句 → 定主语 → 定时态 → 查特殊结构",
+              "note": "综合题的四步顺序，任何一步跳过都容易掉进干扰项。"
+            },
+            {
+              "pattern": "主语 ＋（插入语）＋ 谓语",
+              "note": "插入语用逗号隔开，删掉之后主谓关系不变。"
+            },
+            {
+              "pattern": "主语 ＋ 谓语 ＋ that / whether 从句（陈述语序）",
+              "note": "从句内部一律用陈述语序，不能照搬疑问语序。"
+            }
+          ],
+          "usage": [
+            "遇到长句加两个空格的综合题时，先按四步拆句子。",
+            "检查自己写的句子里谓语是否齐全、主语是否确定。",
+            "判断一个复杂句里某个空应该填什么形式。"
+          ],
+          "changes": [
+            "删去插入语后，主语与谓语的单复数关系就一目了然。",
+            "从句作主语时，主句谓语用单数。"
+          ],
+          "pitfalls": [
+            "错：The number of students are increasing. 对：The number of students is increasing. 主语是 number，不是 students。",
+            "错：The teacher, together with her students, are visiting the museum. 对：The teacher, together with her students, is visiting the museum. together with 不改变主语的数。",
+            "错：He asked me where was I going. 对：He asked me where I was going. 宾语从句要用陈述语序。",
+            "错：None of the information are useful. 对：None of the information is useful. information 是不可数名词，按单数处理。"
+          ],
+          "examples": [
+            {
+              "en": "The number of people who ride shared bikes in this city is growing fast.",
+              "cn": "这座城市骑共享单车的人数增长很快。",
+              "note": "主句主语是 number，从句里的 people 不影响主句谓语。"
+            },
+            {
+              "en": "The teacher, together with her students, is visiting the science museum.",
+              "cn": "老师和她的学生们正在参观科技馆。",
+              "note": "together with 是插入成分，谓语仍与 the teacher 一致。"
+            },
+            {
+              "en": "By the time you get this letter, I will have left for London.",
+              "cn": "等你收到这封信，我已经动身去伦敦了。",
+              "note": "从句用现在时表将来，主句用将来完成时。"
+            },
+            {
+              "en": "The scientist, whose research has been widely praised, said that the results were surprising.",
+              "cn": "那位研究广受赞誉的科学家说，结果出人意料。",
+              "note": "先删去定语从句，主句是 The scientist said 加宾语从句。"
+            },
+            {
+              "en": "The new library is being built now and will have been completed by the end of next year.",
+              "cn": "新图书馆正在建设中，明年底前将完工。",
+              "note": "两个并列谓语分别由 now 和 by the end of next year 决定。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "the number of ＋ 复数名词",
+              "b": "a number of ＋ 复数名词",
+              "diff": "前者主语是 number，谓语用单数；后者等于 many，谓语用复数。"
+            },
+            {
+              "a": "together with（补充说明）",
+              "b": "and（并列连接）",
+              "diff": "and 连接两个主语时谓语用复数，together with 不改变主语的数。"
+            },
+            {
+              "a": "主句谓语",
+              "b": "从句谓语",
+              "diff": "先找主句主语定主句谓语，再逐层处理从句，不要被从句里的主语带偏。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k2202",
+        "title": "高频易错综合训练",
+        "oneLiner": "集中处理时态、主谓一致、非谓语、从句语序、冠词五个高频陷阱",
+        "content": {
+          "core": [
+            "时态陷阱：先看时间状语和动作先后，注意 by the time、since、when 这些标志。",
+            "主谓一致陷阱：插入语、the number of、neither 与 nor 的就近原则都会改变判断。",
+            "非谓语陷阱：分词作状语时，逻辑主语必须与主句主语一致，否则就是悬垂分词。",
+            "从句语序陷阱：宾语从句、表语从句、主语从句一律用陈述语序。",
+            "冠词陷阱：乐器名称前加 the，球类运动前不加；特指用 the，泛指用 a、an 或零冠词。",
+            "短暂动词（begin、leave、buy）不能与 for 加时间段连用，要换成 be on、be away、have 这类延续表达。"
+          ],
+          "structure": [
+            {
+              "pattern": "分词 ＋ 逗号 ＋ 主句",
+              "note": "分词的逻辑主语必须等于主句主语，不一致就改成状语从句。"
+            },
+            {
+              "pattern": "主句 ＋ 疑问词 ＋ 主语 ＋ 谓语",
+              "note": "宾语从句里永远不用疑问语序。"
+            },
+            {
+              "pattern": "When ＋ 从句（过去时），主句 ＋ had done",
+              "note": "表示过去的过去，注意两个动作的先后。"
+            }
+          ],
+          "usage": [
+            "检查写作中的时态是否前后统一。",
+            "判断长句里的非谓语与主句主语是否一致。",
+            "做改错题时按考点逐项排查。"
+          ],
+          "changes": [
+            "短暂动词的完成时不能接 for 加时间段，要换成延续性表达，如 begin 换成 be on。",
+            "乐器名词前加 the，球类、棋类名词前不加冠词。",
+            "分词作状语时，主动关系用 doing，被动关系用 done。"
+          ],
+          "pitfalls": [
+            "错：Looking out of the window, the garden is beautiful. 对：Looking out of the window, I find the garden beautiful. 分词的逻辑主语必须是主句主语 I。",
+            "错：He has bought the car for three years. 对：He has had the car for three years. buy 是短暂动词，不能接时间段。",
+            "错：She plays piano every evening. 对：She plays the piano every evening. 乐器名称前必须加定冠词。",
+            "错：Neither the students nor the teacher are aware of it. 对：Neither the students nor the teacher is aware of it. neither 与 nor 遵循就近原则。"
+          ],
+          "examples": [
+            {
+              "en": "Seen from the top of the hill, the whole city looks beautiful.",
+              "cn": "从山顶看，整座城市很美。",
+              "note": "城市是被看的，所以用过去分词作状语。"
+            },
+            {
+              "en": "The film had been on for ten minutes when I arrived at the cinema.",
+              "cn": "我到电影院时，电影已经开演十分钟了。",
+              "note": "be on 是延续表达，可以接时间段。"
+            },
+            {
+              "en": "Neither the students nor the teacher was aware of the sudden change.",
+              "cn": "学生和老师都没有注意到这个突然的变化。",
+              "note": "就近原则，离谓语最近的 teacher 是单数。"
+            },
+            {
+              "en": "She can play the piano very well and is also good at playing basketball.",
+              "cn": "她钢琴弹得很好，篮球也打得好。",
+              "note": "乐器前加 the，球类前不加冠词。"
+            },
+            {
+              "en": "The report published by the team last week shows that the market is growing.",
+              "cn": "该团队上周发布的报告显示市场正在增长。",
+              "note": "过去分词短语作后置定语，主句谓语是 shows。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "Being ill, he did not come",
+              "b": "It being a holiday, the shop was closed",
+              "diff": "前者分词的主语就是主句主语，后者是独立主格结构，自带主语 it。"
+            },
+            {
+              "a": "has bought（短暂动词）",
+              "b": "has had（延续动词）",
+              "diff": "与 for 加时间段连用时必须换成延续性动词。"
+            },
+            {
+              "a": "the piano（乐器）",
+              "b": "football（球类）",
+              "diff": "乐器前加 the，球类运动前不加冠词。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q220101",
+      "chapterId": "c22",
+      "kpId": "k2201",
+      "type": "single",
+      "stem": "The number of students who take part in the activity ______ increasing every year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "are"
+        },
+        {
+          "key": "B",
+          "text": "were"
+        },
+        {
+          "key": "C",
+          "text": "is"
+        },
+        {
+          "key": "D",
+          "text": "have been"
+        }
+      ],
+      "answer": "C",
+      "explanation": "先删去 who take part in the activity 这个定语从句，主句主语是 the number，表示「数量」，是单数，所以谓语用 is。A 项 are 被 students 干扰，误把复数名词当成主语；B 项 were 与 every year 的现在语境不符；D 项 have been 也是复数形式，同样主谓不一致。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "agreement",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220102",
+      "chapterId": "c22",
+      "kpId": "k2201",
+      "type": "single",
+      "stem": "The manager asked me ______ the report before Friday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "if could I finish"
+        },
+        {
+          "key": "B",
+          "text": "if I could finish"
+        },
+        {
+          "key": "C",
+          "text": "that I could finish"
+        },
+        {
+          "key": "D",
+          "text": "could I finish"
+        }
+      ],
+      "answer": "B",
+      "explanation": "先看主句动词 asked 后面需要宾语从句，再看从句必须用陈述语序，if 表示「是否」，所以选 B 项 if I could finish。A 项把 could 提到主语前面，是疑问语序；C 项 that 与「是否」的意思不符；D 项缺少引导词，语序也不对。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "sentence_structure",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220103",
+      "chapterId": "c22",
+      "kpId": "k2201",
+      "type": "single",
+      "stem": "— Where is the teacher? — She, together with her students, ______ visiting the science museum now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is"
+        },
+        {
+          "key": "B",
+          "text": "are"
+        },
+        {
+          "key": "C",
+          "text": "were"
+        },
+        {
+          "key": "D",
+          "text": "have been"
+        }
+      ],
+      "answer": "A",
+      "explanation": "先删去 together with her students 这个插入语，再看真正的主语 she 是单数，并且 now 表示正在进行的动作，所以用 is visiting。B 项 are 被插入语里的 students 干扰；C 项 were 与 now 的现在时冲突；D 项 have been 也是复数形式，与单数主语不一致。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "agreement",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q220104",
+      "chapterId": "c22",
+      "kpId": "k2201",
+      "type": "single",
+      "stem": "By the time you get this letter, I ______ for London.",
+      "options": [
+        {
+          "key": "A",
+          "text": "will have left"
+        },
+        {
+          "key": "B",
+          "text": "will leave"
+        },
+        {
+          "key": "C",
+          "text": "have left"
+        },
+        {
+          "key": "D",
+          "text": "left"
+        }
+      ],
+      "answer": "A",
+      "explanation": "先看 by the time 引导的从句用一般现在时表示将来，再定主句：动作在这个将来时间点之前已经完成，要用将来完成时 will have left。B 项 will leave 体现不出「到那时为止已经完成」；C 项现在完成时的参照点是现在；D 项过去时与将来的语境矛盾。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220105",
+      "chapterId": "c22",
+      "kpId": "k2201",
+      "type": "single",
+      "stem": "The book, which ______ written by a young writer, ______ become a bestseller.",
+      "options": [
+        {
+          "key": "A",
+          "text": "was; have"
+        },
+        {
+          "key": "B",
+          "text": "were; has"
+        },
+        {
+          "key": "C",
+          "text": "written; has"
+        },
+        {
+          "key": "D",
+          "text": "was; has"
+        }
+      ],
+      "answer": "D",
+      "explanation": "先看非限制性定语从句，which 指代 the book，是单数，被动语态用 was written；再看主句主语 the book 也是单数，谓语用 has become。A 项 have become 与单数主语不一致；B 项 were 与先行词 the book 不一致；C 项 which 后面缺少 be 动词，从句没有完整的谓语。正确答案是 D。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "agreement",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220106",
+      "chapterId": "c22",
+      "kpId": "k2201",
+      "type": "single",
+      "stem": "The scientist, whose research ______ widely praised, said that the results of the experiment ______ surprising.",
+      "options": [
+        {
+          "key": "A",
+          "text": "has been; were"
+        },
+        {
+          "key": "B",
+          "text": "have been; was"
+        },
+        {
+          "key": "C",
+          "text": "has been; was"
+        },
+        {
+          "key": "D",
+          "text": "have been; were"
+        }
+      ],
+      "answer": "A",
+      "explanation": "先看定语从句，whose research 指的是「他的研究」，从句主语 research 是不可数名词，谓语用单数 has been；再看宾语从句，主语是 the results，复数，谓语用 were。B 项两处都判断错了；C 项第二空 was 与复数主语 results 不一致；D 项第一空 have been 与不可数的 research 不一致。正确答案是 A。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "agreement",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220107",
+      "chapterId": "c22",
+      "kpId": "k2201",
+      "type": "single",
+      "stem": "The new library ______ now, and it ______ by the end of next year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is building; will complete"
+        },
+        {
+          "key": "B",
+          "text": "is being built; will complete"
+        },
+        {
+          "key": "C",
+          "text": "is built; has been completed"
+        },
+        {
+          "key": "D",
+          "text": "is being built; will have been completed"
+        }
+      ],
+      "answer": "D",
+      "explanation": "第一步看时间 now，图书馆是「被建」的，用现在进行时被动 is being built；第二步看 by the end of next year，表示到将来某时已经完成，而且图书馆是被完成的，用将来完成时被动 will have been completed。A 项和 B 项的 will complete 是主动语态，图书馆不会自己完工；C 项时态与 now、next year 都不符。正确答案是 D。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "tense",
+        "be_verb",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220201",
+      "chapterId": "c22",
+      "kpId": "k2202",
+      "type": "single",
+      "stem": "— Where are the kids? — Look! They ______ football on the playground.",
+      "options": [
+        {
+          "key": "A",
+          "text": "play"
+        },
+        {
+          "key": "B",
+          "text": "are playing"
+        },
+        {
+          "key": "C",
+          "text": "played"
+        },
+        {
+          "key": "D",
+          "text": "will play"
+        }
+      ],
+      "answer": "B",
+      "explanation": "先看 Look 这个提示词，它说明动作正在此刻发生，再定时态：答语要用现在进行时 are playing。A 项 play 表示经常性动作；C 项 played 是过去时；D 项 will play 是将来时，三项都与 Look 提示的「此刻」矛盾。正确答案是 B。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q220202",
+      "chapterId": "c22",
+      "kpId": "k2202",
+      "type": "single",
+      "stem": "She plays ______ piano every evening, and her brother plays ______ football after school.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the; the"
+        },
+        {
+          "key": "B",
+          "text": "no article; the"
+        },
+        {
+          "key": "C",
+          "text": "the; no article"
+        },
+        {
+          "key": "D",
+          "text": "a; a"
+        }
+      ],
+      "answer": "C",
+      "explanation": "先分别判断两个空考的是哪条冠词规则：第一个空是乐器，前面要加定冠词 the；第二个空是球类运动，前面不加冠词，所以选 C 项 the; no article。A 项给 football 也加了 the；B 项把两处都弄反了；D 项用不定冠词 a，两处规则都不符合。正确答案是 C。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "article",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220203",
+      "chapterId": "c22",
+      "kpId": "k2202",
+      "type": "single",
+      "stem": "______ from the top of the hill, the whole city looks especially beautiful at night.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Seen"
+        },
+        {
+          "key": "B",
+          "text": "Seeing"
+        },
+        {
+          "key": "C",
+          "text": "To see"
+        },
+        {
+          "key": "D",
+          "text": "Having seen"
+        }
+      ],
+      "answer": "A",
+      "explanation": "先找主句主语 the whole city，再判断它与 see 是被动关系，城市是被看的，所以用过去分词 Seen 作状语。B 项 Seeing 表示城市主动去看，逻辑不通；C 项 To see 表目的；D 项 Having seen 表主动完成，都不符合 city 与 see 的关系。正确答案是 A。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220204",
+      "chapterId": "c22",
+      "kpId": "k2202",
+      "type": "single",
+      "stem": "Neither the students nor the teacher ______ aware of the sudden change that had taken place in the school.",
+      "options": [
+        {
+          "key": "A",
+          "text": "are"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "were"
+        },
+        {
+          "key": "D",
+          "text": "have been"
+        }
+      ],
+      "answer": "B",
+      "explanation": "先看 neither 与 nor 连接主语时遵循就近原则，离谓语最近的是 the teacher，是单数，所以谓语用 is；再看后面的 that 从句只修饰 change，不影响主句谓语。A 项 are 按复数处理，违反就近原则；C 项 were 同样是复数形式；D 项 have been 也是复数，与 teacher 不一致。正确答案是 B。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "agreement"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220205",
+      "chapterId": "c22",
+      "kpId": "k2202",
+      "type": "single",
+      "stem": "When I arrived at the cinema, the film ______ for ten minutes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "had begun"
+        },
+        {
+          "key": "B",
+          "text": "has begun"
+        },
+        {
+          "key": "C",
+          "text": "began"
+        },
+        {
+          "key": "D",
+          "text": "had been on"
+        }
+      ],
+      "answer": "D",
+      "explanation": "先看主句动词 arrived 是过去时，再看 for ten minutes 要求谓语动词能延续，而 begin 是短暂动词，必须换成表示延续状态的 be on，所以选 D 项 had been on。A 项 had begun 虽是过去完成时，但短暂动词不能接时间段；B 项 has begun 是现在完成时，与 arrived 冲突；C 项 began 同样不能接时间段。正确答案是 D。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "tense",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220206",
+      "chapterId": "c22",
+      "kpId": "k2202",
+      "type": "single",
+      "stem": "The report ______ by the team last week shows that the market ______ growing rapidly.",
+      "options": [
+        {
+          "key": "A",
+          "text": "published; is"
+        },
+        {
+          "key": "B",
+          "text": "publishing; is"
+        },
+        {
+          "key": "C",
+          "text": "published; are"
+        },
+        {
+          "key": "D",
+          "text": "having published; is"
+        }
+      ],
+      "answer": "A",
+      "explanation": "第一步找主句谓语 shows，那么 report 后面的部分只能是非谓语；report 是被发表的，用过去分词 published。第二步看宾语从句的主语 the market，单数，谓语用 is。B 项 publishing 表主动，C 项 are 与单数主语不一致，D 项 having published 也表主动，都不正确。正确答案是 A。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "verb_form",
+        "agreement"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q220207",
+      "chapterId": "c22",
+      "kpId": "k2202",
+      "type": "single",
+      "stem": "The teacher wanted to know ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "why had the student been late"
+        },
+        {
+          "key": "B",
+          "text": "why was the student late"
+        },
+        {
+          "key": "C",
+          "text": "why the student had been late"
+        },
+        {
+          "key": "D",
+          "text": "why the student was late being"
+        }
+      ],
+      "answer": "C",
+      "explanation": "先确定空处是 wanted to know 的宾语从句，再看两条规则：宾语从句用陈述语序，主句是过去时所以从句时态后退，用过去完成时，合起来选 C 项 why the student had been late。A 项和 B 项都用了疑问语序；D 项把 being 加在 late 后面，结构错误。正确答案是 C。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "sentence_structure",
+        "tense"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

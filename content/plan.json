@@ -1,0 +1,247 @@
+{
+  "version": "1.0",
+  "exam": { "name": "广东省普通专升本英语", "examDate": "2027-03-28", "startDate": "2026-12-13" },
+  "stages": [
+    { "id": 1, "title": "基础语法", "subtitle": "补回初中与高中缺失的语法骨架", "chapterIds": ["c01", "c02", "c03", "c04", "c05", "c06", "c07", "c08", "c09", "c10", "c11", "c12"] },
+    { "id": 2, "title": "核心语法", "subtitle": "专升本单选题真正拉开差距的部分", "chapterIds": ["c13", "c14", "c15", "c16", "c17", "c18", "c19", "c20", "c21", "c22"] },
+    { "id": 3, "title": "考试专项", "subtitle": "把语法能力迁移到题型上", "chapterIds": ["c23", "c24", "c25", "c26", "c27", "c28", "c29"] }
+  ],
+  "chapters": [
+    {
+      "id": "c01", "seq": 1, "stage": 1, "title": "词性与句子成分", "estMinutes": 30, "examWeight": 4,
+      "focus": "先建立中文讲解下的英语语法坐标系：每个词在句中担任什么成分。",
+      "kps": [
+        { "id": "k0101", "title": "十大词性：名词、代词、动词、形容词、副词、介词、连词、冠词、数词、感叹词", "focus": "讲清每种词性的判定方法（看它在句中做什么），以及同一词形的词性转换（如 water 名/动、fast 形/副）。" },
+        { "id": "k0102", "title": "句子成分：主、谓、宾、表、定、状、补", "focus": "讲清各成分的识别方式与常见构成（主语可由名词/代词/动名词/不定式/从句充当），以及定语和状语的位置差别。" }
+      ]
+    },
+    {
+      "id": "c02", "seq": 2, "stage": 1, "title": "五大基本句型", "estMinutes": 28, "examWeight": 4,
+      "focus": "用五大句型判断一个句子是否成立，是后面所有改错题、单选题的地基。",
+      "kps": [
+        { "id": "k0201", "title": "主谓、主系表、主谓宾", "focus": "讲清不及物动词、系动词、及物动词的三分法，以及 be 动词后接表语而不是宾语的判别。" },
+        { "id": "k0202", "title": "主谓双宾、主谓宾补与句型识别", "focus": "讲清 give sb sth / make sb do 的差别、双宾语与宾补的区分方法（能否加 be 变成从句），以及句型判断的步骤。" }
+      ]
+    },
+    {
+      "id": "c03", "seq": 3, "stage": 1, "title": "一般现在时", "estMinutes": 26, "examWeight": 5,
+      "focus": "最高频的时态，也是主谓一致题的源头。",
+      "kps": [
+        { "id": "k0301", "title": "一般现在时的构成与用法", "focus": "讲清经常性动作、客观真理、时间表安排三类用法，以及 do/does 构成否定疑问的方式。" },
+        { "id": "k0302", "title": "第三人称单数变化与常见错误", "focus": "讲清 -s/-es/-ies 变化规则、have/has、go/goes，以及「加了 does 后动词还原」这一必考易错点。" }
+      ]
+    },
+    {
+      "id": "c04", "seq": 4, "stage": 1, "title": "一般过去时", "estMinutes": 26, "examWeight": 5,
+      "focus": "与现在完成时对比学习，避免时间标志词混用。",
+      "kps": [
+        { "id": "k0401", "title": "一般过去时的构成与用法", "focus": "讲清过去动作、过去状态、过去习惯三类用法，以及 did 构成否定疑问的规则。" },
+        { "id": "k0402", "title": "规则与不规则动词过去式、used to", "focus": "讲清 -ed 的四种读音规则、常见不规则动词表，以及 used to do / be used to doing / be used to do 的辨析。" }
+      ]
+    },
+    {
+      "id": "c05", "seq": 5, "stage": 1, "title": "现在进行时与过去进行时", "estMinutes": 24, "examWeight": 4,
+      "focus": "进行时与一般时的分工，是时态题的核心分界。",
+      "kps": [
+        { "id": "k0501", "title": "进行时的构成与使用场景", "focus": "讲清 am/is/are + doing 与 was/were + doing 的构成、-ing 变化规则、现在进行时表将来安排，以及 when/while 引导句中的搭配。" },
+        { "id": "k0502", "title": "进行时与一般时的区别、状态动词", "focus": "讲清进行时强调「此刻正在」、一般时强调「经常如此」，以及 know/like/belong/have(拥有) 等状态动词通常不用进行时。" }
+      ]
+    },
+    {
+      "id": "c06", "seq": 6, "stage": 1, "title": "一般将来时", "estMinutes": 26, "examWeight": 4,
+      "focus": "多种将来表达的区别，常以「语境+时间标志」出题。",
+      "kps": [
+        { "id": "k0601", "title": "will / be going to / 现在进行表将来", "focus": "讲清三者差别：临时决定与预测用 will，事先打算与有迹象用 be going to，已安排好的行程用进行时。" },
+        { "id": "k0602", "title": "一般现在表将来、be to、be about to", "focus": "讲清时间表安排、条件时间状语从句中「主将从现」的规则，以及 be to / be about to 的固定搭配。" }
+      ]
+    },
+    {
+      "id": "c07", "seq": 7, "stage": 1, "title": "现在完成时与过去完成时", "estMinutes": 40, "examWeight": 5,
+      "focus": "广东专升本时态题的重灾区，务必区分「已完成/经历/持续」三种用法。",
+      "kps": [
+        { "id": "k0701", "title": "现在完成时的构成与三种用法", "focus": "讲清 have/has + 过去分词、持续（for/since）、经历（ever/never）、已完成（already/yet）三种用法，以及短暂动词不能与时间段连用。" },
+        { "id": "k0702", "title": "现在完成时与一般过去时的区别", "focus": "讲清「是否与现在有关」这一判别标准、时间标志词对照（yesterday/just/ago 与 already/since/so far），以及中国学生最常见的混用错误。" },
+        { "id": "k0703", "title": "过去完成时与过去完成进行时", "focus": "讲清 had + 过去分词表「过去的过去」、by the time 结构、hardly...when，以及 had been doing 与 had done 的差别。" }
+      ]
+    },
+    {
+      "id": "c08", "seq": 8, "stage": 1, "title": "be动词、助动词与情态动词", "estMinutes": 42, "examWeight": 5,
+      "focus": "情态动词的推测与义务两大类用法，是单选题的固定考点。",
+      "kps": [
+        { "id": "k0801", "title": "be 动词与助动词 do / have 的功能", "focus": "讲清 be 动词作系动词与助动词的双重身份、do/does/did 构成否定疑问与强调、have 作助动词与实义动词的区别。" },
+        { "id": "k0802", "title": "情态动词表能力、许可、推测", "focus": "讲清 can/could/may/might/must 的推测强度顺序与「情态动词+have done」对过去的推测。" },
+        { "id": "k0803", "title": "情态动词表义务、建议与 shall/should", "focus": "讲清 must/have to 的差别、should/ought to 表建议、mustn't 与 needn't 的回答区别，以及情态动词后接动词原形。" }
+      ]
+    },
+    {
+      "id": "c09", "seq": 9, "stage": 1, "title": "名词、冠词、代词", "estMinutes": 40, "examWeight": 5,
+      "focus": "冠词与代词是「小词大考点」，也是中国学生失分最集中的部分。",
+      "kps": [
+        { "id": "k0901", "title": "名词：可数与不可数、复数变化、所有格", "focus": "讲清可数不可数的判断、常见不规则复数、不可数名词的量化表达、-'s 与 of 所有格的选择。" },
+        { "id": "k0902", "title": "冠词 a / an / the 与零冠词", "focus": "讲清 a 与 an 看读音、the 的特指规则、固定搭配中的冠词，以及零冠词的使用场景。" },
+        { "id": "k0903", "title": "代词：人称、物主、反身、不定代词", "focus": "讲清代词格的变化、反身代词的使用条件、another/other/others/the other 的辨析、both/either/neither/none 的区别。" }
+      ]
+    },
+    {
+      "id": "c10", "seq": 10, "stage": 1, "title": "形容词、副词与比较级", "estMinutes": 36, "examWeight": 5,
+      "focus": "比较结构与修饰词搭配，是稳定得分的题型。",
+      "kps": [
+        { "id": "k1001", "title": "形容词与副词的位置和功能", "focus": "讲清形容词作定语表语、副词修饰动词形容词、-ly 副词与 hard/hardly、good/well、-ed/-ing 形容词的区别。" },
+        { "id": "k1002", "title": "比较级与最高级的构成", "focus": "讲清 -er/-est 与 more/most 的选择、不规则变化、比较对象一致、than 后接代词主格与宾格的问题。" },
+        { "id": "k1003", "title": "比较结构：as...as、than、the more...the more", "focus": "讲清 as...as 与 not as...as、比较级前 much/far/even 修饰、倍数表达、the more...the more 与 more and more 的用法。" }
+      ]
+    },
+    {
+      "id": "c11", "seq": 11, "stage": 1, "title": "介词与连词", "estMinutes": 38, "examWeight": 4,
+      "focus": "介词靠搭配记忆，连词靠逻辑判断，两者常混在完形填空中考。",
+      "kps": [
+        { "id": "k1101", "title": "常用介词的意义与固定搭配", "focus": "讲清 in/on/at 表时间地点的规则、for/since/during、by/with/in 表方式工具、常见动词形容词介词搭配。" },
+        { "id": "k1102", "title": "并列连词与从属连词", "focus": "讲清 and/but/or/so/for 的并列关系、because/although/while/if 的从属关系，以及连接词后接句子还是短语。" },
+        { "id": "k1103", "title": "连词易错点：although/but 不能连用", "focus": "讲清 because...so、although...but 不能同现的规则，not only...but also、either...or、neither...nor 的主谓一致与对称。" }
+      ]
+    },
+    {
+      "id": "c12", "seq": 12, "stage": 1, "title": "主谓一致", "estMinutes": 34, "examWeight": 5,
+      "focus": "三个原则（语法一致、意义一致、就近一致）覆盖绝大多数考题。",
+      "kps": [
+        { "id": "k1201", "title": "语法一致：单复数主语与谓语形式", "focus": "讲清第三人称单数、不定式/动名词/从句作主语、each/every/everyone、the number of 与 a number of 的区别。" },
+        { "id": "k1202", "title": "意义一致与就近原则", "focus": "讲清集合名词 family/team、分数与百分数、there be 就近、either...or/neither...nor/not only...but also 的就近原则。" }
+      ]
+    },
+    {
+      "id": "c13", "seq": 13, "stage": 2, "title": "动词不定式", "estMinutes": 40, "examWeight": 5,
+      "focus": "非谓语三兄弟之一：to do 的多种成分功能与省略 to 的特殊结构。",
+      "kps": [
+        { "id": "k1301", "title": "不定式作主语、宾语、表语", "focus": "讲清 It is + adj + to do 的形式主语结构、want/hope/decide 等接 to do、be to do 作表语，以及疑问词 + to do。" },
+        { "id": "k1302", "title": "不定式作定语、状语", "focus": "讲清 the first to do、something to eat、have nothing to do，以及 to do 表目的、结果、原因的用法。" },
+        { "id": "k1303", "title": "不带 to 的不定式与省略", "focus": "讲清使役动词 make/let/have、感官动词 see/hear/watch 后接 do、why not do、had better do、would rather do。" }
+      ]
+    },
+    {
+      "id": "c14", "seq": 14, "stage": 2, "title": "动名词", "estMinutes": 32, "examWeight": 4,
+      "focus": "动名词作主语宾语的固定搭配，以及 remember/stop 家族的语义变化。",
+      "kps": [
+        { "id": "k1401", "title": "动名词作主语与宾语", "focus": "讲清 doing 作主语的谓语单数、enjoy/finish/suggest/mind/practice 等接 doing、介词后接 doing、be worth doing。" },
+        { "id": "k1402", "title": "只接动名词或只接不定式的动词、语义变化", "focus": "讲清 remember/forget/stop/regret/try/mean 接 doing 与 to do 的意义差异，以及 allow/advise/permit 后接 doing 与人称宾语时接 to do。" }
+      ]
+    },
+    {
+      "id": "c15", "seq": 15, "stage": 2, "title": "分词与非谓语动词", "estMinutes": 42, "examWeight": 5,
+      "focus": "非谓语综合辨析，判断依据是「主动/被动」和「动作先后」。",
+      "kps": [
+        { "id": "k1501", "title": "现在分词与过去分词的形式与意义", "focus": "讲清 doing 表主动进行、done 表被动完成，以及表示状态的 -ed/-ing 形容词。" },
+        { "id": "k1502", "title": "分词作定语与状语", "focus": "讲清 a sleeping baby 与 a broken window、分词短语作定语后置、分词作状语时逻辑主语必须与主句主语一致。" },
+        { "id": "k1503", "title": "非谓语动词的综合辨析", "focus": "讲清 to do / doing / done 三选一的三步判断法，独立主格 Given/Compared/Generally speaking 固定结构，以及悬垂分词的错误。" }
+      ]
+    },
+    {
+      "id": "c16", "seq": 16, "stage": 2, "title": "被动语态", "estMinutes": 36, "examWeight": 5,
+      "focus": "各时态被动的构成，以及「何时不能用被动」。",
+      "kps": [
+        { "id": "k1601", "title": "被动语态的构成与各时态被动", "focus": "讲清 be + done 在八个时态中的形式、情态动词被动、不定式与分词的被动式。" },
+        { "id": "k1602", "title": "被动语态的特殊用法与不用被动的情形", "focus": "讲清双宾语、It is said that、sb is said to do、主动形式表被动（sell well/wash easily/need doing），以及 happen/appear 等不及物动词无被动。" }
+      ]
+    },
+    {
+      "id": "c17", "seq": 17, "stage": 2, "title": "定语从句", "estMinutes": 46, "examWeight": 5,
+      "focus": "关系词的选择是必考题，核心是「先看先行词、再看从句缺什么」。",
+      "kps": [
+        { "id": "k1701", "title": "关系代词 who / whom / which / that / whose", "focus": "讲清先行词为人或物时的选择、whose 表所属、that 与 which 的使用差别、介词后只能用 whom/which。" },
+        { "id": "k1702", "title": "关系副词 when / where / why 与介词 + which", "focus": "讲清关系副词与介词+which 的等价关系、the reason why、the day when，以及 the way 后的特殊用法。" },
+        { "id": "k1703", "title": "非限制性定语从句与 as / which 辨析", "focus": "讲清逗号后的非限制性从句、as 表「正如」可置句首、which 指代整句、限制性从句不可省略。" }
+      ]
+    },
+    {
+      "id": "c18", "seq": 18, "stage": 2, "title": "名词性从句", "estMinutes": 42, "examWeight": 5,
+      "focus": "从句一律用陈述语序，连接词 that/whether/what 的选择是核心。",
+      "kps": [
+        { "id": "k1801", "title": "主语从句与宾语从句", "focus": "讲清主语从句的谓语用单数、It is + adj + that 结构、宾语从句用陈述语序、that 的省略规则、主语从句 that 不能省。" },
+        { "id": "k1802", "title": "表语从句与同位语从句", "focus": "讲清表语从句位于系动词后、同位语从句解释抽象名词（news/fact/idea/belief）、that 在同位语从句中不能省略且不作成分。" },
+        { "id": "k1803", "title": "连接词选择与语序", "focus": "讲清 that/whether/if 与 what/which/who 的差别（是否作成分）、whether 与 if 的区别、连接词后必须用陈述语序。" }
+      ]
+    },
+    {
+      "id": "c19", "seq": 19, "stage": 2, "title": "状语从句", "estMinutes": 42, "examWeight": 5,
+      "focus": "按逻辑分类记忆引导词，警惕「主将从现」和连词不能连用。",
+      "kps": [
+        { "id": "k1901", "title": "时间与地点状语从句", "focus": "讲清 when/while/as 的区别、until/not...until、as soon as、before/after，以及时间状语从句中的「主将从现」。" },
+        { "id": "k1902", "title": "条件与让步状语从句", "focus": "讲清 if/unless/as long as、although/though/even if/even though、no matter how 与 however 的用法，以及不能与 but 连用。" },
+        { "id": "k1903", "title": "原因、结果、目的、方式状语从句", "focus": "讲清 because/since/as/for 的强度与位置、so...that/such...that、so that/in order that、as if/as though。" }
+      ]
+    },
+    {
+      "id": "c20", "seq": 20, "stage": 2, "title": "虚拟语气", "estMinutes": 38, "examWeight": 5,
+      "focus": "记住「时态倒退一步」与建议要求类动词后的 (should) do。",
+      "kps": [
+        { "id": "k2001", "title": "条件句中的虚拟语气", "focus": "讲清与现在、过去、将来事实相反的三种主从句形式，混合虚拟、if 倒装（Were I / Had I / Should I）以及含蓄条件（without/but for/otherwise）。" },
+        { "id": "k2002", "title": "特殊虚拟：wish、as if、suggest、It is time、would rather", "focus": "讲清 wish 后时态倒退、as if 虚拟、suggest/demand/insist/order 后接 (should) do、It is time that + 过去式、would rather + 过去式。" }
+      ]
+    },
+    {
+      "id": "c21", "seq": 21, "stage": 2, "title": "倒装句与强调句", "estMinutes": 32, "examWeight": 4,
+      "focus": "识别倒装触发词，判断强调句与定语从句的区别。",
+      "kps": [
+        { "id": "k2101", "title": "倒装：否定词提前、only、so/neither、here/there", "focus": "讲清否定副词置句首的部分倒装（Never have I...）、Only + 状语置于句首的倒装、so/neither + 助动词 + 主语、完全倒装的条件。" },
+        { "id": "k2102", "title": "强调句 It is ... that 与 do 强调", "focus": "讲清强调句的识别与还原方法（去掉 It is...that 句子仍完整）、强调人可用 who、not until 的强调结构，以及 do/does/did 强调谓语。" }
+      ]
+    },
+    {
+      "id": "c22", "seq": 22, "stage": 2, "title": "综合语法应用", "estMinutes": 36, "examWeight": 5,
+      "focus": "把前面的知识点放进真实单句里判断，训练「先找主线、再定考点」的做题顺序。",
+      "kps": [
+        { "id": "k2201", "title": "综合语法判断与句法分析", "focus": "讲清识别句子主干、排除插入语与从句干扰、四步解题法（找动词→定时态→看主谓→查特殊结构）。" },
+        { "id": "k2202", "title": "高频易错综合训练", "focus": "总结专升本真题中的高频陷阱：时态混用、主谓不一致、非谓语悬垂、从句语序错误、冠词误用。" }
+      ]
+    },
+    {
+      "id": "c23", "seq": 23, "stage": 3, "title": "词汇语法选择", "estMinutes": 32, "examWeight": 5,
+      "focus": "从「会不会」转向「考场上怎么选」。",
+      "kps": [
+        { "id": "k2301", "title": "词汇辨析与固定搭配", "focus": "讲清近义词辨析（affect/effect、rise/raise、borrow/lend）、动词短语搭配、名词与介词搭配的积累方法。" },
+        { "id": "k2302", "title": "语法选择题命题规律与排除法", "focus": "讲清专升本语法题常见命题套路（时态标志词、主谓一致、非谓语、从句关系词），以及排除法、语感验证、代入检查三技巧。" }
+      ]
+    },
+    {
+      "id": "c24", "seq": 24, "stage": 3, "title": "完形填空基础", "estMinutes": 28, "examWeight": 4,
+      "focus": "完形的本质是语法 + 上下文逻辑，不是凭语感。",
+      "kps": [
+        { "id": "k2401", "title": "完形填空的解题步骤与语法线索", "focus": "讲清通读首句把握主题、先易后难、利用复现与逻辑关系、语法搭配验证四个步骤，以及常考的四类空格。" }
+      ]
+    },
+    {
+      "id": "c25", "seq": 25, "stage": 3, "title": "阅读理解基础", "estMinutes": 28, "examWeight": 4,
+      "focus": "阅读得分靠定位与题型识别，而不是逐词翻译。",
+      "kps": [
+        { "id": "k2501", "title": "阅读理解题型与定位技巧", "focus": "讲清主旨题、细节题、推断题、词义题、态度题的识别与做法，以及题干关键词回文定位、同义替换识别。" }
+      ]
+    },
+    {
+      "id": "c26", "seq": 26, "stage": 3, "title": "翻译基础", "estMinutes": 26, "examWeight": 3,
+      "focus": "先切分句子，再套用语法结构，最后调整语序。",
+      "kps": [
+        { "id": "k2601", "title": "翻译基本技巧与常见结构", "focus": "讲清中英句子主干对应、定语从句与分词的处理、被动语态转换、增词与减词，以及常考的 10 个基础句型。" }
+      ]
+    },
+    {
+      "id": "c27", "seq": 27, "stage": 3, "title": "写作基础", "estMinutes": 28, "examWeight": 4,
+      "focus": "用有限语法写出结构清晰的短文，比堆砌难词更有效。",
+      "kps": [
+        { "id": "k2701", "title": "写作结构与常用句式", "focus": "讲清三段式结构、开头与结尾模板、连接词、常见图表与书信写作框架，以及避免中式英语的四个方法。" }
+      ]
+    },
+    {
+      "id": "c28", "seq": 28, "stage": 3, "title": "广东专升本真题训练", "estMinutes": 40, "examWeight": 5,
+      "focus": "用真题的题型结构做整卷限时训练，不伪造真题内容。",
+      "kps": [
+        { "id": "k2801", "title": "真题训练策略与整卷节奏", "focus": "讲清广东专升本英语卷面结构与时间分配、错题复盘方法、如何用现有题库做等效训练。此章不内置来源不明的所谓真题原文。" }
+      ]
+    },
+    {
+      "id": "c29", "seq": 29, "stage": 3, "title": "模拟考试", "estMinutes": 45, "examWeight": 5,
+      "focus": "由现有题库自动组卷，按考试节奏完成并生成成绩报告。",
+      "kps": [
+        { "id": "k2901", "title": "模拟考试说明与组卷规则", "focus": "讲清模拟卷的题量、时间、覆盖范围与判分方式：由题库随机抽取，覆盖基础与核心语法，难度按 4:4:2 分布。" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "chapter": {
+    "id": "c27",
+    "title": "写作基础",
+    "subtitle": "用有限语法写出结构清晰的短文",
+    "summary": "作文得分靠结构清楚、句子正确，而不是堆难词。本章讲清三段式结构、主题句写法、连接词的分类使用、书信与图表作文的常用句式，以及几个避免中式英语的具体方法，让你用已掌握的语法写出通顺短文。",
+    "examNote": "广东专升本英语写作多为应用文或议论文，阅卷先看结构是否完整、主题句是否清楚，再看得分句型和语言错误。",
+    "knowledgePoints": [
+      {
+        "id": "k2701",
+        "title": "写作结构与常用句式",
+        "oneLiner": "三段式、主题句与连接词的写法",
+        "content": {
+          "core": [
+            "三段式最稳：第一段点明话题和观点，第二段用两到三个理由展开，第三段总结并回应开头。",
+            "主题句写在段首，一句话说清本段要证明什么，后面每个句子都为主题句服务。",
+            "连接词按功能背：递进用 what is more、besides，转折用 however、on the other hand，总结用 in a word、therefore。",
+            "书信写作先看对象再定语气：给老师、外教用 could you、I would be grateful if，给朋友可以用较随意的表达。",
+            "少写中式长句，多写主谓宾清楚的中等长度句子，保证语法正确比堆难词得分高。"
+          ],
+          "structure": [
+            { "pattern": "Topic sentence + reason 1 + reason 2 + conclusion", "note": "论述段的基本骨架，主题句放在段首最清楚。" },
+            { "pattern": "I would be grateful if you could do sth", "note": "书信中礼貌请求的固定句式。" },
+            { "pattern": "In my opinion, we should do sth; what is more, it is useful.", "note": "先表达观点，再补充第二个理由。" },
+            { "pattern": "Therefore, it is necessary for us to do sth.", "note": "结尾段提出建议的常用句式。" }
+          ],
+          "usage": [
+            "图表作文先描述最明显的变化，再分析可能原因，最后给出自己的看法。",
+            "书信开头说明写信目的，中间讲清具体事项，结尾表达感谢或期待回复。",
+            "时间不够时优先保证开头和结尾完整，中间用两个清楚的例子支撑。"
+          ],
+          "changes": [
+            "同一段中不要反复用 I think，第二次可以换成 in my opinion 或 from my point of view。",
+            "句首副词短语后面加逗号，如 However, 之后接主句；放在句中时则用逗号隔开前后两部分。"
+          ],
+          "pitfalls": [
+            "整段没有主题句，直接罗列细节。正确做法是在段首写一句概括全段的话。",
+            "连接词乱用，把 however 当成 moreover 用。正确做法是先判断两句是转折还是递进。",
+            "为了显得高级堆长句，结果主谓不一致。正确做法是先写对简单句，再考虑合并。",
+            "书信开头写 I am writing to you 却没有说明目的。正确做法是紧接一句说明写信要办的事。"
+          ],
+          "examples": [
+            { "en": "In my opinion, students should do some housework at home.", "cn": "在我看来，学生应该在家做些家务。", "note": "段首主题句，观点明确。" },
+            { "en": "What is more, doing housework helps us understand our parents.", "cn": "而且，做家务能帮助我们理解父母。", "note": "用 what is more 引出第二个理由。" },
+            { "en": "I would be grateful if you could give us some advice.", "cn": "如果您能给我们一些建议，我将非常感激。", "note": "书信中礼貌请求的句式。" },
+            { "en": "Therefore, it is necessary for us to form good habits early.", "cn": "因此，我们有必要及早养成好习惯。", "note": "结尾句用 therefore 收束全文。" }
+          ],
+          "contrast": [
+            { "a": "however（转折）", "b": "what is more（递进）", "diff": "however 后面是与前文相反的内容，what is more 后面是同方向的补充。" },
+            { "a": "In my opinion（观点句）", "b": "For example（例证句）", "diff": "前者表明立场，后者用来支撑前面已经提出的观点。" },
+            { "a": "书信给老师", "b": "书信给朋友", "diff": "给老师用 could you 等礼貌句式，给朋友可以用疑问句和缩写。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q270101",
+      "chapterId": "c27",
+      "kpId": "k2701",
+      "type": "single",
+      "stem": "写一篇关于早起好处的短文，第一段已经说明早起让人有更多时间。下面哪个连接词最适合引出第二个好处？",
+      "options": [
+        { "key": "A", "text": "First of all" },
+        { "key": "B", "text": "What is more" },
+        { "key": "C", "text": "In a word" },
+        { "key": "D", "text": "On the contrary" }
+      ],
+      "answer": "B",
+      "explanation": "前面已经讲了第一个好处，接下来补充第二个好处，属于递进关系，用 What is more。A 项 First of all 用于引出第一点；C 项 In a word 用于总结；D 项 On the contrary 表示相反，都不能引出同方向的第二个理由。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "vocabulary"],
+      "source": "自编·考试专项",
+      "pattern": "writing_linker"
+    },
+    {
+      "id": "q270102",
+      "chapterId": "c27",
+      "kpId": "k2701",
+      "type": "single",
+      "stem": "作文要求讨论「学生应不应该把手机带进课堂」。下面哪个句子最适合做论述段的主题句？",
+      "options": [
+        { "key": "A", "text": "Mobile phones are popular with many students today." },
+        { "key": "B", "text": "In my opinion, students should not use mobile phones in class." },
+        { "key": "C", "text": "Last week my teacher bought a new mobile phone." },
+        { "key": "D", "text": "Mobile phones are made in factories." }
+      ],
+      "answer": "B",
+      "explanation": "主题句要直接表明本段的立场，B 用 In my opinion 明确回答「应不应该」，后文可以围绕理由展开。A 项只是描述现象，没有观点；C 项是具体小事，撑不起一段；D 项谈生产地，与课堂该不该用手机无关。",
+      "difficulty": "easy",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "writing_topic_sentence"
+    },
+    {
+      "id": "q270103",
+      "chapterId": "c27",
+      "kpId": "k2701",
+      "type": "single",
+      "stem": "给外教写一封邀请函，写明讲座的时间和地点后，需要用一句话礼貌地询问他能否参加。下面哪一句最恰当？",
+      "options": [
+        { "key": "A", "text": "You must come to the lecture." },
+        { "key": "B", "text": "Please come or I will be angry." },
+        { "key": "C", "text": "The lecture is on Friday." },
+        { "key": "D", "text": "I would be grateful if you could attend the lecture." }
+      ],
+      "answer": "D",
+      "explanation": "I would be grateful if you could 是书信中礼貌请求的固定句式，既表达邀请又给对方留有余地。A 项 must 语气强硬，不适合对老师使用；B 项带有威胁意味；C 项只是陈述时间，没有提出邀请。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "writing_choice"
+    },
+    {
+      "id": "q270104",
+      "chapterId": "c27",
+      "kpId": "k2701",
+      "type": "single",
+      "stem": "段落要说明「运动有益健康」并给出理由。下面哪个句子在语法和逻辑上都适合放进这一段？",
+      "options": [
+        { "key": "A", "text": "Regular exercise keeps us fit, so it is worth doing every day." },
+        { "key": "B", "text": "Because it is cheap, many people buy it." },
+        { "key": "C", "text": "Exercise are good for our healthy." },
+        { "key": "D", "text": "Some people do not like sport, and I agree." }
+      ],
+      "answer": "A",
+      "explanation": "A 项主谓一致、搭配正确，并用 so 把「有益健康」和「值得每天做」的因果关系说清楚。B 项 it 指代不明，与运动无关；C 项主语 exercise 是单数却用了 are，而且 our healthy 应改成 our health；D 项与段落观点相反。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "agreement"],
+      "source": "自编·考试专项",
+      "pattern": "writing_choice"
+    },
+    {
+      "id": "q270105",
+      "chapterId": "c27",
+      "kpId": "k2701",
+      "type": "single",
+      "stem": "把「我认为政府应该采取措施保护环境」写成正式的书面表达，下面哪一句最好？",
+      "options": [
+        { "key": "A", "text": "I think the government should take measures to protect the environment." },
+        { "key": "B", "text": "I think the government should take measures to make the environment to be protected." },
+        { "key": "C", "text": "I think government should take measure to protect the environment." },
+        { "key": "D", "text": "I think the government should do measures for protecting environment." }
+      ],
+      "answer": "A",
+      "explanation": "take measures to do sth 是「采取措施做某事」的正确搭配，the environment 需要定冠词，A 项三处都符合英文习惯。B 项 make something to be protected 结构累赘；C 项 government 和 measure 缺冠词或复数；D 项 do measures 搭配错误。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure", "article"],
+      "source": "自编·考试专项",
+      "pattern": "writing_choice"
+    },
+    {
+      "id": "q270106",
+      "chapterId": "c27",
+      "kpId": "k2701",
+      "type": "single",
+      "stem": "写一段关于「垃圾食品」的评论，先说明现象，再分析原因，最后给出建议。下面哪个句子最适合放在这一段结尾？",
+      "options": [
+        { "key": "A", "text": "Junk food is sold in many shops near our school." },
+        { "key": "B", "text": "Many students choose junk food because it is quick and tasty." },
+        { "key": "C", "text": "Therefore, schools and parents should help students build healthier eating habits." },
+        { "key": "D", "text": "The first fast food restaurant opened in the United States long ago." }
+      ],
+      "answer": "C",
+      "explanation": "结尾句要收束前文并提出建议，C 用 Therefore 承接前面的现象与原因，给出学校和家长的具体做法。A 项是现象句，适合放段首；B 项是原因句，适合放中间；D 项是背景信息，与本段要提的建议无关。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "writing_topic_sentence"
+    }
+  ]
+}

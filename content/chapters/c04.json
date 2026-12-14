@@ -1,0 +1,375 @@
+{
+  "chapter": {
+    "id": "c04",
+    "title": "一般过去时",
+    "subtitle": "把过去发生的事说清楚，不和时间标志打架",
+    "summary": "一般过去时是英语叙事的地基，也是专升本单位题里出现频率最高的时态之一。本章从构成、否定句和疑问句讲到规则与不规则动词的变化，把「过去发生」整理成可以直接套用的公式，并重点拆开 used to 的三种长相，让你看到过去类时间标志词就能锁定答案。",
+    "examNote": "单选题常把一般过去时与现在完成时放在一起，用时间标志词区分；另外 did 后动词还原、used to 的三种结构也是固定考点。",
+    "knowledgePoints": [
+      {
+        "id": "k0401",
+        "title": "一般过去时的构成与用法",
+        "oneLiner": "过去某个时间发生并结束的动作，用动词过去式表达",
+        "content": {
+          "core": [
+            "一般过去时表示在过去某个确定时间发生并已经结束的动作，常与 yesterday、last week、two days ago、in 2019 这类时间标志连用。",
+            "谓语用动词的过去式：be 动词用 was 或 were，实义动词用相应的过去式，规则动词加 -ed，不规则动词另行记忆。",
+            "否定句用 did not（缩写 didn't）加动词原形，疑问句把 did 提到主语前面，后面的动词一律还原成原形。",
+            "was 和 were 的否定直接在 be 后面加 not，写成 wasn't 或 weren't；疑问句把 was 或 were 提到主语前面，不借助 did。",
+            "表示过去的状态、过去的习惯或反复发生的动作，同样用一般过去时，例如过去常做的动作和过去的身份、感受。",
+            "一般过去时只交代「过去发生过」，不强调对现在的影响；如果要说对现在还有影响，应该用现在完成时。"
+          ],
+          "structure": [
+            { "pattern": "主语 + 动词过去式 + 其他", "note": "陈述过去发生并结束的动作或状态，句中通常有明确的过去时间" },
+            { "pattern": "主语 + did not + 动词原形 + 其他", "note": "一般过去时的否定句，did 已经承担了时态，动词不能再用过去式" },
+            { "pattern": "Did + 主语 + 动词原形 + 其他?", "note": "一般过去时的疑问句，答语用 Yes, 主语 + did 或 No, 主语 + didn't" },
+            { "pattern": "主语 + was/were + 表语", "note": "过去的状态，否定用 wasn't/weren't，疑问把 was/were 提到句首" }
+          ],
+          "usage": [
+            "描述过去某个时间发生的动作，例如上周、昨天晚上、两年前做了什么事。",
+            "叙述过去的状态或感受，例如当时教室里很安静、他那天很不舒服。",
+            "讲过去的习惯或反复发生的动作，例如小时候每天走路上学。",
+            "讲故事、写日记、复述经历时，叙述文的主干时态就是一般过去时。"
+          ],
+          "changes": [
+            "实义动词的过去式：规则动词加 -ed，不规则动词要逐个记住，例如 go 变 went、buy 变 bought。",
+            "be 动词的过去式：am 和 is 变 was，are 变 were，主语是 you、we、they 或复数时用 were。",
+            "否定与疑问借助 did 时，后面的动词必须回到原形，不能保留过去式。",
+            "情态动词的过去形式：can 变 could，will 变 would，may 变 might，后面仍接动词原形。"
+          ],
+          "pitfalls": [
+            "用了 did 之后动词还写成过去式：错在把时态标记了两次，正确做法是 Did you go to the park，go 用原形。",
+            "把一般过去时与 now、so far 这类现在的时间标志放在一起：错在时态和时间矛盾，正确做法是看到过去的具体时间就用一般过去时。",
+            "be 动词的过去式误用 did：错在把助动词当谓语，正确说法是 He was tired yesterday，状态用 was。",
+            "过去时间很明确却用一般现在时：错在忽略时间状语，正确说法是 I went to Shanghai last year。"
+          ],
+          "examples": [
+            { "en": "We watched a football match in the school gym last Friday.", "cn": "上周五我们在学校体育馆看了一场足球赛。", "note": "last Friday 是明确的过去时间，动词用过去式 watched。" },
+            { "en": "She did not come to the meeting because she was ill.", "cn": "她因为生病没有来开会。", "note": "did not 后面用原形 come，原因从句里的过去状态用 was。" },
+            { "en": "Did you see Mr. Wang at the gate this morning?", "cn": "你今天早上在校门口看到王老师了吗？", "note": "did 提句首表示过去，后面的 see 用动词原形。" }
+          ],
+          "contrast": [
+            { "a": "一般过去时：I lost my key yesterday.", "b": "现在完成时：I have lost my key.", "diff": "一般过去时只交代过去某个时间发生的事，现在完成时强调这件事对现在还有影响。" },
+            { "a": "一般过去时：He was a teacher.", "b": "used to be：He used to be a teacher.", "diff": "前者只说明过去的状态，后者强调过去是而现在不是。" }
+          ]
+        }
+      },
+      {
+        "id": "k0402",
+        "title": "规则与不规则动词过去式、used to",
+        "oneLiner": "动词过去式的拼写与读音，加上 used to 三种结构的区别",
+        "content": {
+          "core": [
+            "规则动词加 -ed 构成过去式，读音共分四种情形：清辅音后读 /t/，浊辅音后读 /d/，元音后读 /d/，以 t 或 d 结尾读 /ɪd/。",
+            "不规则动词的过去式必须逐个记住，常见的有 go 变 went、see 变 saw、buy 变 bought、take 变 took、write 变 wrote。",
+            "used to 加动词原形表示过去常常做某事，现在已不再做，句子的时间背景一定是过去。",
+            "be used to 加名词或动名词表示习惯于某事，其中的 to 是介词，不是不定式符号。",
+            "be used to do 是被动结构，表示某物被用来做某事，主语通常是物而不是人。",
+            "used to 的否定可以用 didn't use to，疑问可以用 Did 主语 use to，也可以写成 used not to。"
+          ],
+          "structure": [
+            { "pattern": "主语 + used to + 动词原形", "note": "表示过去常常做、现在不再做的动作或状态" },
+            { "pattern": "主语 + be used to + 名词/doing", "note": "表示主语已经习惯了某事，to 是介词，后面接名词或动名词" },
+            { "pattern": "主语 + be used to + 动词原形", "note": "被动语态，表示某物被用来做某事，主语通常是物" }
+          ],
+          "usage": [
+            "讲过去常常做的事情或过去的习惯：I used to get up at six。",
+            "说明自己或他人已经习惯某种环境：She is used to living in the city。",
+            "说明物品的用途：Bamboo is used to make paper in this factory。",
+            "写对比句时说明「过去如此、现在不同」：There used to be a shop here。"
+          ],
+          "changes": [
+            "清辅音结尾的动词加 -ed 后读 /t/：stopped、talked、watched。",
+            "浊辅音结尾的动词加 -ed 后读 /d/：cleaned、opened、moved。",
+            "元音结尾的动词加 -ed 也读 /d/：played、studied、enjoyed。",
+            "以 t 或 d 结尾的动词加 -ed 后读 /ɪd/：wanted、needed、visited。",
+            "拼写规则：辅音字母加 y 结尾变 y 为 i 再加 -ed；重读闭音节末尾只有一个辅音字母时，双写该字母再加 -ed。"
+          ],
+          "pitfalls": [
+            "把 be used to 的 to 当成不定式符号：错在误判词性，正确说法是 I am used to getting up early，to 后面接动名词。",
+            "把 used to 的否定写成 didn't used to：错在 did 已经表示过去，正确写法是 didn't use to。",
+            "重读闭音节忘记双写：写成 stoped、planed 都不对，正确的是 stopped、planned。",
+            "不规则动词硬加 -ed：写成 goed、buyed 都不对，正确的是 went、bought。"
+          ],
+          "examples": [
+            { "en": "My grandfather used to walk to school when he was young.", "cn": "我爷爷年轻时常常走路上学。", "note": "used to 加原形 walk，表示过去常常做。" },
+            { "en": "She is used to working at night and sleeping in the day.", "cn": "她习惯了晚上工作、白天睡觉。", "note": "be used to doing，其中 to 是介词。" },
+            { "en": "Wood is used to make these small chairs.", "cn": "木头被用来做这些小椅子。", "note": "be used to do 是被动结构，表示用途。" }
+          ],
+          "contrast": [
+            { "a": "used to do：过去常常做", "b": "be used to doing：习惯于做", "diff": "前者 to 后面接动词原形，只讲过去的习惯；后者 to 是介词，后面接动名词，讲现在的习惯。" },
+            { "a": "be used to doing", "b": "be used to do", "diff": "前者意思是习惯于，主语是人；后者意思是被用来，主语通常是物。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q040101",
+      "chapterId": "c04",
+      "kpId": "k0401",
+      "type": "single",
+      "stem": "My parents ______ to Beijing last week.",
+      "options": [
+        { "key": "A", "text": "go" },
+        { "key": "B", "text": "went" },
+        { "key": "C", "text": "have gone" },
+        { "key": "D", "text": "will go" }
+      ],
+      "answer": "B",
+      "explanation": "last week 是明确的过去时间，句子只能用一般过去时，go 的过去式是 went，所以选 B。C 项 have gone 属于现在完成时，现在完成时不能与 last week 这类具体的过去时间连用；A 项是一般现在时，与过去时间矛盾。",
+      "difficulty": "easy",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040102",
+      "chapterId": "c04",
+      "kpId": "k0401",
+      "type": "single",
+      "stem": "It ______ very cold yesterday, so we stayed at home.",
+      "options": [
+        { "key": "A", "text": "is" },
+        { "key": "B", "text": "was" },
+        { "key": "C", "text": "were" },
+        { "key": "D", "text": "did" }
+      ],
+      "answer": "B",
+      "explanation": "yesterday 表示过去，主语 it 是第三人称单数，be 动词的过去式用 was，所以选 B。C 项 were 只用于 you、we、they 或复数主语；D 项 did 是助动词，后面不能直接接形容词 cold 作表语。",
+      "difficulty": "easy",
+      "errorTypes": ["be_verb", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040103",
+      "chapterId": "c04",
+      "kpId": "k0401",
+      "type": "single",
+      "stem": "We ______ the science museum last Monday because it was closed.",
+      "options": [
+        { "key": "A", "text": "don't visit" },
+        { "key": "B", "text": "didn't visit" },
+        { "key": "C", "text": "didn't visited" },
+        { "key": "D", "text": "weren't visit" }
+      ],
+      "answer": "B",
+      "explanation": "last Monday 表示过去，实义动词的否定句要用 did not 加动词原形，即 didn't visit，所以选 B。C 项 did 已经承担了过去时，visit 不能再变成过去式；A 项是一般现在时的否定；D 项把 be 动词和实义动词混在一起，结构不成立。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040104",
+      "chapterId": "c04",
+      "kpId": "k0401",
+      "type": "single",
+      "stem": "______ you finish your homework before dinner last night?",
+      "options": [
+        { "key": "A", "text": "Did" },
+        { "key": "B", "text": "Do" },
+        { "key": "C", "text": "Were" },
+        { "key": "D", "text": "Have" }
+      ],
+      "answer": "A",
+      "explanation": "句中有 last night，是一般过去时的疑问句，实义动词 finish 的疑问要借助 did，后面的动词用原形，所以选 A。B 项 Do 用于现在；C 项 Were 后面不能接动词原形 finish；D 项 Have 构成现在完成时，不能与 last night 连用。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040105",
+      "chapterId": "c04",
+      "kpId": "k0401",
+      "type": "single",
+      "stem": "When I was a child, I ______ swimming in the river every summer.",
+      "options": [
+        { "key": "A", "text": "go" },
+        { "key": "B", "text": "went" },
+        { "key": "C", "text": "have gone" },
+        { "key": "D", "text": "am going" }
+      ],
+      "answer": "B",
+      "explanation": "when I was a child 和 every summer 一起说明这是过去反复发生的习惯，动作已经结束，用一般过去时 went，所以选 B。A 项和 D 项都是现在时，与过去语境冲突；C 项现在完成时表示到现在为止的经历或结果，不能搭配 was a child 的过去时间段。",
+      "difficulty": "medium",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040106",
+      "chapterId": "c04",
+      "kpId": "k0401",
+      "type": "single",
+      "stem": "My uncle ______ in this factory for ten years, but he left last month.",
+      "options": [
+        { "key": "A", "text": "works" },
+        { "key": "B", "text": "worked" },
+        { "key": "C", "text": "has worked" },
+        { "key": "D", "text": "is working" }
+      ],
+      "answer": "B",
+      "explanation": "for ten years 表面上像现在完成时的标志，但后半句 he left last month 说明这段工作经历已经结束、与现在无关，只能用一般过去时 worked，所以选 B。C 项现在完成时要求动作持续到现在，与 left 矛盾；A 项和 D 项都是现在时，与过去的时间背景不符。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040107",
+      "chapterId": "c04",
+      "kpId": "k0401",
+      "type": "single",
+      "stem": "— Have you ever been to Shanghai? — Yes. I ______ there with my parents two years ago.",
+      "options": [
+        { "key": "A", "text": "have been" },
+        { "key": "B", "text": "went" },
+        { "key": "C", "text": "go" },
+        { "key": "D", "text": "had been" }
+      ],
+      "answer": "B",
+      "explanation": "问句用现在完成时问经历，答句出现 two years ago 这一具体过去时间，句子的立足点转回过去，必须改用一般过去时 went，所以选 B。A 项 have been 不能与 two years ago 连用；C 项是一般现在时；D 项过去完成时需要另一个过去时间作参照，本句没有这样的参照点。",
+      "difficulty": "hard",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q040201",
+      "chapterId": "c04",
+      "kpId": "k0402",
+      "type": "single",
+      "stem": "They ______ basketball after school yesterday.",
+      "options": [
+        { "key": "A", "text": "play" },
+        { "key": "B", "text": "played" },
+        { "key": "C", "text": "playing" },
+        { "key": "D", "text": "plays" }
+      ],
+      "answer": "B",
+      "explanation": "yesterday 说明动作发生在过去，play 是规则动词，直接加 -ed 变成 played，所以选 B。A 项和 D 项都是一般现在时，与过去时间冲突；C 项 playing 是现在分词，不能单独作谓语，前面必须有 be 动词。",
+      "difficulty": "easy",
+      "errorTypes": ["verb_form", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040202",
+      "chapterId": "c04",
+      "kpId": "k0402",
+      "type": "single",
+      "stem": "My father ______ to work by bike, but now he drives a car.",
+      "options": [
+        { "key": "A", "text": "used to go" },
+        { "key": "B", "text": "is used to go" },
+        { "key": "C", "text": "uses to go" },
+        { "key": "D", "text": "used to going" }
+      ],
+      "answer": "A",
+      "explanation": "but now he drives a car 说明过去常骑车、现在已经不骑了，used to 加动词原形正好表示过去的习惯，所以选 A。B 项 is used to 表示习惯于，与「现在开车」的转折矛盾；C 项不存在 uses to 这种结构；D 项 used to 后面必须接动词原形，不能接动名词。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040203",
+      "chapterId": "c04",
+      "kpId": "k0402",
+      "type": "single",
+      "stem": "After a month in Canada, she ______ in such cold weather.",
+      "options": [
+        { "key": "A", "text": "is used to live" },
+        { "key": "B", "text": "is used to living" },
+        { "key": "C", "text": "used to live" },
+        { "key": "D", "text": "used to living" }
+      ],
+      "answer": "B",
+      "explanation": "be used to 表示习惯于，其中的 to 是介词，后面接名词或动名词，所以选 is used to living。A 项把 to 当成不定式符号，后面接了原形；C 项 used to live 意思是过去住在这里，与 after a month 的语境不符；D 项 used to 后面不能接动名词。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040204",
+      "chapterId": "c04",
+      "kpId": "k0402",
+      "type": "single",
+      "stem": "In many villages, corn ______ to feed the animals.",
+      "options": [
+        { "key": "A", "text": "is used to feed" },
+        { "key": "B", "text": "is used to feeding" },
+        { "key": "C", "text": "used to feed" },
+        { "key": "D", "text": "is using to feed" }
+      ],
+      "answer": "A",
+      "explanation": "玉米是被人用来喂牲口的，be used to do 是被动结构，表示某物被用来做某事；corn 是不可数名词，be 动词用 is，所以选 A。B 项 to 后面接动名词表示习惯于，主语通常是人；C 项 used to feed 意思是过去常常喂，缺少被动含义；D 项用主动进行时，与玉米和人的关系不符。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040205",
+      "chapterId": "c04",
+      "kpId": "k0402",
+      "type": "single",
+      "stem": "He ______ his wallet on the bus and had to walk home.",
+      "options": [
+        { "key": "A", "text": "losed" },
+        { "key": "B", "text": "lost" },
+        { "key": "C", "text": "lose" },
+        { "key": "D", "text": "was lost" }
+      ],
+      "answer": "B",
+      "explanation": "句末 had to walk home 表明事情发生在过去，lose 是不规则动词，过去式是 lost，所以选 B。A 项 losed 是把不规则动词当规则动词加 -ed 的错误形式；C 项是动词原形；D 项 was lost 意思是迷路，与丢钱包的语境不符。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040206",
+      "chapterId": "c04",
+      "kpId": "k0402",
+      "type": "single",
+      "stem": "There ______ be a small shop at the corner, but it was pulled down last year.",
+      "options": [
+        { "key": "A", "text": "used to" },
+        { "key": "B", "text": "is used to" },
+        { "key": "C", "text": "was used to" },
+        { "key": "D", "text": "use to" }
+      ],
+      "answer": "A",
+      "explanation": "there used to be 是固定说法，表示过去曾有某物，used to 后面接动词原形 be，所以选 A。B 项和 C 项都把 used 当成 be used to 结构的一部分，后面不能接原形 be；D 项缺少 -d，used to 的形式是固定的，不能写成 use to。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q040207",
+      "chapterId": "c04",
+      "kpId": "k0402",
+      "type": "single",
+      "stem": "选出下列使用 used to 的句子中语法正确的一项。",
+      "options": [
+        { "key": "A", "text": "My sister is used to walk to school." },
+        { "key": "B", "text": "My sister used to walking to school." },
+        { "key": "C", "text": "My sister used to walk to school." },
+        { "key": "D", "text": "My sister uses to walk to school." }
+      ],
+      "answer": "C",
+      "explanation": "used to 后面接动词原形，表示过去常做某事，所以 C 项正确。A 项 is used to 后面必须接动名词 walking，不能接原形；B 项 used to 后面误接了动名词；D 项不存在 uses to 这种搭配。三个错误项都出在 to 后面的动词形式上。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

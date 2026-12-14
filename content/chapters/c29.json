@@ -1,0 +1,170 @@
+{
+  "chapter": {
+    "id": "c29",
+    "title": "模拟考试",
+    "subtitle": "模拟卷的题量与判分规则说明",
+    "summary": "本章说明模拟考试的组卷与判分规则：从题库随机抽题，题量与时间对齐真实考试，难度按四成基础、四成中档、两成难题配置，交卷后自动生成考点报告，用各考点正确率而不是单次分数决定下一轮复习顺序。",
+    "examNote": "模拟卷覆盖基础语法与核心语法，单选题每题一分不倒扣，重点看各考点的正确率，正确率低的考点优先重学。",
+    "knowledgePoints": [
+      {
+        "id": "k2901",
+        "title": "模拟考试说明与组卷规则",
+        "oneLiner": "随机组卷、限时作答、按考点判分",
+        "content": {
+          "core": [
+            "模拟卷由题库随机组卷，题量、题型和分值对齐考试结构，覆盖基础语法与核心语法两个阶段。",
+            "难度按 4:4:2 配置：四成基础题、四成中档题、两成难题，难题主要来自非谓语、从句和虚拟语气。",
+            "判分方式：单选每题一分，答错不倒扣，交卷后立即给出总分和错题考点分布。",
+            "模考要记录三个数据：总分、各考点正确率、超时题号，它们比单次分数更能说明问题。",
+            "模考后按考点排序复习，先补正确率低于六成的考点，再回头做整套卷。"
+          ],
+          "structure": [
+            { "pattern": "随机抽题 → 限时作答 → 自动判分 → 考点报告", "note": "模拟考试的完整流程。" },
+            { "pattern": "总分 = 答对题数 × 每题分值", "note": "单选部分按题计分，答错不倒扣。" },
+            { "pattern": "复习优先级 = 错题数多的考点 + 正确率低的考点", "note": "按这两列排序，决定先补什么。" }
+          ],
+          "usage": [
+            "基础阶段结束后做第一次模考，作为自己的起点分数。",
+            "考前两周每周做两次模考，中间隔一天复盘。",
+            "把模考报告保存下来，对比三次成绩看趋势，而不是只看一次。"
+          ],
+          "changes": [
+            "模考难度会随题库扩充变化，同一考点的题量增加后，该考点在卷中的比例会上升。",
+            "每轮模考后按错题调整下一轮的复习顺序，错误集中的考点优先重学。"
+          ],
+          "pitfalls": [
+            "把模考当成刷题，做完不看报告。正确做法是先看考点正确率分布，再决定复习顺序。",
+            "模考时中途查书或暂停计时。正确做法是严格限时，中途不查资料。",
+            "只做难题跳过基础题。正确做法是按卷面结构练，基础题失分最可惜。",
+            "一次模考分数低就换资料。正确做法是看趋势，至少三次成绩一起判断。"
+          ],
+          "examples": [
+            { "en": "So far, the volunteers have planted more than five hundred trees.", "cn": "到目前为止，志愿者们已经种了五百多棵树。", "note": "现在完成时常出现在模拟卷的单选第一组。" },
+            { "en": "The writer whose novels are popular will visit our school.", "cn": "那位小说很受欢迎的作家将来我校访问。", "note": "whose 引导定语从句，属中等难度考点。" },
+            { "en": "Had it not been for your help, we would have failed.", "cn": "要不是你的帮助，我们早就失败了。", "note": "倒装形式的虚拟语气，属高难度考点。" }
+          ],
+          "contrast": [
+            { "a": "基础题（四成）", "b": "难题（两成）", "diff": "基础题考单一规则，难题常把两个考点放在一句里，如虚拟语气加倒装。" },
+            { "a": "模考分数", "b": "考点正确率", "diff": "分数只说明这一次的表现，考点正确率才能指出下一步该补什么。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q290101",
+      "chapterId": "c29",
+      "kpId": "k2901",
+      "type": "single",
+      "stem": "So far, the volunteers ______ more than five hundred trees along the river.",
+      "options": [
+        { "key": "A", "text": "plant" },
+        { "key": "B", "text": "planted" },
+        { "key": "C", "text": "have planted" },
+        { "key": "D", "text": "are planting" }
+      ],
+      "answer": "C",
+      "explanation": "So far 表示「到目前为止」，强调从过去到现在的累积结果，用现在完成时 have planted。A 项一般现在时表经常；B 项一般过去时只说明过去某时；D 项进行时表示此刻正在种树，都与 so far 的时间跨度不符。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q290102",
+      "chapterId": "c29",
+      "kpId": "k2901",
+      "type": "single",
+      "stem": "She is good at ______ difficult problems in a simple way.",
+      "options": [
+        { "key": "A", "text": "explain" },
+        { "key": "B", "text": "explaining" },
+        { "key": "C", "text": "explained" },
+        { "key": "D", "text": "to explain" }
+      ],
+      "answer": "B",
+      "explanation": "be good at 中的 at 是介词，后面要接动名词，所以用 explaining。A 项动词原形不能作介词宾语；C 项过去分词表被动，与 she 主动解释的逻辑不符；D 项不定式一般不能直接放在介词 at 后面。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q290103",
+      "chapterId": "c29",
+      "kpId": "k2901",
+      "type": "single",
+      "stem": "The writer ______ novels are popular among teenagers will visit our school next week.",
+      "options": [
+        { "key": "A", "text": "who" },
+        { "key": "B", "text": "whose" },
+        { "key": "C", "text": "which" },
+        { "key": "D", "text": "whom" }
+      ],
+      "answer": "B",
+      "explanation": "从句中 novels 前缺「他的」这种所属关系，用 whose 引导定语从句，whose novels 相当于 the writer's novels。A 项 who 在从句中作主语，后面不能直接接名词；C 项 which 指物；D 项 whom 只能在从句中作宾语。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q290104",
+      "chapterId": "c29",
+      "kpId": "k2901",
+      "type": "single",
+      "stem": "The lights in his room are off, so he ______ be at home now.",
+      "options": [
+        { "key": "A", "text": "mustn't" },
+        { "key": "B", "text": "needn't" },
+        { "key": "C", "text": "can't" },
+        { "key": "D", "text": "shouldn't" }
+      ],
+      "answer": "C",
+      "explanation": "灯关着说明他不可能在家，表示否定的推测用 can't。A 项 mustn't 是「禁止」，不用于推测；B 项 needn't 是「不必」；D 项 shouldn't 是「不应该」，都不是对现在情况的否定推测。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "vocabulary"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q290105",
+      "chapterId": "c29",
+      "kpId": "k2901",
+      "type": "single",
+      "stem": "It was not until midnight ______ the fire was put out.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "when" },
+        { "key": "C", "text": "which" },
+        { "key": "D", "text": "before" }
+      ],
+      "answer": "A",
+      "explanation": "这是 not until 的强调句，结构是 It was not until 加时间再加 that 加其他成分，所以用 that。把它还原成 The fire was not put out until midnight 后句子仍然成立，说明这是强调句而不是时间状语从句；B 项 when、C 项 which、D 项 before 都接不上这个结构。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q290106",
+      "chapterId": "c29",
+      "kpId": "k2901",
+      "type": "single",
+      "stem": "Hardly ______ the classroom when the bell rang.",
+      "options": [
+        { "key": "A", "text": "had he entered" },
+        { "key": "B", "text": "he had entered" },
+        { "key": "C", "text": "did he enter" },
+        { "key": "D", "text": "he entered" }
+      ],
+      "answer": "A",
+      "explanation": "hardly 放在句首时主句要部分倒装，且 hardly when 结构中前面用过去完成时，所以是 had he entered。B 项和 D 项没有倒装；C 项 did he enter 是一般过去时，不能体现「刚进教室铃就响了」的先后关系。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "tense"],
+      "source": "自编·考试专项",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

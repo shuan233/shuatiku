@@ -1,0 +1,170 @@
+{
+  "chapter": {
+    "id": "c24",
+    "title": "完形填空基础",
+    "subtitle": "完形填空靠逻辑与线索拿分",
+    "summary": "完形填空考的不是语感，而是上下文关系与语法搭配。本章教四步：通读首句定主题、先易后难、用复现与逻辑关系找答案、最后用语法搭配验证，并针对逻辑词、代词、词义复现和语法搭配四类空格给出判断方法。",
+    "examNote": "完形填空在广东专升本英语中以短文加单空的形式出现，每个空四个选项，重点考逻辑衔接词、代词指代和词义复现。",
+    "knowledgePoints": [
+      {
+        "id": "k2401",
+        "title": "完形填空的解题步骤与语法线索",
+        "oneLiner": "四步做完形：通读、跳难、找线索、验证",
+        "content": {
+          "core": [
+            "先通读第一句和首段，确定文章的题材、人物和基本态度，再回头逐空填写，这一步决定全文的理解方向。",
+            "四类空格分开处理：逻辑衔接词看前后句关系，代词看前文的指代对象，词义题看复现，语法题看搭配。",
+            "复现原则：正确答案常与上下文中某个词同义或近义，前面出现过的词往往在空格附近换个说法再次出现。",
+            "逻辑关系主要看四组：并列、转折、因果、递进，先判断关系再选词，不能先看选项。",
+            "填完后把整段读一遍，检查时态、人称和单复数是否前后一致。"
+          ],
+          "structure": [
+            { "pattern": "前句 + however + 后句", "note": "however 表示后句与前句相反，前后观点必须对立。" },
+            { "pattern": "前句 + so / therefore + 后句", "note": "so 表示后句是前句的结果，前因后果不能颠倒。" },
+            { "pattern": "代词 + 谓语 + 其他成分", "note": "填代词前先找到它代替的名词，再看单复数以及指人还是指物。" }
+          ],
+          "usage": [
+            "文章第一句通常不设空，要抓住它给出的主题信息和人物关系。",
+            "遇到不会的空先跳过，用后面提供的信息反过来推。",
+            "时间充裕时留一分钟通读全文，检查逻辑和时态是否连贯。"
+          ],
+          "changes": [
+            "同一段中时态要统一，叙述过去的事用一般过去时，引出现在的结果用现在完成时。",
+            "主语换成复数时，代词和谓语都要跟着改，单数主语对应 it 和 is。"
+          ],
+          "pitfalls": [
+            "只看空格所在的一句就选词。正确做法是往前后各读一句，找出逻辑关系词和复现词。",
+            "把 however 当成「而且」用。正确做法是看到 however 就先想「前后相反」。",
+            "填完代词不核对单复数，前文是 two books，后面却填 it。正确做法是数清被代替名词的个数。",
+            "凭语感选了搭配上讲得通的词，却与全文态度相反。正确做法是最后通读，确认感情色彩一致。"
+          ],
+          "examples": [
+            { "en": "The room was small and dark; however, it was clean and quiet.", "cn": "房间又小又暗，不过干净安静。", "note": "however 连接两个相反的评价。" },
+            { "en": "It rained all day, so the match was put off.", "cn": "雨下了一整天，所以比赛推迟了。", "note": "so 引出结果。" },
+            { "en": "Lucy bought two tickets and gave one to her sister.", "cn": "露西买了两张票，把其中一张给了妹妹。", "note": "one 复指前文的 a ticket。" }
+          ],
+          "contrast": [
+            { "a": "however（转折）", "b": "therefore（因果）", "diff": "however 后面是与前文相反或相对的信息，therefore 后面是前文导致的结果。" },
+            { "a": "it（代单数事物）", "b": "them（代复数事物）", "diff": "看前文被代替的名词是单数还是复数，决定代词的形式。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q240101",
+      "chapterId": "c24",
+      "kpId": "k2401",
+      "type": "single",
+      "stem": "Tom had planned to go hiking with his friends. It rained heavily all morning, ______ he stayed at home instead.",
+      "options": [
+        { "key": "A", "text": "so" },
+        { "key": "B", "text": "but" },
+        { "key": "C", "text": "or" },
+        { "key": "D", "text": "although" }
+      ],
+      "answer": "A",
+      "explanation": "前一句说下大雨，后一句说待在家里，后者是前者导致的结果，用 so 连接。B 项 but 表转折，前后应是相反信息；C 项 or 表选择；D 项 although 表让步，都不能表达「因为下雨所以没去」的因果关系。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q240102",
+      "chapterId": "c24",
+      "kpId": "k2401",
+      "type": "single",
+      "stem": "Mary and her sister went to the school library yesterday. ______ borrowed three books about history.",
+      "options": [
+        { "key": "A", "text": "She" },
+        { "key": "B", "text": "He" },
+        { "key": "C", "text": "They" },
+        { "key": "D", "text": "Them" }
+      ],
+      "answer": "C",
+      "explanation": "空格后是谓语 borrowed，需要主格代词；前一句的主语是 Mary and her sister 两个人，所以用复数主格 They。A 项 She 和 B 项 He 都是单数，与指代对象数量不符；D 项 Them 是宾格，不能作主语。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion", "agreement"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q240103",
+      "chapterId": "c24",
+      "kpId": "k2401",
+      "type": "single",
+      "stem": "My grandfather is over eighty, but he still goes swimming every morning. He believes that regular exercise keeps him ______.",
+      "options": [
+        { "key": "A", "text": "healthy" },
+        { "key": "B", "text": "health" },
+        { "key": "C", "text": "healthily" },
+        { "key": "D", "text": "healthiness" }
+      ],
+      "answer": "A",
+      "explanation": "keep sb + 形容词表示「使某人保持某种状态」，空格处要形容词 healthy 作宾语补足语。B 项 health 和 D 项 healthiness 都是名词，不能作宾补；C 项 healthily 是副词，也不能放在 him 后面作补语。",
+      "difficulty": "medium",
+      "errorTypes": ["part_of_speech", "sentence_structure"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q240104",
+      "chapterId": "c24",
+      "kpId": "k2401",
+      "type": "single",
+      "stem": "The exam was said to be very difficult. ______, most of the students in our class passed it.",
+      "options": [
+        { "key": "A", "text": "Therefore" },
+        { "key": "B", "text": "However" },
+        { "key": "C", "text": "Besides" },
+        { "key": "D", "text": "Otherwise" }
+      ],
+      "answer": "B",
+      "explanation": "前一句说考试很难，后一句说多数人通过了，前后是相反的信息，用表示转折的 However。A 项 Therefore 表结果，C 项 Besides 表补充，D 项 Otherwise 表「否则」，都不能连接这两个相反的事实。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q240105",
+      "chapterId": "c24",
+      "kpId": "k2401",
+      "type": "single",
+      "stem": "Many people believe that success depends mainly on luck. ______, hard work plays a more important role in the long run.",
+      "options": [
+        { "key": "A", "text": "In fact" },
+        { "key": "B", "text": "As a result" },
+        { "key": "C", "text": "For example" },
+        { "key": "D", "text": "At first" }
+      ],
+      "answer": "A",
+      "explanation": "前一句提出「成功主要靠运气」这一普遍看法，后一句给出相反的实际情况，用 In fact 引出纠正。B 项 As a result 表结果，C 项 For example 要举例，D 项 At first 表时间起点，都无法连接这两个对立的观点。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "vocabulary"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_logic"
+    },
+    {
+      "id": "q240106",
+      "chapterId": "c24",
+      "kpId": "k2401",
+      "type": "single",
+      "stem": "The small shop sells fresh bread, milk and eggs, and it stays open from seven in the morning until ten at night. People in the neighbourhood like it because it is so ______.",
+      "options": [
+        { "key": "A", "text": "expensive" },
+        { "key": "B", "text": "crowded" },
+        { "key": "C", "text": "noisy" },
+        { "key": "D", "text": "convenient" }
+      ],
+      "answer": "D",
+      "explanation": "前文说小店从早七点开到晚十点，卖的又都是日常食品，说明它给邻居带来方便，所以填 convenient。A 项 expensive 与「邻居喜欢它」矛盾；B 项 crowded 和 C 项 noisy 在前文都没有依据，也不能说明喜欢它的原因。",
+      "difficulty": "hard",
+      "errorTypes": ["vocabulary", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "cloze_single"
+    }
+  ]
+}

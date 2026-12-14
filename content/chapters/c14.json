@@ -1,0 +1,661 @@
+{
+  "chapter": {
+    "id": "c14",
+    "title": "动名词",
+    "subtitle": "doing 作主语、宾语与语义变化",
+    "summary": "本章讲动名词 doing 的用法：它能像名词一样作主语和宾语，也能跟在介词后面。enjoy、finish、mind 等动词后只能接 doing；remember、stop 等动词接 doing 还是 to do，意思完全不同，这是专升本单选题的常考点。",
+    "examNote": "常考介词后接 doing、只接动名词的动词，以及 remember、stop、try 接 doing 与 to do 的意义辨析。",
+    "knowledgePoints": [
+      {
+        "id": "k1401",
+        "title": "动名词作主语与宾语",
+        "oneLiner": "doing 像名词一样作主语和宾语，介词后也必须用 doing。",
+        "content": {
+          "core": [
+            "动名词 doing 具有名词性质，可以作主语；动名词作主语时，谓语动词用单数。",
+            "动名词作宾语，常跟在 enjoy、finish、mind、practice、suggest、avoid、keep、consider 等动词后。",
+            "介词后面的动词要用动名词形式，如 be good at swimming、before going home。",
+            "be worth doing、be busy doing、can't help doing、look forward to doing 是固定搭配，后面一定用 doing。",
+            "动名词的否定形式是 not doing，完成式 having done 表示动作发生在谓语之前。",
+            "动名词可以带自己的宾语构成动名词短语，如 reading English newspapers。"
+          ],
+          "structure": [
+            {
+              "pattern": "Doing sth + 单数谓语",
+              "note": "动名词作主语，谓语按单数处理"
+            },
+            {
+              "pattern": "动词 enjoy/finish/mind/practice/avoid/suggest + doing",
+              "note": "这些动词后面只接动名词"
+            },
+            {
+              "pattern": "介词 + doing",
+              "note": "介词后面的动词必须用 -ing 形式"
+            },
+            {
+              "pattern": "be worth / be busy / can't help / look forward to + doing",
+              "note": "固定搭配，一律接动名词"
+            }
+          ],
+          "usage": [
+            "把经常性、习惯性的动作当成一件事来说时，用动名词作主语。",
+            "表达「喜欢、完成、介意、练习、避免」等动作时，用动词 + doing。",
+            "动词出现在介词或固定短语后面时，一律用 doing。"
+          ],
+          "changes": [
+            "动名词作主语时谓语用单数：Reading books is helpful。",
+            "否定式在 doing 前加 not：not finishing the work on time。",
+            "完成式 having done 表示动作先于谓语发生。"
+          ],
+          "pitfalls": [
+            "错：Smoking are bad for health. 正确：Smoking is bad for health. 动名词作主语，谓语用单数。",
+            "错：I enjoy to listen to music. 正确：I enjoy listening to music. enjoy 后只接动名词。",
+            "错：He is good at play basketball. 正确：He is good at playing basketball. 介词 at 后接动名词。",
+            "错：The film is worth to watch. 正确：The film is worth watching. be worth 后接动名词。",
+            "错：I'm looking forward to see you. 正确：I'm looking forward to seeing you. 这里的 to 是介词，后接动名词。"
+          ],
+          "examples": [
+            {
+              "en": "Reading English newspapers every day helps improve your vocabulary.",
+              "cn": "每天读英文报纸有助于提高词汇量。",
+              "note": "动名词短语作主语，谓语用 helps。"
+            },
+            {
+              "en": "She finished writing the report at midnight.",
+              "cn": "她半夜才写完报告。",
+              "note": "finish 后接动名词。"
+            },
+            {
+              "en": "Thank you for helping me with my homework.",
+              "cn": "谢谢你帮我做作业。",
+              "note": "介词 for 后接动名词。"
+            },
+            {
+              "en": "The book is worth reading twice.",
+              "cn": "这本书值得读两遍。",
+              "note": "be worth doing 是固定搭配。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "We are looking forward to your visit.",
+              "b": "We are looking forward to visiting your school.",
+              "diff": "look forward to 中的 to 是介词，后接名词或动名词，不能接动词原形。"
+            },
+            {
+              "a": "Swimming is good exercise.",
+              "b": "To swim today is my plan.",
+              "diff": "动名词多表示习惯性的活动，不定式多表示具体的、一次性的动作。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "k1402",
+        "title": "只接动名词或只接不定式的动词、语义变化",
+        "oneLiner": "remember、stop 等动词接 doing 或 to do，意思完全不同。",
+        "content": {
+          "core": [
+            "remember、forget 接 doing 表示动作已经发生，接 to do 表示记得或忘记去做某事（还没做）。",
+            "stop doing 表示停止正在做的事，stop to do 表示停下来去做另一件事。",
+            "regret doing 表示后悔做过某事；regret to do 常与 tell、say 连用，表示遗憾地要做某事。",
+            "try doing 表示试着做（看效果），try to do 表示努力做。",
+            "mean doing 表示意味着，mean to do 表示打算做。",
+            "allow、advise、permit 后直接接 doing；接「人」作宾语时用 to do，如 allow sb to do。"
+          ],
+          "structure": [
+            {
+              "pattern": "remember / forget + doing（已做）｜+ to do（要做）",
+              "note": "按动作是否已经发生来选择"
+            },
+            {
+              "pattern": "stop + doing（停止该动作）｜stop + to do（停下来去做另一件事）",
+              "note": "doing 作宾语，to do 作目的状语"
+            },
+            {
+              "pattern": "try + doing（试试看）｜try + to do（努力去做）",
+              "note": "doing 强调试效果，to do 强调付出努力"
+            },
+            {
+              "pattern": "allow / advise / permit + doing｜allow / advise / permit + sb + to do",
+              "note": "没有人称宾语用 doing，有人称宾语用 to do"
+            }
+          ],
+          "usage": [
+            "谈过去的经历和已经做过的事时，用 remember、forget、regret + doing。",
+            "谈接下来要去做的事时，用 remember、forget + to do。",
+            "表示建议、允许时，没有人称宾语用 doing，有人称宾语用 to do。"
+          ],
+          "changes": [
+            "remember、forget、regret 接 doing 与 to do 时意义不同，要按语境判断。",
+            "stop 后接 doing 与 to do 的句子成分不同：一个是宾语，一个是目的状语。",
+            "allow 等动词变被动后必须用 to do，如 We are not allowed to smoke here。"
+          ],
+          "pitfalls": [
+            "错：I remember to see him somewhere. 正确：I remember seeing him somewhere. 表示「记得做过」要用 doing。",
+            "错：Please stop to talk in class. 正确：Please stop talking in class. 表示停止正在做的动作要用 doing。",
+            "错：The teacher allowed us playing games after class. 正确：The teacher allowed us to play games after class. 接人称宾语时用 to do。",
+            "错：We are not allowed smoking here. 正确：We are not allowed to smoke here. 变成被动后要用 to do。"
+          ],
+          "examples": [
+            {
+              "en": "I remember meeting her at the station last year.",
+              "cn": "我记得去年在车站见过她。",
+              "note": "doing 表示动作已经发生。"
+            },
+            {
+              "en": "Remember to bring your ID card tomorrow.",
+              "cn": "记得明天带上身份证。",
+              "note": "to do 表示要去做的事。"
+            },
+            {
+              "en": "He stopped talking when the teacher came in.",
+              "cn": "老师进来时他停止了讲话。",
+              "note": "stop doing 表示停止正在做的事。"
+            },
+            {
+              "en": "She stopped to rest for a few minutes and then went on.",
+              "cn": "她停下来休息了几分钟，然后继续。",
+              "note": "stop to do 表示停下来去做另一件事。"
+            },
+            {
+              "en": "The rules do not allow visitors to take photos here.",
+              "cn": "规定不允许参观者在这里拍照。",
+              "note": "allow sb to do 是有人称宾语时的结构。"
+            }
+          ],
+          "contrast": [
+            {
+              "a": "He forgot locking the door.",
+              "b": "He forgot to lock the door.",
+              "diff": "forgot doing 是忘记已经做过某事，forgot to do 是忘记去做某事（没做）。"
+            },
+            {
+              "a": "He tried calling her.",
+              "b": "He tried to call her.",
+              "diff": "tried calling 是试着给她打电话看有没有用，tried to call 是设法给她打电话。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q140101",
+      "chapterId": "c14",
+      "kpId": "k1401",
+      "type": "single",
+      "stem": "______ in the morning is a good habit.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reading"
+        },
+        {
+          "key": "B",
+          "text": "Read"
+        },
+        {
+          "key": "C",
+          "text": "To reading"
+        },
+        {
+          "key": "D",
+          "text": "Reads"
+        }
+      ],
+      "answer": "A",
+      "explanation": "动名词可以作主语，表示经常性的活动，本句说「早上读书是个好习惯」，用 Reading，谓语 is 用单数。B 的动词原形不能作主语；C 在 to 后面又加 -ing，形式错误；D 的第三人称单数形式是谓语，不能作主语。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "part_of_speech",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140102",
+      "chapterId": "c14",
+      "kpId": "k1401",
+      "type": "single",
+      "stem": "I enjoy ______ music when I am alone.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to listen to"
+        },
+        {
+          "key": "B",
+          "text": "listen to"
+        },
+        {
+          "key": "C",
+          "text": "listening to"
+        },
+        {
+          "key": "D",
+          "text": "listened to"
+        }
+      ],
+      "answer": "C",
+      "explanation": "enjoy 后面只接动名词，不接不定式，所以用 listening to。A 在 enjoy 后加 to do，是学生最常犯的搭配错误；B 缺少 -ing；D 用过去分词不能作 enjoy 的宾语。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140103",
+      "chapterId": "c14",
+      "kpId": "k1401",
+      "type": "single",
+      "stem": "She is good at ______ problems by herself.",
+      "options": [
+        {
+          "key": "A",
+          "text": "solve"
+        },
+        {
+          "key": "B",
+          "text": "solving"
+        },
+        {
+          "key": "C",
+          "text": "to solve"
+        },
+        {
+          "key": "D",
+          "text": "solved"
+        }
+      ],
+      "answer": "B",
+      "explanation": "at 是介词，介词后面的动词必须用动名词形式，所以用 solving。A 的动词原形不能直接跟在介词后；C 的不定式也不能作介词宾语；D 的过去分词与 she 的主动关系不符。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "part_of_speech",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140104",
+      "chapterId": "c14",
+      "kpId": "k1401",
+      "type": "single",
+      "stem": "The film is well worth ______ a second time.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to watch"
+        },
+        {
+          "key": "B",
+          "text": "watch"
+        },
+        {
+          "key": "C",
+          "text": "watched"
+        },
+        {
+          "key": "D",
+          "text": "watching"
+        }
+      ],
+      "answer": "D",
+      "explanation": "be worth doing 是固定搭配，表示「值得做」，worth 后面的动词必须用动名词，所以用 watching。A 在 worth 后接不定式是常见错误；B 缺少 -ing；C 用过去分词，与 film 的主动关系不符。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140105",
+      "chapterId": "c14",
+      "kpId": "k1401",
+      "type": "single",
+      "stem": "下面哪一句中 mind 的用法正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Would you mind opening the window?"
+        },
+        {
+          "key": "B",
+          "text": "Would you mind to open the window?"
+        },
+        {
+          "key": "C",
+          "text": "Would you mind open the window?"
+        },
+        {
+          "key": "D",
+          "text": "Would you mind opened the window?"
+        }
+      ],
+      "answer": "A",
+      "explanation": "mind 后接动名词，Would you mind + doing？是请求别人做某事的客气句式，所以 A 正确。B 在 mind 后接不定式，不符合搭配；C 缺少 -ing；D 用过去分词，既不能作宾语，也与主动含义不符。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "verb_form",
+        "rule_confusion"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q140106",
+      "chapterId": "c14",
+      "kpId": "k1401",
+      "type": "single",
+      "stem": "It is no use ______ him for help; he is too busy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to ask"
+        },
+        {
+          "key": "B",
+          "text": "ask"
+        },
+        {
+          "key": "C",
+          "text": "asking"
+        },
+        {
+          "key": "D",
+          "text": "asked"
+        }
+      ],
+      "answer": "C",
+      "explanation": "It is no use doing sth 是固定句式，it 是形式主语，真正的主语是动名词短语，所以用 asking。A 用不定式不符合这个固定说法；B 的动词原形不能作真正主语；D 的过去分词与逻辑关系不符。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "sentence_structure"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140107",
+      "chapterId": "c14",
+      "kpId": "k1401",
+      "type": "single",
+      "stem": "I couldn't help ______ when I heard the funny story.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to laugh"
+        },
+        {
+          "key": "B",
+          "text": "laughing"
+        },
+        {
+          "key": "C",
+          "text": "laugh"
+        },
+        {
+          "key": "D",
+          "text": "laughed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "can't help doing sth 是固定搭配，表示「忍不住做某事」，help 后接动名词，所以用 laughing。A 在 help 后接不定式，变成了「帮忙去做」的意思，与本句语境不符；C 缺少 -ing；D 的过去分词不能作宾语。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140201",
+      "chapterId": "c14",
+      "kpId": "k1402",
+      "type": "single",
+      "stem": "Please remember ______ the lights when you leave the office.",
+      "options": [
+        {
+          "key": "A",
+          "text": "turning off"
+        },
+        {
+          "key": "B",
+          "text": "turn off"
+        },
+        {
+          "key": "C",
+          "text": "to turn off"
+        },
+        {
+          "key": "D",
+          "text": "turned off"
+        }
+      ],
+      "answer": "C",
+      "explanation": "when you leave the office 说明动作还没有发生，remember to do 表示「记得去做某事」，所以用 to turn off。A 的 remember doing 表示记得做过某事，与还没离开的语境矛盾；B 缺少 to；D 的过去分词不能作宾语。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140202",
+      "chapterId": "c14",
+      "kpId": "k1402",
+      "type": "single",
+      "stem": "The teacher told us to stop ______ and listen to her.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to talk"
+        },
+        {
+          "key": "B",
+          "text": "talking"
+        },
+        {
+          "key": "C",
+          "text": "talk"
+        },
+        {
+          "key": "D",
+          "text": "talked"
+        }
+      ],
+      "answer": "B",
+      "explanation": "stop doing 表示停止正在做的事，这里是让学生停止讲话，所以用 talking，与后面的 listen 形成对比。A 的 stop to talk 表示停下来去讲话，与「听老师说」的语境矛盾；C 缺少 -ing；D 的过去分词不能作宾语。",
+      "difficulty": "easy",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140203",
+      "chapterId": "c14",
+      "kpId": "k1402",
+      "type": "single",
+      "stem": "I remember ______ the film with my parents when I was a child.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to see"
+        },
+        {
+          "key": "B",
+          "text": "see"
+        },
+        {
+          "key": "C",
+          "text": "saw"
+        },
+        {
+          "key": "D",
+          "text": "seeing"
+        }
+      ],
+      "answer": "D",
+      "explanation": "when I was a child 说明看电影这件事已经发生，remember doing 表示「记得做过某事」，所以用 seeing。A 的 remember to do 表示记得要去做，与童年回忆的语境矛盾；B 缺少 -ing；C 的过去式不能作 remember 的宾语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140204",
+      "chapterId": "c14",
+      "kpId": "k1402",
+      "type": "single",
+      "stem": "If you can't fall asleep, try ______ a glass of warm milk.",
+      "options": [
+        {
+          "key": "A",
+          "text": "drinking"
+        },
+        {
+          "key": "B",
+          "text": "to drink"
+        },
+        {
+          "key": "C",
+          "text": "drink"
+        },
+        {
+          "key": "D",
+          "text": "drank"
+        }
+      ],
+      "answer": "A",
+      "explanation": "try doing 表示「试着做某事，看有没有效果」，这里建议用喝温牛奶的办法试试，所以用 drinking。B 的 try to do 表示努力去做某事，与「试试这个办法」的语境不符；C 缺少 -ing；D 的过去式不能作宾语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140205",
+      "chapterId": "c14",
+      "kpId": "k1402",
+      "type": "single",
+      "stem": "下列哪一句中 allow 的用法正确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "The school does not allow to eat in the classroom."
+        },
+        {
+          "key": "B",
+          "text": "The school does not allow eat in the classroom."
+        },
+        {
+          "key": "C",
+          "text": "The school does not allow eating in the classroom."
+        },
+        {
+          "key": "D",
+          "text": "The school does not allow ate in the classroom."
+        }
+      ],
+      "answer": "C",
+      "explanation": "allow 后面没有人物宾语时，直接接动名词，allow doing sth 表示「允许做某事」，所以 C 正确。A 把 allow 当成 allow sb to do 的结构，缺少人物宾语却用了不定式；B 缺少 -ing；D 用过去式，都不能作 allow 的宾语。",
+      "difficulty": "medium",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q140206",
+      "chapterId": "c14",
+      "kpId": "k1402",
+      "type": "single",
+      "stem": "Visitors are not allowed ______ in the museum.",
+      "options": [
+        {
+          "key": "A",
+          "text": "taking photos"
+        },
+        {
+          "key": "B",
+          "text": "to take photos"
+        },
+        {
+          "key": "C",
+          "text": "take photos"
+        },
+        {
+          "key": "D",
+          "text": "took photos"
+        }
+      ],
+      "answer": "B",
+      "explanation": "allow 变成被动后结构是 be allowed to do sth，原来 allow sb to do 里的 to 要保留，所以用 to take photos。A 把 allow doing 的结构套到被动句里，没有注意这里说的是「参观者被允许」，是有人称宾语的情况；C 缺少 to；D 用过去式。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q140207",
+      "chapterId": "c14",
+      "kpId": "k1402",
+      "type": "single",
+      "stem": "I regret ______ you that your application has not been successful.",
+      "options": [
+        {
+          "key": "A",
+          "text": "telling"
+        },
+        {
+          "key": "B",
+          "text": "tell"
+        },
+        {
+          "key": "C",
+          "text": "told"
+        },
+        {
+          "key": "D",
+          "text": "to tell"
+        }
+      ],
+      "answer": "D",
+      "explanation": "regret to do 常与 tell、say 连用，表示「遗憾地要告诉」，本句正是在告知坏消息，所以用 to tell。A 的 regret telling 表示后悔已经告诉过对方，与「正要告知」的语境矛盾；B 缺少 to；C 的过去式不能作宾语。",
+      "difficulty": "hard",
+      "errorTypes": [
+        "rule_confusion",
+        "verb_form"
+      ],
+      "source": "自编·核心语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

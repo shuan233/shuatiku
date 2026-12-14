@@ -1,0 +1,376 @@
+{
+  "chapter": {
+    "id": "c03",
+    "title": "一般现在时",
+    "subtitle": "最高频时态，也是主谓一致的源头",
+    "summary": "一般现在时表示经常性动作、客观真理和按时间表安排的将来事件，是广东专升本最高频的时态。本章讲清它的构成、do 与 does 构成否定疑问的方式，以及第三人称单数的变化规则，并纠正「加了 does 后动词还原」这一高频错误。",
+    "examNote": "单选题常在频率副词、客观真理或时间表语境中考查一般现在时，也常在 do 与 does 引导的否定句和疑问句中设置「动词是否还原」的陷阱。",
+    "knowledgePoints": [
+      {
+        "id": "k0301",
+        "title": "一般现在时的构成与用法",
+        "oneLiner": "经常、真理、时间表，三种场合用一般现在时。",
+        "content": {
+          "core": [
+            "一般现在时的肯定式是「主语 + 动词原形」，主语是第三人称单数时动词加 -s 或 -es；be 动词用 am、is、are。",
+            "用法一：表示经常性、习惯性的动作，常与 always、usually、often、sometimes、every day 等时间状语连用。",
+            "用法二：表示客观真理、科学事实和不受时间限制的普遍规律，如 The earth moves around the sun。",
+            "用法三：表示按时间表、日程安排好的将来动作，如 The train leaves at 8:00。",
+            "否定句和疑问句借助助动词 do 和 does：第三人称单数用 does，其余用 do，后面的实义动词一律用原形。",
+            "在 when、if、before、as soon as 引导的时间或条件状语从句中，主句用将来时，从句用一般现在时。"
+          ],
+          "structure": [
+            { "pattern": "主语 + 动词原形（第三人称单数加 -s/-es）", "note": "肯定句的基本形式，如 I get up at six. 和 He gets up at six." },
+            { "pattern": "主语 + do/does not + 动词原形", "note": "否定句：I don't like coffee. 和 She doesn't like coffee." },
+            { "pattern": "Do/Does + 主语 + 动词原形 + 其他?", "note": "一般疑问句，加了 does 后实义动词还原，如 Does he play football?" },
+            { "pattern": "时间表主语 + 一般现在时 + 将来时间", "note": "The meeting starts at three this afternoon." }
+          ],
+          "usage": [
+            "描述日常习惯、爱好和反复发生的动作。",
+            "陈述客观事实、科学真理和自然规律。",
+            "描述按计划或时间表发生的将来事件，如车次、课程、会议。",
+            "在时间、条件状语从句中代替一般将来时。"
+          ],
+          "changes": [
+            "be 动词随主语变化：I am、he/she/it is、we/you/they are。",
+            "否定和疑问要借助 do 和 does，加了 does 之后实义动词恢复原形。",
+            "频率副词通常放在实义动词前、be 动词后，如 He often goes 和 He is often late。"
+          ],
+          "pitfalls": [
+            "第三人称单数漏加 -s：He go to school by bus 错，应为 goes。",
+            "用 does 后动词仍然加 -s：He doesn't goes 错，应为 doesn't go。",
+            "把 be 动词和实义动词混用：He is like music 错，应为 He likes music。",
+            "在时间或条件状语从句中使用将来时：If it will rain tomorrow 错，应为 If it rains tomorrow。"
+          ],
+          "examples": [
+            { "en": "Mr. Li teaches English in a middle school in Guangzhou.", "cn": "李老师在广州的一所中学教英语。" },
+            { "en": "The earth moves around the sun and takes a year to do so.", "cn": "地球绕着太阳转，转一圈需要一年。", "note": "客观真理用一般现在时。" },
+            { "en": "The meeting starts at three this afternoon in the school hall.", "cn": "会议今天下午三点在学校礼堂开始。", "note": "时间表安排的将来，用一般现在时。" },
+            { "en": "She does not eat breakfast on school days.", "cn": "她上学日不吃早饭。" },
+            { "en": "Does your brother often play basketball after school?", "cn": "你哥哥放学后经常打篮球吗？" }
+          ],
+          "contrast": [
+            { "a": "一般现在时", "b": "现在进行时", "diff": "一般现在时表示经常如此，进行时表示此刻正在发生，常与 now、look 连用。" },
+            { "a": "一般现在时表将来", "b": "will 表将来", "diff": "时间表、日程安排用一般现在时表示将来，will 多表示预测或临时决定。" }
+          ]
+        }
+      },
+      {
+        "id": "k0302",
+        "title": "第三人称单数变化与常见错误",
+        "oneLiner": "三单加 -s 有五条规则，用了 does 就要还原。",
+        "content": {
+          "core": [
+            "一般情况直接加 -s：work 变 works、read 变 reads、like 变 likes。",
+            "以 s、x、ch、sh、o 结尾的动词加 -es：pass 变 passes、fix 变 fixes、watch 变 watches、finish 变 finishes、go 变 goes、do 变 does。",
+            "以辅音字母加 y 结尾，变 y 为 i 再加 -es：study 变 studies、carry 变 carries、fly 变 flies；以元音字母加 y 结尾直接加 -s：play 变 plays、buy 变 buys。",
+            "have 的第三人称单数是 has，be 的第三人称单数是 is。",
+            "否定句和疑问句用了 does 之后，后面的实义动词必须还原成原形，不能再加 -s。"
+          ],
+          "structure": [
+            { "pattern": "一般动词 + s", "note": "works、reads、likes，适用于大多数动词。" },
+            { "pattern": "以 s/x/ch/sh/o 结尾 + es", "note": "passes、fixes、watches、finishes、goes、does。" },
+            { "pattern": "辅音字母 + y 变 i 加 es", "note": "studies、carries、flies；元音字母加 y 直接加 s，如 plays。" },
+            { "pattern": "does not / Does + 主语 + 动词原形", "note": "助动词已经承担三单信息，实义动词必须还原。" }
+          ],
+          "usage": [
+            "主语是 he、she、it、单数名词、不可数名词、this/that、everyone、nobody 等时，谓语用第三人称单数。",
+            "主语是 I、you、we、they 或复数名词时，谓语用动词原形。",
+            "在一般现在时的否定句和疑问句中判断动词该用原形还是三单形式。"
+          ],
+          "changes": [
+            "do 变 does、go 变 goes、have 变 has、be 变 is。",
+            "加了 does 或 doesn't 之后，实义动词还原为原形。",
+            "读音规则：-s 在清辅音后读 /s/，在浊辅音和元音后读 /z/，在 s、x、ch、sh 后读 /ɪz/。",
+            "缩写形式：does not 写成 doesn't，do not 写成 don't。"
+          ],
+          "pitfalls": [
+            "主语是第三人称单数却用原形：My father go to work by bus 错，应为 goes。",
+            "否定疑问中重复加 -s：She doesn't likes music 错，应为 doesn't like。",
+            "元音字母加 y 误变 ies：play 的三单写成 plaies 错，应为 plays。",
+            "have 误写成 haves：He haves a new bike 错，应为 has。"
+          ],
+          "examples": [
+            { "en": "My cousin studies medicine at a university in Guangzhou.", "cn": "我表哥在广州的一所大学学医。" },
+            { "en": "She goes to the gym three times a week.", "cn": "她每周去健身房三次。" },
+            { "en": "He does not watch TV on school nights.", "cn": "他上学日的晚上不看电视。", "note": "does not 后动词用原形 watch。" },
+            { "en": "Does your sister like classical music?", "cn": "你姐姐喜欢古典音乐吗？", "note": "Does 已经表示三单，like 用原形。" },
+            { "en": "The little boy carries a heavy schoolbag every day.", "cn": "这个小男孩每天背着一个沉重的书包。" }
+          ],
+          "contrast": [
+            { "a": "play 变 plays", "b": "study 变 studies", "diff": "元音字母加 y 直接加 -s，辅音字母加 y 要把 y 变成 i 再加 -es。" },
+            { "a": "He goes to school.", "b": "He doesn't go to school.", "diff": "肯定句动词用三单形式，否定句由 doesn't 承担三单，动词还原。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q030101",
+      "chapterId": "c03",
+      "kpId": "k0301",
+      "type": "single",
+      "stem": "My father ______ to work by bus every day.",
+      "options": [
+        { "key": "A", "text": "go" },
+        { "key": "B", "text": "goes" },
+        { "key": "C", "text": "going" },
+        { "key": "D", "text": "is go" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。主语 My father 是第三人称单数，every day 表示经常性动作，一般现在时谓语用 goes。A 项 go 用于 I、you、we、they 等主语；C 项 going 不能单独作谓语；D 项 is go 把 be 动词和实义动词混用。",
+      "difficulty": "easy",
+      "errorTypes": ["agreement", "tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030102",
+      "chapterId": "c03",
+      "kpId": "k0301",
+      "type": "single",
+      "stem": "______ your brother play football after school?",
+      "options": [
+        { "key": "A", "text": "Do" },
+        { "key": "B", "text": "Is" },
+        { "key": "C", "text": "Does" },
+        { "key": "D", "text": "Has" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。主语 your brother 是第三人称单数，一般现在时的一般疑问句用 Does 开头，后面动词用原形 play。A 项 Do 与三单主语不一致；B 项 Is 后面不能接动词原形 play；D 项 Has 表示「有」或构成完成时，与句意不符。",
+      "difficulty": "easy",
+      "errorTypes": ["agreement", "be_verb"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q030103",
+      "chapterId": "c03",
+      "kpId": "k0301",
+      "type": "single",
+      "stem": "The train ______ at 7:30 tomorrow morning, so we must get up early.",
+      "options": [
+        { "key": "A", "text": "leaves" },
+        { "key": "B", "text": "leave" },
+        { "key": "C", "text": "left" },
+        { "key": "D", "text": "has left" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。按时间表发生的将来动作要用一般现在时，主语 The train 是单数，所以用 leaves。B 项 leave 与主语不一致；C 项 left 是过去式，与 tomorrow morning 矛盾；D 项 has left 表示已经离开，不能表示将来的安排。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030104",
+      "chapterId": "c03",
+      "kpId": "k0301",
+      "type": "single",
+      "stem": "He ______ like coffee, but his wife does.",
+      "options": [
+        { "key": "A", "text": "isn't" },
+        { "key": "B", "text": "don't" },
+        { "key": "C", "text": "not" },
+        { "key": "D", "text": "doesn't" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。like 是实义动词，主语 He 是第三人称单数，否定句用 doesn't，后面接动词原形。A 项 isn't 只能否定 be 动词或构成进行时；B 项 don't 与三单主语不一致；C 项 not 不能单独构成否定句。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "be_verb"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030105",
+      "chapterId": "c03",
+      "kpId": "k0301",
+      "type": "single",
+      "stem": "If it ______ tomorrow, we will stay at home and watch films.",
+      "options": [
+        { "key": "A", "text": "will rain" },
+        { "key": "B", "text": "rains" },
+        { "key": "C", "text": "rained" },
+        { "key": "D", "text": "raining" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。if 引导条件状语从句时遵循「主将从现」，主句用 will stay，从句用一般现在时，主语 it 是第三人称单数，所以用 rains。A 项 will rain 在从句中重复使用将来时；C 项 rained 与 tomorrow 矛盾；D 项 raining 不能单独作谓语。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030106",
+      "chapterId": "c03",
+      "kpId": "k0301",
+      "type": "single",
+      "stem": "The teacher told us that light ______ faster than sound.",
+      "options": [
+        { "key": "A", "text": "traveled" },
+        { "key": "B", "text": "is traveling" },
+        { "key": "C", "text": "travels" },
+        { "key": "D", "text": "would travel" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。宾语从句表示客观真理时，即使主句是过去时，从句仍用一般现在时，主语 light 是不可数名词，谓语用 travels。A 项 traveled 把真理当成过去的事；B 项 is traveling 表示此刻正在进行；D 项 would travel 不符合客观真理的表达。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030107",
+      "chapterId": "c03",
+      "kpId": "k0301",
+      "type": "single",
+      "stem": "In 'The film starts at seven thirty this evening', the present tense is used to talk about ______.",
+      "options": [
+        { "key": "A", "text": "a scheduled future event" },
+        { "key": "B", "text": "a habit in the past" },
+        { "key": "C", "text": "an action happening now" },
+        { "key": "D", "text": "a finished action" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。电影的开场时间是时间表上安排好的将来事件，英语用一般现在时表示。B 项「过去的习惯」要用 used to 或一般过去时；C 项「此刻正在发生」要用现在进行时；D 项「已完成的动作」要用现在完成时或一般过去时。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q030201",
+      "chapterId": "c03",
+      "kpId": "k0302",
+      "type": "single",
+      "stem": "My sister ______ her homework before dinner every day.",
+      "options": [
+        { "key": "A", "text": "finish" },
+        { "key": "B", "text": "finishs" },
+        { "key": "C", "text": "finishes" },
+        { "key": "D", "text": "finishing" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。主语 My sister 是第三人称单数，every day 表示习惯，finish 以 sh 结尾，三单形式加 -es，即 finishes。A 项 finish 是原形；B 项 finishs 拼写错误；D 项 finishing 不能单独作谓语。",
+      "difficulty": "easy",
+      "errorTypes": ["verb_form", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030202",
+      "chapterId": "c03",
+      "kpId": "k0302",
+      "type": "single",
+      "stem": "Tom ______ watch TV on school nights.",
+      "options": [
+        { "key": "A", "text": "doesn't" },
+        { "key": "B", "text": "don't" },
+        { "key": "C", "text": "isn't" },
+        { "key": "D", "text": "not" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。watch 是实义动词，主语 Tom 是第三人称单数，否定句用 doesn't 加动词原形。B 项 don't 用于 I、you、we、they 等主语；C 项 isn't 不能否定实义动词；D 项 not 缺少助动词，不能单独构成否定句。",
+      "difficulty": "easy",
+      "errorTypes": ["verb_form", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030203",
+      "chapterId": "c03",
+      "kpId": "k0302",
+      "type": "single",
+      "stem": "The little boy ______ the heavy box upstairs for his mother every day.",
+      "options": [
+        { "key": "A", "text": "carry" },
+        { "key": "B", "text": "carrys" },
+        { "key": "C", "text": "carrying" },
+        { "key": "D", "text": "carries" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。主语 The little boy 是第三人称单数，carry 以辅音字母 r 加 y 结尾，要把 y 变成 i 再加 -es，即 carries。A 项 carry 是原形；B 项 carrys 是常见拼写错误；C 项 carrying 是现在分词，不能单独作谓语。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030204",
+      "chapterId": "c03",
+      "kpId": "k0302",
+      "type": "single",
+      "stem": "My brother doesn't ______ his room on weekdays.",
+      "options": [
+        { "key": "A", "text": "cleans" },
+        { "key": "B", "text": "clean" },
+        { "key": "C", "text": "cleaning" },
+        { "key": "D", "text": "cleaned" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。否定句用了 doesn't 之后，三单信息已经由助动词承担，实义动词必须还原成原形 clean。A 项 cleans 重复加了三单 -s；C 项 cleaning 是现在分词；D 项 cleaned 是过去式，都不能跟在 doesn't 后面。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030205",
+      "chapterId": "c03",
+      "kpId": "k0302",
+      "type": "single",
+      "stem": "______ Mary ______ English every morning before breakfast?",
+      "options": [
+        { "key": "A", "text": "Do; reads" },
+        { "key": "B", "text": "Is; read" },
+        { "key": "C", "text": "Does; read" },
+        { "key": "D", "text": "Does; reads" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。主语 Mary 是第三人称单数，一般现在时疑问句用 Does 开头，后面实义动词还原为 read。A 项 Do 与三单主语不一致；B 项 Is 后面不能接动词原形；D 项 Does 后面的动词不应再加 -s。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q030206",
+      "chapterId": "c03",
+      "kpId": "k0302",
+      "type": "single",
+      "stem": "Nobody in our class ______ the answer to this question.",
+      "options": [
+        { "key": "A", "text": "know" },
+        { "key": "B", "text": "knows" },
+        { "key": "C", "text": "knowing" },
+        { "key": "D", "text": "have known" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。nobody 是不定代词，作主语时视为第三人称单数，所以谓语用 knows。A 项 know 与三单主语不一致；C 项 knowing 是非谓语形式，不能单独作谓语；D 项 have known 中的 have 与单数主语不一致。",
+      "difficulty": "hard",
+      "errorTypes": ["agreement", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q030207",
+      "chapterId": "c03",
+      "kpId": "k0302",
+      "type": "single",
+      "stem": "The shop ______ at nine in the morning and ______ at ten at night.",
+      "options": [
+        { "key": "A", "text": "opens; closes" },
+        { "key": "B", "text": "open; close" },
+        { "key": "C", "text": "opens; close" },
+        { "key": "D", "text": "is opening; is closing" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。主语 The shop 是第三人称单数，两个并列谓语都用三单形式 opens 和 closes，表示固定的营业时间。B 项两个动词都是原形；C 项第二个动词没有加 -es；D 项用进行时表示正在开关门，与固定时间表不符。",
+      "difficulty": "hard",
+      "errorTypes": ["verb_form", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

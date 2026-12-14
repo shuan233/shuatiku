@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-offline/
+data/
+.tmp/
+.env.local
+.env.*.local
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store

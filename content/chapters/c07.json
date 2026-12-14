@@ -1,0 +1,560 @@
+{
+  "chapter": {
+    "id": "c07",
+    "title": "现在完成时与过去完成时",
+    "subtitle": "分清已完成、经历与持续三种用法",
+    "summary": "本章学习现在完成时和过去完成时。现在完成时用 have/has + 过去分词，可表示已完成、经历和持续；过去完成时用 had + 过去分词，表示「过去的过去」。重点掌握两种时态的时间标志词，并把它与一般过去时区分开，这是专升本单选题的高频考区。",
+    "examNote": "单选题常用 since、for、already、yet、when、by the time 设空，考三种用法和两个时态的区分，常把短暂动词与时间段放在一起设陷阱。",
+    "knowledgePoints": [
+      {
+        "id": "k0701",
+        "title": "现在完成时的构成与三种用法",
+        "oneLiner": "用 have/has + 过去分词说清完成、经历和持续三种用法。",
+        "content": {
+          "core": [
+            "现在完成时的构成是 have/has + 过去分词，主语是第三人称单数时用 has，其余用 have。",
+            "用法一「已完成」：动作刚刚完成，结果对现在有影响，常与 already、yet、just 连用。",
+            "用法二「经历」：表示到现在为止有过或没有某种经历，常与 ever、never、twice 等连用。",
+            "用法三「持续」：动作或状态从过去开始持续到现在，常与 for + 时间段、since + 时间点连用。",
+            "短暂动词（buy、die、borrow、leave 等）不能和 for/since 表示的时间段连用，要换成相应的状态表达。",
+            "现在完成时不能与 yesterday、ago、last week 等明确的过去时间连用。"
+          ],
+          "structure": [
+            { "pattern": "主语 + have/has + 过去分词 + 其他", "note": "最通用的构成，肯定句、否定句都在这个骨架上变化。" },
+            { "pattern": "主语 + have/has + not + 过去分词", "note": "否定句在 have/has 后加 not，可缩写为 haven't/hasn't。" },
+            { "pattern": "Have/Has + 主语 + 过去分词 ...?", "note": "一般疑问句把 have/has 提到主语前面。" },
+            { "pattern": "for + 时间段 / since + 时间点或从句", "note": "表示持续时，for 接一段时间，since 接起点。" }
+          ],
+          "usage": [
+            "说明动作到现在已经完成，并且对现在造成影响，如「我已经吃过饭了」。",
+            "谈经历，问对方是否做过某事，常用 Have you ever...?",
+            "说某事从过去持续到现在，常与 for、since、so far、up to now 连用。",
+            "在 This is the first time... 句型里，从句用现在完成时。"
+          ],
+          "changes": [
+            "规则动词的过去分词在词尾加 -ed，不规则动词要单独记，如 write-wrote-written。",
+            "第三人称单数主语用 has，其余人称用 have；否定缩写为 hasn't/haven't。",
+            "过去分词不等于过去式：see 的过去式是 saw，过去分词是 seen。",
+            "短暂动词要改成状态表达才能接时间段：buy 改用 have，die 改用 be dead，borrow 改用 keep。"
+          ],
+          "pitfalls": [
+            "错：I have bought this bike for two years. 正确：I have had this bike for two years. 短暂动词不能与时间段连用。",
+            "错：I have seen him yesterday. 正确：I saw him yesterday. 现在完成时不能与明确过去时间连用。",
+            "错：He has gone to Beijing for three days. 正确：He has been in Beijing for three days. has gone to 表示去了还没回来，不能接时间段。",
+            "错：She has wrote the letter. 正确：She has written the letter. have/has 后必须用过去分词。",
+            "错：I have ever been to Beijing. 正确：I have been to Beijing. ever 多用于疑问句和否定句。"
+          ],
+          "examples": [
+            { "en": "I have already finished my homework, so I can watch TV now.", "cn": "我已经做完作业了，所以现在可以看电视。", "note": "already 表示动作已完成，结果影响现在。" },
+            { "en": "My family has lived in this city for more than twenty years.", "cn": "我家在这座城市住了二十多年了。", "note": "for + 时间段表示持续。" },
+            { "en": "She has never been to the Great Wall.", "cn": "她从未去过长城。", "note": "never 表示到现在为止没有这种经历。" },
+            { "en": "It has rained three times since last Monday.", "cn": "从上周一起已经下过三次雨了。", "note": "since + 时间点表示起点。" }
+          ],
+          "contrast": [
+            { "a": "现在完成时（have/has done）", "b": "一般过去时（did）", "diff": "前者把过去和现在联系起来，不说明具体过去时间；后者只讲过去发生的事，常带明确过去时间。" },
+            { "a": "have been to", "b": "have gone to", "diff": "前者表示去过某地（人已回来），后者表示去了某地（人不在说话的地方）。" },
+            { "a": "现在完成时", "b": "现在完成进行时", "diff": "前者强调结果或经历，后者强调动作从过去一直持续并进行着。" }
+          ]
+        }
+      },
+      {
+        "id": "k0702",
+        "title": "现在完成时与一般过去时的区别",
+        "oneLiner": "用「和现在有没有关系」判断该用现在完成时还是一般过去时。",
+        "content": {
+          "core": [
+            "判断用现在完成时还是一般过去时，关键看这个动作和现在有没有关系：与现在有关用现在完成时，只讲过去用一般过去时。",
+            "现在完成时不能与 yesterday、last week、in 2018、three days ago、just now 等明确的过去时间连用。",
+            "一般过去时的标志词有 yesterday、ago、last...、in 1990、just now；现在完成时的标志词有 already、yet、ever、never、since、for、so far、up to now。",
+            "询问过去某件事发生的具体时间，要用 When did you...? 不能用 When have you...?",
+            "just 表示「刚刚」，常与现在完成时连用；just now 表示「刚才」，必须与一般过去时连用。"
+          ],
+          "structure": [
+            { "pattern": "主语 + have/has + 过去分词 + already/yet/since/so far", "note": "现在完成时的典型搭配，关注对现在的影响。" },
+            { "pattern": "主语 + 动词过去式 + yesterday/ago/last week", "note": "一般过去时带上明确过去时间，把动作定位在过去。" },
+            { "pattern": "When did + 主语 + 动词原形 ...?", "note": "问具体过去时间只能用 did，回答也用过去式。" },
+            { "pattern": "Have you ever + 过去分词 ...?", "note": "问经历时用现在完成时，回答可以接一个过去时间。" }
+          ],
+          "usage": [
+            "讲述过去某时发生的事，时间明确，用一般过去时。",
+            "强调过去的经历对现在有影响，用现在完成时。",
+            "对话中第一句用现在完成时引出结果，追问细节时改用一般过去时。"
+          ],
+          "changes": [
+            "just 与现在完成时搭配，just now 与一般过去时搭配。",
+            "ago 只与一般过去时连用，since 只与完成时连用。",
+            "现在完成时的疑问句把 have/has 提前，一般过去时的疑问句用 did + 动词原形。"
+          ],
+          "pitfalls": [
+            "错：I have finished the work two hours ago. 正确：I finished the work two hours ago. ago 是过去时间标志。",
+            "错：When have you bought this book? 正确：When did you buy this book? 问具体过去时间用 did。",
+            "错：He has left home just now. 正确：He left home just now. just now 与一般过去时连用。",
+            "错：I have seen the film last night. 正确：I saw the film last night. 有 last night 就不能用现在完成时。",
+            "错：— Have you ever been to Sanya? — Yes, I have gone there last year. 正确：Yes, I went there last year."
+          ],
+          "examples": [
+            { "en": "I have seen the film twice, but I still want to see it again.", "cn": "这部电影我看过两遍，但我还想再看一遍。", "note": "twice 表示经历，动作影响到现在。" },
+            { "en": "She lost her wallet yesterday, but she has found it already.", "cn": "她昨天丢了钱包，不过已经找到了。", "note": "前半句有明确过去时间用过去时，后半句强调现在结果用完成时。" },
+            { "en": "We visited the museum last Sunday and took many photos.", "cn": "上周日我们参观了博物馆，拍了很多照片。", "note": "last Sunday 决定用一般过去时。" },
+            { "en": "Have you ever talked with a foreigner before?", "cn": "你以前和外国人说过话吗？", "note": "问经历用现在完成时。" }
+          ],
+          "contrast": [
+            { "a": "一般过去时", "b": "现在完成时", "diff": "一般过去时把动作留在过去，常带过去时间；现在完成时把动作的结果拉到现在，不带具体过去时间。" },
+            { "a": "just", "b": "just now", "diff": "just 用于现在完成时，just now 用于一般过去时。" },
+            { "a": "Have you ever...?", "b": "When did you...?", "diff": "前者问经历，后者问具体时间，因此后者必须用过去式。" }
+          ]
+        }
+      },
+      {
+        "id": "k0703",
+        "title": "过去完成时与过去完成进行时",
+        "oneLiner": "用 had + 过去分词表示过去某点之前已经完成的动作。",
+        "content": {
+          "core": [
+            "过去完成时的构成是 had + 过去分词，had 不随人称变化。",
+            "过去完成时表示「过去的过去」：在过去某一个时间或动作之前已经完成的事。",
+            "句子中通常要有另一个一般过去时的动作或时间作参照，单独一个过去动作不需要用过去完成时。",
+            "by the time 引导的从句用一般过去时，主句常用过去完成时，表示主句动作先发生。",
+            "hardly...when、no sooner...than 句型中，主句用过去完成时，并且把 had 提到主语前面。",
+            "过去完成进行时是 had been doing，强调在过去某一时间之前一直持续进行的动作。"
+          ],
+          "structure": [
+            { "pattern": "主语 + had + 过去分词", "note": "表示在过去某点之前已经完成的动作。" },
+            { "pattern": "By the time + 一般过去时, 主语 + had + 过去分词", "note": "by the time 从句给参照时间，主句动作用过去完成时。" },
+            { "pattern": "Hardly had + 主语 + 过去分词 + when + 一般过去时", "note": "固定倒装句型，表示「一……就……」。" },
+            { "pattern": "主语 + had been doing + for/since", "note": "强调在过去某点之前一直持续的动作。" }
+          ],
+          "usage": [
+            "叙述两个过去动作的先后，先发生的用过去完成时。",
+            "说明过去某个时间点之前已经完成的动作，常与 by、before、by the time 连用。",
+            "解释过去某件事的原因，原因动作发生在更早的时候。"
+          ],
+          "changes": [
+            "had 没有第三人称单数变化，否定是 had not（hadn't），疑问把 had 提前。",
+            "过去完成进行时的构成是 had been + 现在分词，表示持续。",
+            "hardly/no sooner 置于句首时，had 要提到主语前，构成部分倒装。"
+          ],
+          "pitfalls": [
+            "错：I had seen him yesterday. 正确：I saw him yesterday. 没有过去参照点，不能用过去完成时。",
+            "错：Hardly he had entered the room when the phone rang. 正确：Hardly had he entered the room when the phone rang.",
+            "错：No sooner had I arrived the station than the train left. 正确：No sooner had I arrived at the station than the train left.",
+            "错：By the time I got home, my mother cooked dinner. 正确：By the time I got home, my mother had cooked dinner.",
+            "错：It was the first time that I have visited the museum. 正确：It was the first time that I had visited the museum. 主句是过去时，从句用过去完成时。"
+          ],
+          "examples": [
+            { "en": "When I arrived at the station, the train had already left.", "cn": "我到车站时，火车已经开走了。", "note": "火车开走发生在我到达之前。" },
+            { "en": "By the time he was ten, he had learned to play the piano.", "cn": "他十岁时已经学会弹钢琴了。", "note": "by the time 从句用过去时，主句用过去完成时。" },
+            { "en": "The ground was wet because it had been raining all night.", "cn": "地面很湿，因为雨下了一整夜。", "note": "过去完成进行时强调持续。" },
+            { "en": "It was the first time that she had spoken in public.", "cn": "那是她第一次当众讲话。", "note": "主句是过去时，从句用过去完成时。" }
+          ],
+          "contrast": [
+            { "a": "现在完成时（have done）", "b": "过去完成时（had done）", "diff": "前者以现在为参照点，后者以过去某一时间为参照点。" },
+            { "a": "过去完成时（had done）", "b": "过去完成进行时（had been doing）", "diff": "前者强调动作已经完成，后者强调动作在过去某点之前一直持续。" },
+            { "a": "一般过去时", "b": "过去完成时", "diff": "两个过去动作有先后时，先发生的用过去完成时，后发生的用一般过去时。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q070101",
+      "chapterId": "c07",
+      "kpId": "k0701",
+      "type": "single",
+      "stem": "My cousin ______ in Shanghai for eight years and she loves the city.",
+      "options": [
+        { "key": "A", "text": "lives" },
+        { "key": "B", "text": "lived" },
+        { "key": "C", "text": "has lived" },
+        { "key": "D", "text": "is living" }
+      ],
+      "answer": "C",
+      "explanation": "for eight years 表示从过去持续到现在的一段时间，谓语要用现在完成时 has lived。A 用一般现在时，不能与 for 引导的持续时间连用；B 用一般过去时，表示过去住过，与 she loves the city 的现在语气不符；D 现在进行时表示暂时居住，不能说明持续八年。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "careless"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070102",
+      "chapterId": "c07",
+      "kpId": "k0701",
+      "type": "single",
+      "stem": "I have ______ been to Beijing, so I know nothing about the city.",
+      "options": [
+        { "key": "A", "text": "ever" },
+        { "key": "B", "text": "never" },
+        { "key": "C", "text": "already" },
+        { "key": "D", "text": "just" }
+      ],
+      "answer": "B",
+      "explanation": "后半句 so I know nothing about the city 说明「从未去过」，因此用 never。A ever 多用于疑问句和否定句，用在肯定句中不符合习惯；C already 表示已经去过，与 know nothing 矛盾；D just 表示刚刚去过，同样与句意冲突。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "vocabulary"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q070103",
+      "chapterId": "c07",
+      "kpId": "k0701",
+      "type": "single",
+      "stem": "The old man ______ for three years, and his wife still misses him.",
+      "options": [
+        { "key": "A", "text": "has died" },
+        { "key": "B", "text": "died" },
+        { "key": "C", "text": "has been dead" },
+        { "key": "D", "text": "is dead" }
+      ],
+      "answer": "C",
+      "explanation": "die 是短暂动词，不能与 for three years 这样的时间段连用，要改用表示状态的 be dead，即 has been dead。A has died 正是典型的短暂动词误用；B died 不能接 for 表示持续时间；D is dead 是现在时，无法与 for three years 表达持续到现在的含义。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070104",
+      "chapterId": "c07",
+      "kpId": "k0701",
+      "type": "single",
+      "stem": "So far, we ______ over twenty letters from our readers.",
+      "options": [
+        { "key": "A", "text": "receive" },
+        { "key": "B", "text": "received" },
+        { "key": "C", "text": "have received" },
+        { "key": "D", "text": "are receiving" }
+      ],
+      "answer": "C",
+      "explanation": "So far 意为「到目前为止」，强调从过去到现在的情况，要用现在完成时 have received。A 一般现在时不能与 so far 搭配；B 一般过去时把动作限定在过去，与 so far 冲突；D 现在进行时表示此刻正在收到，不符合 over twenty letters 的累计含义。",
+      "difficulty": "medium",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070105",
+      "chapterId": "c07",
+      "kpId": "k0701",
+      "type": "single",
+      "stem": "I ______ from my pen pal since he moved to Canada.",
+      "options": [
+        { "key": "A", "text": "didn't hear" },
+        { "key": "B", "text": "don't hear" },
+        { "key": "C", "text": "haven't heard" },
+        { "key": "D", "text": "wasn't hearing" }
+      ],
+      "answer": "C",
+      "explanation": "since he moved to Canada 表示从过去某一时间点到现在，主句要用现在完成时，且是否定意义，所以填 haven't heard。A 一般过去时不能与 since 连用；B 一般现在时无法表达持续到现在的状态；D wasn't hearing 是过去进行时，hear 表示收到消息时不用进行时，也不能与 since 连用。",
+      "difficulty": "medium",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070106",
+      "chapterId": "c07",
+      "kpId": "k0701",
+      "type": "single",
+      "stem": "Great changes ______ in my hometown since 2015.",
+      "options": [
+        { "key": "A", "text": "have taken place" },
+        { "key": "B", "text": "have been taken place" },
+        { "key": "C", "text": "took place" },
+        { "key": "D", "text": "are taken place" }
+      ],
+      "answer": "A",
+      "explanation": "since 2015 要求主句用现在完成时，take place 是不及物动词短语，没有被动语态，所以用 have taken place。B 和 D 把 take place 当及物动词构成被动，属于典型错误；C 一般过去时不能与 since 连用。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070107",
+      "chapterId": "c07",
+      "kpId": "k0701",
+      "type": "single",
+      "stem": "Ever since he ______ to Guangzhou, he has made many friends.",
+      "options": [
+        { "key": "A", "text": "moves" },
+        { "key": "B", "text": "moved" },
+        { "key": "C", "text": "has moved" },
+        { "key": "D", "text": "had moved" }
+      ],
+      "answer": "B",
+      "explanation": "since 引导的时间状语从句表示起点，从句用一般过去时，主句用现在完成时 has made，因此填 moved。A 一般现在时与 since 的过去起点不符；C 从句不用现在完成时；D 过去完成时需要有过去的参照点，本句没有。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070201",
+      "chapterId": "c07",
+      "kpId": "k0702",
+      "type": "single",
+      "stem": "— When ______ you ______ your new bike? — Last Sunday.",
+      "options": [
+        { "key": "A", "text": "did; buy" },
+        { "key": "B", "text": "have; bought" },
+        { "key": "C", "text": "do; buy" },
+        { "key": "D", "text": "had; bought" }
+      ],
+      "answer": "A",
+      "explanation": "答语 Last Sunday 是明确的过去时间，问具体过去时间要用 When did + 主语 + 动词原形，因此选 did; buy。B 用现在完成时，不能与 when 问具体时间搭配；C 一般现在时与过去时间矛盾；D 过去完成时缺少过去的参照点，且 bought 不是原形。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q070202",
+      "chapterId": "c07",
+      "kpId": "k0702",
+      "type": "single",
+      "stem": "My uncle ______ to Shanghai last week and he is still there.",
+      "options": [
+        { "key": "A", "text": "has gone" },
+        { "key": "B", "text": "went" },
+        { "key": "C", "text": "goes" },
+        { "key": "D", "text": "had gone" }
+      ],
+      "answer": "B",
+      "explanation": "last week 是明确的过去时间，谓语要用一般过去时 went。A has gone 是现在完成时，不能与 last week 连用；C 一般现在时与过去时间矛盾；D 过去完成时需要另一个过去动作作参照，本句没有。",
+      "difficulty": "easy",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070203",
+      "chapterId": "c07",
+      "kpId": "k0702",
+      "type": "single",
+      "stem": "— Have you finished your report? — Yes, I ______ it an hour ago.",
+      "options": [
+        { "key": "A", "text": "have finished" },
+        { "key": "B", "text": "finished" },
+        { "key": "C", "text": "finish" },
+        { "key": "D", "text": "had finished" }
+      ],
+      "answer": "B",
+      "explanation": "an hour ago 是明确的过去时间点，必须用一般过去时 finished。A 现在完成时不能与 ago 连用，这是最常见的混用错误；C 一般现在时与过去时间矛盾；D 过去完成时需要过去的参照点，答语中没有。",
+      "difficulty": "medium",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q070204",
+      "chapterId": "c07",
+      "kpId": "k0702",
+      "type": "single",
+      "stem": "My grandmother ______ in 2018, and I still miss her.",
+      "options": [
+        { "key": "A", "text": "has died" },
+        { "key": "B", "text": "died" },
+        { "key": "C", "text": "dies" },
+        { "key": "D", "text": "had died" }
+      ],
+      "answer": "B",
+      "explanation": "in 2018 把动作定位在过去，要用一般过去时 died。A has died 是现在完成时，不能与 in 2018 这样的过去时间连用；C 一般现在时与过去时间矛盾；D 过去完成时需要过去的参照点，本句没有。",
+      "difficulty": "medium",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070205",
+      "chapterId": "c07",
+      "kpId": "k0702",
+      "type": "single",
+      "stem": "— ______ you ever been to the Summer Palace? — Yes, I went there last summer.",
+      "options": [
+        { "key": "A", "text": "Did" },
+        { "key": "B", "text": "Have" },
+        { "key": "C", "text": "Do" },
+        { "key": "D", "text": "Are" }
+      ],
+      "answer": "B",
+      "explanation": "ever 与 been 搭配，问的是到现在为止的经历，用现在完成时的 Have you ever been 结构。A Did 后面要接动词原形 go，不能接 been；C Do 与 been 不能搭配；D Are 不能与 been 构成完成时，也不符合问经历的句式。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q070206",
+      "chapterId": "c07",
+      "kpId": "k0702",
+      "type": "single",
+      "stem": "— I'm afraid I ______ my key in the office. — When ______ it?",
+      "options": [
+        { "key": "A", "text": "have left; did you lose" },
+        { "key": "B", "text": "left; have you lost" },
+        { "key": "C", "text": "have left; have you lost" },
+        { "key": "D", "text": "was leaving; did you lose" }
+      ],
+      "answer": "A",
+      "explanation": "第一空强调钥匙现在还在办公室，结果影响现在，用现在完成时 have left；第二空问具体的过去时间，用 When did you lose it?。B 和 C 第二空用 have you lost，与 when 问具体时间矛盾；D 第一空用过去进行时，不能表示钥匙已经落在办公室的状态。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q070207",
+      "chapterId": "c07",
+      "kpId": "k0702",
+      "type": "single",
+      "stem": "— How long ______ in Guangzhou? — Since I was born.",
+      "options": [
+        { "key": "A", "text": "do you live" },
+        { "key": "B", "text": "did you live" },
+        { "key": "C", "text": "have you lived" },
+        { "key": "D", "text": "are you living" }
+      ],
+      "answer": "C",
+      "explanation": "答语 Since I was born 表示从出生持续到现在，问持续多久要用现在完成时的 How long have you lived 结构。A 一般现在时不能与 how long 表示持续；B 一般过去时把居住限定在过去，与 since 冲突；D 现在进行时表示暂时居住，不能说明持续的时间。",
+      "difficulty": "hard",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q070301",
+      "chapterId": "c07",
+      "kpId": "k0703",
+      "type": "single",
+      "stem": "When we got to the airport, the plane ______ already taken off.",
+      "options": [
+        { "key": "A", "text": "has" },
+        { "key": "B", "text": "had" },
+        { "key": "C", "text": "was" },
+        { "key": "D", "text": "is" }
+      ],
+      "answer": "B",
+      "explanation": "飞机起飞发生在我们到达机场之前，是「过去的过去」，要用过去完成时 had taken off，因此填 had。A has 是现在完成时，缺少现在参照；C was 不能与 taken off 构成过去完成时；D is 与过去语境冲突。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070302",
+      "chapterId": "c07",
+      "kpId": "k0703",
+      "type": "single",
+      "stem": "She told me that she ______ the novel before she saw the film.",
+      "options": [
+        { "key": "A", "text": "reads" },
+        { "key": "B", "text": "has read" },
+        { "key": "C", "text": "had read" },
+        { "key": "D", "text": "is reading" }
+      ],
+      "answer": "C",
+      "explanation": "主句 told 是过去时，读书发生在 saw the film 之前，要用过去完成时 had read。A 一般现在时与过去语境矛盾；B 现在完成时不能与 before she saw 这样的过去时间搭配；D 现在进行时与 before 表示的先后关系冲突。",
+      "difficulty": "easy",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070303",
+      "chapterId": "c07",
+      "kpId": "k0703",
+      "type": "single",
+      "stem": "It was the first time that the little boy ______ a plane.",
+      "options": [
+        { "key": "A", "text": "saw" },
+        { "key": "B", "text": "has seen" },
+        { "key": "C", "text": "had seen" },
+        { "key": "D", "text": "sees" }
+      ],
+      "answer": "C",
+      "explanation": "It was the first time that 从句中，主句是过去时 was，从句要用过去完成时 had seen。A 一般过去时只是平铺直叙，不能表达「在那之前第一次」；B 现在完成时与 was 的过去视角不一致；D 一般现在时与过去时态冲突。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070304",
+      "chapterId": "c07",
+      "kpId": "k0703",
+      "type": "single",
+      "stem": "When I woke up this morning, it ______ for three hours.",
+      "options": [
+        { "key": "A", "text": "rained" },
+        { "key": "B", "text": "has been raining" },
+        { "key": "C", "text": "had been raining" },
+        { "key": "D", "text": "rains" }
+      ],
+      "answer": "C",
+      "explanation": "醒来是过去的时间点，雨在此前已持续三小时，表示过去某点之前一直持续要用过去完成进行时 had been raining。A 一般过去时不能表示持续到醒来那一刻；B 现在完成进行时以现在为参照；D 一般现在时与过去语境矛盾。",
+      "difficulty": "medium",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070305",
+      "chapterId": "c07",
+      "kpId": "k0703",
+      "type": "single",
+      "stem": "Hardly ______ home when it began to rain.",
+      "options": [
+        { "key": "A", "text": "he had got" },
+        { "key": "B", "text": "had he got" },
+        { "key": "C", "text": "he has got" },
+        { "key": "D", "text": "has he got" }
+      ],
+      "answer": "B",
+      "explanation": "hardly 与 when 搭配的句型表示「一……就……」，主句用过去完成时，且 hardly 置于句首要部分倒装，把 had 提到主语前，所以选 had he got。A 和 C 没有倒装；D 用现在完成时，与从句 began 的过去时不一致。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q070306",
+      "chapterId": "c07",
+      "kpId": "k0703",
+      "type": "single",
+      "stem": "The workers ______ for six hours when the manager finally let them rest.",
+      "options": [
+        { "key": "A", "text": "worked" },
+        { "key": "B", "text": "have worked" },
+        { "key": "C", "text": "had been working" },
+        { "key": "D", "text": "were working" }
+      ],
+      "answer": "C",
+      "explanation": "when 从句用一般过去时，工人在此之前已连续工作六小时，强调持续要用过去完成进行时 had been working。A 一般过去时不能表示持续到过去某点；B 现在完成时以现在为参照；D 过去进行时只能说明当时正在工作，无法与 for six hours 搭配。",
+      "difficulty": "hard",
+      "errorTypes": ["tense"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q070307",
+      "chapterId": "c07",
+      "kpId": "k0703",
+      "type": "single",
+      "stem": "No sooner ______ the station than the train left.",
+      "options": [
+        { "key": "A", "text": "I had reached" },
+        { "key": "B", "text": "had I reached" },
+        { "key": "C", "text": "I have reached" },
+        { "key": "D", "text": "have I reached" }
+      ],
+      "answer": "B",
+      "explanation": "no sooner 与 than 搭配表示「一……就……」，主句用过去完成时，且 no sooner 置于句首要部分倒装，因此选 had I reached。A 和 C 没有倒装；D 现在完成时与 than 从句的 left 时态不一致。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

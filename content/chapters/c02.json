@@ -1,0 +1,371 @@
+{
+  "chapter": {
+    "id": "c02",
+    "title": "五大基本句型",
+    "subtitle": "用五种句型判断句子是否成立",
+    "summary": "五大基本句型由谓语动词决定，是判断句子是否成立的骨架。本章讲清不及物动词、系动词和及物动词的三分法，再区分双宾语和宾语补足语。学会先找谓语、再看它后面接什么，就能快速判断句子缺什么、错在哪里，为改错题和单选题打基础。",
+    "examNote": "本章在单选题中常以「动词后面接什么」的形式出现，如 raise 与 rise、make sb do 与 make sb to do；也会让考生判断某一部分是双宾语还是宾补。",
+    "knowledgePoints": [
+      {
+        "id": "k0201",
+        "title": "主谓、主系表、主谓宾",
+        "oneLiner": "谓语动词决定句型：不及物、系动词还是及物。",
+        "content": {
+          "core": [
+            "五大句型由谓语动词决定：不及物动词构成主谓，系动词构成主系表，及物动词接一个宾语构成主谓宾。",
+            "不及物动词后面不能直接接宾语，常见的有 happen、arrive、rise、sleep、come、go、listen；要接对象时须先加介词。",
+            "系动词后面接表语，说明主语是什么或怎么样，常见的有 be、become、get、grow、turn、look、sound、feel、taste、smell、seem、stay、remain、keep。",
+            "be 动词后面的成分是表语而不是宾语，所以 She is a nurse 中 a nurse 不是宾语。",
+            "及物动词后面必须跟宾语，句子才完整，如 He opened the window 中的 the window。"
+          ],
+          "structure": [
+            { "pattern": "主语 + 不及物动词（+ 状语）", "note": "The baby slept peacefully. 状语不是宾语，去掉后句子仍然成立。" },
+            { "pattern": "主语 + 系动词 + 表语", "note": "表语可以是名词、形容词、分词或介词短语，说明主语的身份或状态。" },
+            { "pattern": "主语 + 及物动词 + 宾语", "note": "宾语是动作的承受者，可以是名词、代词、不定式或从句。" }
+          ],
+          "usage": [
+            "描述动作本身、不涉及对象时用主谓句型，常带时间或地点状语。",
+            "说明身份、性质、感觉或变化时用主系表，如 She became a doctor。",
+            "说明「谁对什么做了什么」时用主谓宾，宾语不能缺。"
+          ],
+          "changes": [
+            "be 动词随主语变化：I am、he/she/it is、we/you/they are，过去式为 was 和 were。",
+            "表示「变得」的系动词后常接形容词：get cold、turn green、grow tall。",
+            "及物动词可以变被动，不及物动词没有被动形式，happen 不能写成 be happened。"
+          ],
+          "pitfalls": [
+            "把不及物动词当及物动词：listen him 错，应为 listen to him；arrive the station 错，应为 arrive at the station。",
+            "系动词后用副词代替形容词：The soup tastes nicely 错，应为 tastes nice。",
+            "把 be 动词后的表语说成宾语：She is a teacher 中 a teacher 是表语，不是宾语。",
+            "给不及物动词硬加被动：The accident was happened 错，happen 没有被动语态。"
+          ],
+          "examples": [
+            { "en": "My grandfather walks along the river every morning after breakfast.", "cn": "我爷爷每天早饭后沿着河边散步。", "note": "walk 是不及物动词，along the river 是状语。" },
+            { "en": "My sister has become a nurse in a city hospital.", "cn": "我姐姐已经成为一名城市医院的护士。", "note": "become 是系动词，a nurse 是表语。" },
+            { "en": "The little boy broke the window with a stone.", "cn": "小男孩用石头打破了窗户。", "note": "break 是及物动词，the window 是宾语。" },
+            { "en": "The weather is getting colder these days.", "cn": "这些天天气越来越冷了。", "note": "get 是系动词，colder 是表语。" }
+          ],
+          "contrast": [
+            { "a": "主谓", "b": "主谓宾", "diff": "主谓句型用不及物动词，后面没有宾语；主谓宾用及物动词，后面必须有宾语。" },
+            { "a": "表语", "b": "宾语", "diff": "表语在系动词后说明主语的身份或状态，宾语在及物动词后表示动作的对象。" }
+          ]
+        }
+      },
+      {
+        "id": "k0202",
+        "title": "主谓双宾、主谓宾补与句型识别",
+        "oneLiner": "看第二个名词能否加 be 变成从句，就能分清双宾和宾补。",
+        "content": {
+          "core": [
+            "双宾语结构是「动词 + 人 + 物」，前面的间接宾语指人，后面的直接宾语指物，常见动词有 give、send、show、tell、teach、buy、lend、pass、bring。",
+            "宾补结构是「动词 + 宾语 + 补语」，补语说明宾语的状态、身份或动作，如 make him happy、keep the room clean。",
+            "区分方法：双宾语的两个成分都是名词性成分，中间不能加 be；宾补的补语可以加 be 还原成从句，如 make him happy 可以还原为 he is happy。",
+            "make、let、have、see、hear、watch 后面的不定式作宾补时不带 to；help 后面的 to 可以不带也可以保留。",
+            "句型识别的步骤是：先找谓语动词，再看动词后面有没有宾语，最后看宾语后面还有没有补充说明的成分。"
+          ],
+          "structure": [
+            { "pattern": "主语 + 动词 + 间接宾语（人）+ 直接宾语（物）", "note": "give sb sth、show sb sth、tell sb sth，两个宾语缺一不可。" },
+            { "pattern": "主语 + 动词 + 直接宾语（物）+ to / for + 间接宾语（人）", "note": "give sth to sb、buy sth for sb，间接宾语变成介词短语后位置后移。" },
+            { "pattern": "主语 + 动词 + 宾语 + 宾补（名词 / 形容词 / 分词 / 不定式）", "note": "补语说明宾语的状态或动作，去掉后句子意思不完整。" },
+            { "pattern": "主语 + 使役 / 感官动词 + 宾语 + do", "note": "make him laugh、see her cross the street，主动语态中不带 to。" }
+          ],
+          "usage": [
+            "表示给予、传递、告知时用双宾语，如 give、send、tell。",
+            "表示「使某人或某物处于某种状态」时用宾补，如 keep、make、find。",
+            "被动语态中，使役和感官动词后的 to 要还原：He was made to work."
+          ],
+          "changes": [
+            "双宾语可以转换为介词短语：give sb sth 等于 give sth to sb；buy sb sth 等于 buy sth for sb。",
+            "主动语态中 make sb do 不带 to，变被动后要加回 to：sb was made to do。",
+            "直接宾语是代词时，一般用 give it to him，而不用 give him it。"
+          ],
+          "pitfalls": [
+            "在使役动词后加 to：make him to go 错，应为 make him go。",
+            "被动语态中漏掉 to：He was made work 错，应为 He was made to work。",
+            "把双宾语误判为宾补：give him a book 中 a book 是直接宾语，不是宾补。",
+            "把宾补误判为双宾语：keep the room clean 中 clean 是宾补，不是双宾语的一部分。"
+          ],
+          "examples": [
+            { "en": "My uncle gave me a new dictionary on my birthday.", "cn": "我叔叔在我生日时送了我一本新词典。", "note": "me 是间接宾语，a new dictionary 是直接宾语。" },
+            { "en": "The teacher showed us how to use the machine.", "cn": "老师向我们演示了如何使用这台机器。", "note": "how to use the machine 作直接宾语。" },
+            { "en": "The good news made everyone happy.", "cn": "这个好消息让每个人都很高兴。", "note": "happy 是宾语补足语。" },
+            { "en": "Please let the boy go home now.", "cn": "请让这个男孩现在回家。", "note": "go 是不带 to 的不定式作宾补。" },
+            { "en": "The workers were made to work twelve hours a day.", "cn": "工人们被迫每天工作十二个小时。", "note": "被动语态中要把 to 还原。" }
+          ],
+          "contrast": [
+            { "a": "双宾语", "b": "宾语补足语", "diff": "双宾语的两个成分都是名词性成分，分别指人和物；宾补说明宾语的状态，能加 be 还原成从句。" },
+            { "a": "make sb do", "b": "make sb happy", "diff": "前者是不带 to 的不定式作宾补，后者是形容词作宾补，两者都表示「使某人怎样」。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q020101",
+      "chapterId": "c02",
+      "kpId": "k0201",
+      "type": "single",
+      "stem": "The sun ______ in the east and sets in the west.",
+      "options": [
+        { "key": "A", "text": "raises" },
+        { "key": "B", "text": "is risen" },
+        { "key": "C", "text": "rises" },
+        { "key": "D", "text": "is raised" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。rise 是不及物动词，表示「升起」，没有被动语态，主语 the sun 自己升起，一般现在时用 rises。A 项 raise 是及物动词，后面必须接宾语，如 raise your hand；B、D 两项把不及物动词和及物动词写成被动，都不成立。",
+      "difficulty": "easy",
+      "errorTypes": ["verb_form", "be_verb"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020102",
+      "chapterId": "c02",
+      "kpId": "k0201",
+      "type": "single",
+      "stem": "The soup ______ a little salty, so please add some water.",
+      "options": [
+        { "key": "A", "text": "is tasted" },
+        { "key": "B", "text": "tastily" },
+        { "key": "C", "text": "taste" },
+        { "key": "D", "text": "tastes" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。taste 在这里是系动词，后面接形容词 salty 作表语，主语 The soup 是单数，所以用 tastes。A 项 is tasted 是被动形式，系动词表状态时没有被动；B 项 tastily 是副词，不能作表语；C 项 taste 与单数主语不一致。",
+      "difficulty": "easy",
+      "errorTypes": ["be_verb", "part_of_speech"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020103",
+      "chapterId": "c02",
+      "kpId": "k0201",
+      "type": "single",
+      "stem": "The boy ______ his hand to answer the teacher's question.",
+      "options": [
+        { "key": "A", "text": "rose" },
+        { "key": "B", "text": "raised" },
+        { "key": "C", "text": "was raised" },
+        { "key": "D", "text": "has risen" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。raise 是及物动词，后面接宾语 his hand，表示「举起手」。A 项 rise 是不及物动词，不能带宾语；C 项 was raised 后面不能再接 his hand；D 项 risen 同样不能带宾语，时态也与语境不符。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020104",
+      "chapterId": "c02",
+      "kpId": "k0201",
+      "type": "single",
+      "stem": "The fire ______ on the top floor of the building last night.",
+      "options": [
+        { "key": "A", "text": "broke out" },
+        { "key": "B", "text": "was broken out" },
+        { "key": "C", "text": "has broken out" },
+        { "key": "D", "text": "breaks out" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。break out 是不及物动词短语，表示「突然发生」，没有被动语态，last night 要求用一般过去时。B 项 was broken out 把不及物短语写成被动；C 项 has broken out 是现在完成时，不能与 last night 连用；D 项 breaks out 是一般现在时，与过去时间矛盾。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020105",
+      "chapterId": "c02",
+      "kpId": "k0201",
+      "type": "single",
+      "stem": "The old man ______ very tired after the long walk.",
+      "options": [
+        { "key": "A", "text": "looked at" },
+        { "key": "B", "text": "looked after" },
+        { "key": "C", "text": "looked" },
+        { "key": "D", "text": "looked for" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。look 在这里是系动词，后面的 very tired 是表语，说明老人的状态。A 项 look at 表示「看」，后面要接看的东西；B 项 look after 表示「照顾」；D 项 look for 表示「寻找」，都需要宾语，不能直接接形容词。",
+      "difficulty": "medium",
+      "errorTypes": ["be_verb", "vocabulary"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020106",
+      "chapterId": "c02",
+      "kpId": "k0201",
+      "type": "single",
+      "stem": "The sentence 'The weather turned cold last night' belongs to the pattern ______.",
+      "options": [
+        { "key": "A", "text": "S + V" },
+        { "key": "B", "text": "S + V + O" },
+        { "key": "C", "text": "S + V + O + C" },
+        { "key": "D", "text": "S + V + P" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。turn 在这里是系动词，表示「变得」，cold 说明主语 the weather 的状态，是表语，所以属于主系表结构。A 项主谓结构后面没有表语；B 项主谓宾需要及物动词和宾语；C 项主谓宾补在宾语后还要有补语，本句没有宾语。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q020107",
+      "chapterId": "c02",
+      "kpId": "k0201",
+      "type": "single",
+      "stem": "The train ______ the station at seven o'clock this morning.",
+      "options": [
+        { "key": "A", "text": "arrived to" },
+        { "key": "B", "text": "arrived at" },
+        { "key": "C", "text": "reached at" },
+        { "key": "D", "text": "was arrived" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。arrive 是不及物动词，到达小地点用 arrive at，到达大地点用 arrive in。A 项 arrived to 搭配错误；C 项 reach 是及物动词，后面直接接宾语，不加 at；D 项 arrive 没有被动语态。",
+      "difficulty": "hard",
+      "errorTypes": ["verb_form", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020201",
+      "chapterId": "c02",
+      "kpId": "k0202",
+      "type": "single",
+      "stem": "Could you ______ me your dictionary for a few minutes?",
+      "options": [
+        { "key": "A", "text": "borrow" },
+        { "key": "B", "text": "keep" },
+        { "key": "C", "text": "take" },
+        { "key": "D", "text": "lend" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。lend 表示「借出」，可以接双宾语 lend sb sth，即借给我你的词典。A 项 borrow 表示「借入」，常用 borrow sth from sb，不能接双宾语；B 项 keep 表示「保留」；C 项 take 表示「拿走」，都不合句意。",
+      "difficulty": "easy",
+      "errorTypes": ["vocabulary", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020202",
+      "chapterId": "c02",
+      "kpId": "k0202",
+      "type": "single",
+      "stem": "The good news made the children ______.",
+      "options": [
+        { "key": "A", "text": "happy" },
+        { "key": "B", "text": "happily" },
+        { "key": "C", "text": "happiness" },
+        { "key": "D", "text": "to happy" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。make 后面接宾语 the children，再接形容词 happy 作宾语补足语，说明孩子的状态。B 项 happily 是副词，不能作宾补说明宾语的性质；C 项 happiness 是名词，与 the children 的状态不搭配；D 项 to happy 结构错误。",
+      "difficulty": "easy",
+      "errorTypes": ["part_of_speech", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020203",
+      "chapterId": "c02",
+      "kpId": "k0202",
+      "type": "single",
+      "stem": "The teacher made the students ______ the text aloud in class.",
+      "options": [
+        { "key": "A", "text": "to read" },
+        { "key": "B", "text": "read" },
+        { "key": "C", "text": "reading" },
+        { "key": "D", "text": "reads" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。make 是使役动词，后面接「宾语 + 不带 to 的动词原形」作宾补，所以用 read。A 项 to read 多了 to，使役动词主动语态中不带 to；C 项 reading 表示正在进行；D 项 reads 是谓语形式，不能作宾补。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020204",
+      "chapterId": "c02",
+      "kpId": "k0202",
+      "type": "single",
+      "stem": "The workers were made ______ twelve hours a day in that factory.",
+      "options": [
+        { "key": "A", "text": "work" },
+        { "key": "B", "text": "working" },
+        { "key": "C", "text": "to work" },
+        { "key": "D", "text": "worked" }
+      ],
+      "answer": "C",
+      "explanation": "正确答案是 C。make 变被动后，原来不带 to 的不定式要还原成带 to 的不定式，所以是 be made to work。A 项 work 少了 to，是主动语态的形式；B 项 working 不能作主语补足语；D 项 worked 是过去分词，与句意不符。",
+      "difficulty": "medium",
+      "errorTypes": ["verb_form", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020205",
+      "chapterId": "c02",
+      "kpId": "k0202",
+      "type": "single",
+      "stem": "My sister bought a new dictionary ______ me on my birthday.",
+      "options": [
+        { "key": "A", "text": "to" },
+        { "key": "B", "text": "for" },
+        { "key": "C", "text": "at" },
+        { "key": "D", "text": "by" }
+      ],
+      "answer": "B",
+      "explanation": "正确答案是 B。buy 的双宾语结构改成介词短语时用 buy sth for sb，表示「为某人买」。A 项 to 用于 give、send 这类表示传递的动词，buy 不用 to；C 项 at 和 D 项 by 都不能引出受益者。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q020206",
+      "chapterId": "c02",
+      "kpId": "k0202",
+      "type": "single",
+      "stem": "In 'They kept the classroom clean all day', the word 'clean' serves as the ______.",
+      "options": [
+        { "key": "A", "text": "object complement" },
+        { "key": "B", "text": "object" },
+        { "key": "C", "text": "attribute" },
+        { "key": "D", "text": "adverbial" }
+      ],
+      "answer": "A",
+      "explanation": "正确答案是 A。clean 补充说明宾语 the classroom 的状态，可以还原成 The classroom is clean，所以是宾语补足语。B 项宾语是 the classroom；C 项定语修饰名词；D 项状语修饰动词，不能说明宾语的状态。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q020207",
+      "chapterId": "c02",
+      "kpId": "k0202",
+      "type": "single",
+      "stem": "In 'My uncle sent me a birthday present', the word 'me' is the ______.",
+      "options": [
+        { "key": "A", "text": "direct object" },
+        { "key": "B", "text": "object complement" },
+        { "key": "C", "text": "attribute" },
+        { "key": "D", "text": "indirect object" }
+      ],
+      "answer": "D",
+      "explanation": "正确答案是 D。send 可以接双宾语，me 指人，是间接宾语；a birthday present 指物，是直接宾语。A 项直接宾语是物不是人；B 项宾补说明宾语的状态，me 之后没有补充说明的成分；C 项定语修饰名词，me 不修饰其他词。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    }
+  ]
+}

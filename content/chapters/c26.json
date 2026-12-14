@@ -1,0 +1,173 @@
+{
+  "chapter": {
+    "id": "c26",
+    "title": "翻译基础",
+    "subtitle": "先切主干再调整语序的译法",
+    "summary": "翻译题先切分句子，找出「谁做什么」，再把修饰成分按英文习惯重新排列。本章讲清中英主干对应、长定语用从句或分词处理、被动语态转换、增词与减词，并给出常考句型与中英互译判断题的训练方法。",
+    "examNote": "广东专升本英语翻译多为句子翻译，评分看主干是否完整、时态是否正确、固定搭配是否准确，逐字对译往往拿不到分。",
+    "knowledgePoints": [
+      {
+        "id": "k2601",
+        "title": "翻译基本技巧与常见结构",
+        "oneLiner": "切主干、定句型、调语序的翻译三步",
+        "content": {
+          "core": [
+            "先找中文句子的主干：谁 + 做什么 + 对谁，再把时间、地点、原因等修饰成分放到英文的合适位置。",
+            "中文短句多，英文常用从句和分词连接，翻译时可用定语从句、分词短语把两句合成一句。",
+            "中文的无主句或泛指主语，英文要补上主语，常用 we、you、people、it 作形式主语。",
+            "中文被动少、英文被动多，强调受事者或不知道动作执行者时用 be + 过去分词。",
+            "增词与减词：中文的量词、范畴词在英文中可以省去，英文需要的冠词、代词、连词要补上。"
+          ],
+          "structure": [
+            { "pattern": "主语 + 谓语 + 宾语 + 状语", "note": "中文状语常在动词前，英文状语可放句末，先搭主干再放状语。" },
+            { "pattern": "It is + 形容词 + for sb + to do sth", "note": "中文「做某事对某人来说很……」可套这个结构。" },
+            { "pattern": "名词 + who / which / that + 从句", "note": "中文的「……的」定语较长时，用定语从句放在名词后面。" },
+            { "pattern": "主语 + be + 过去分词 + by + 执行者", "note": "中文的「被……」句译成英文时改用被动语态。" }
+          ],
+          "usage": [
+            "翻译题先写主干，再补修饰，最后检查时态和单复数。",
+            "数字、时间、地点按英文习惯调整顺序，时间通常放在句末。",
+            "拿不准的词用同义的简单词替换，保证句子完整比用难词更重要。"
+          ],
+          "changes": [
+            "中文的动词没有时态变化，译成英文时要根据语境补出时态。",
+            "中文量词「一条」「一件」在英文中通常不译，改用 a 或直接删去。",
+            "中文的「的」字结构译成英文时，短定语用形容词，长定语用定语从句。"
+          ],
+          "pitfalls": [
+            "逐字对译，写出 I very like it 这样的句子。正确做法是按英文句型写成 I like it very much。",
+            "中文无主句照搬，写成 Is very important to learn English。正确做法是补上形式主语，写成 It is very important to learn English。",
+            "把「他昨天来了」译成 He has come yesterday。正确做法是 yesterday 配一般过去时，写成 He came yesterday。",
+            "定语太长仍放在名词前面。正确做法是把长定语改成定语从句放在名词后面。"
+          ],
+          "examples": [
+            { "en": "It is important for students to manage their time well.", "cn": "对学生来说，管理好时间很重要。", "note": "It is + 形容词 + for sb + to do 结构。" },
+            { "en": "The girl who sits next to me comes from Shantou.", "cn": "坐在我旁边的那个女孩来自汕头。", "note": "长定语译成定语从句，放在名词后面。" },
+            { "en": "The old bridge was rebuilt last year.", "cn": "那座老桥去年被重建了。", "note": "中文的被动意思用英文被动语态表达。" }
+          ],
+          "contrast": [
+            { "a": "He came yesterday（一般过去时）", "b": "He has come（现在完成时）", "diff": "有明确的过去时间状语 yesterday 时只能用一般过去时。" },
+            { "a": "I like it very much", "b": "I very like it", "diff": "程度副词 very much 放句末，不能直接放在动词前面修饰动词。" },
+            { "a": "长定语前置", "b": "定语从句后置", "diff": "中文习惯把定语放名词前，英文超过两个词的定语要放到名词后。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q260101",
+      "chapterId": "c26",
+      "kpId": "k2601",
+      "type": "single",
+      "stem": "下面哪一句是「他每天早上六点起床」最恰当的英文翻译？",
+      "options": [
+        { "key": "A", "text": "He get up at six every morning." },
+        { "key": "B", "text": "He gets up at six every morning." },
+        { "key": "C", "text": "He is getting up at six every morning." },
+        { "key": "D", "text": "He gets up at six in every morning." }
+      ],
+      "answer": "B",
+      "explanation": "主语 he 是第三人称单数，一般现在时的谓语要用 gets up；every morning 表示经常性习惯，用一般现在时最合适。A 项动词没有加 s；C 项进行时表示此刻正在，与习惯不符；D 项在 every morning 前面多加了 in。",
+      "difficulty": "easy",
+      "errorTypes": ["agreement", "tense"],
+      "source": "自编·考试专项",
+      "pattern": "translation_cn2en"
+    },
+    {
+      "id": "q260102",
+      "chapterId": "c26",
+      "kpId": "k2601",
+      "type": "single",
+      "stem": "下面哪一句是英文句子 The meeting was put off until next Monday 最准确的中文翻译？",
+      "options": [
+        { "key": "A", "text": "会议被推迟到了下周一。" },
+        { "key": "B", "text": "会议提前到了下周一。" },
+        { "key": "C", "text": "会议在下周一被取消了。" },
+        { "key": "D", "text": "会议一直开到下周一。" }
+      ],
+      "answer": "A",
+      "explanation": "put off 的意思是「推迟」，until next Monday 表示推迟到的时间，所以译成「被推迟到了下周一」。B 项把推迟误译成提前；C 项取消与 put off 意思不同；D 项把 until 理解成持续到，偏离了原意。",
+      "difficulty": "easy",
+      "errorTypes": ["vocabulary", "rule_confusion"],
+      "source": "自编·考试专项",
+      "pattern": "translation_en2cn"
+    },
+    {
+      "id": "q260103",
+      "chapterId": "c26",
+      "kpId": "k2601",
+      "type": "single",
+      "stem": "下面哪一句是「那条被污染的河流现在已经被清理干净了」最恰当的英文翻译？",
+      "options": [
+        { "key": "A", "text": "The river which polluted has now cleaned up." },
+        { "key": "B", "text": "The river which was polluted has now been cleaned up." },
+        { "key": "C", "text": "The river where was polluted has now been cleaned up." },
+        { "key": "D", "text": "The polluted river has now been cleaning up." }
+      ],
+      "answer": "B",
+      "explanation": "河流是「被污染」的受事者，定语从句用 which was polluted；主句说现在已被清理，用现在完成时的被动 has been cleaned up。A 项两处都用主动，意思变成河流去污染；C 项 where 不能作从句主语；D 项进行时被动表示正在被清理，与「已经」不符。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·考试专项",
+      "pattern": "translation_cn2en"
+    },
+    {
+      "id": "q260104",
+      "chapterId": "c26",
+      "kpId": "k2601",
+      "type": "single",
+      "stem": "下面哪一句是英文句子 Having finished his homework, Tom went out to play football 最准确的中文翻译？",
+      "options": [
+        { "key": "A", "text": "汤姆一边做作业一边出去踢足球。" },
+        { "key": "B", "text": "为了完成作业，汤姆出去踢了足球。" },
+        { "key": "C", "text": "完成作业后，汤姆出去踢足球了。" },
+        { "key": "D", "text": "汤姆踢完足球后完成了作业。" }
+      ],
+      "answer": "C",
+      "explanation": "Having finished 是完成式分词作状语，表示这个动作发生在主句动作之前，所以是「完成作业后」再出去踢球。A 项把先后关系译成同时发生；B 项把分词误译成目的；D 项把两个动作的先后顺序颠倒了。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion", "vocabulary"],
+      "source": "自编·考试专项",
+      "pattern": "translation_en2cn"
+    },
+    {
+      "id": "q260105",
+      "chapterId": "c26",
+      "kpId": "k2601",
+      "type": "single",
+      "stem": "下面哪一句是「除非你每天练习说英语，否则你很难在面试中说得流利」最恰当的英文翻译？",
+      "options": [
+        { "key": "A", "text": "Unless you practise speaking English every day, you will find it hard to speak fluently in the interview." },
+        { "key": "B", "text": "Unless you practise to speak English every day, you will find hard to speak fluently in the interview." },
+        { "key": "C", "text": "If you don't practise speaking English every day, you will find it hardly to speak fluently in the interview." },
+        { "key": "D", "text": "Unless you will practise speaking English every day, you will find it hard to speak fluently in the interview." }
+      ],
+      "answer": "A",
+      "explanation": "unless 表示「除非」，从句用一般现在时表示将来；practise 后接动名词 speaking；find it hard to do 是固定结构，it 作形式宾语。B 项 practise 后误用不定式，而且 find 后漏了 it；C 项 hardly 是「几乎不」；D 项 unless 从句不能用 will。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "verb_form"],
+      "source": "自编·考试专项",
+      "pattern": "translation_cn2en"
+    },
+    {
+      "id": "q260106",
+      "chapterId": "c26",
+      "kpId": "k2601",
+      "type": "single",
+      "stem": "下面哪一句是英文句子 Not all the students who took part in the competition were satisfied with the result 最准确的中文翻译？",
+      "options": [
+        { "key": "A", "text": "所有参加比赛的学生都不满意结果。" },
+        { "key": "B", "text": "并非所有参加比赛的学生都对结果满意。" },
+        { "key": "C", "text": "参加比赛的学生没有一个对结果满意。" },
+        { "key": "D", "text": "参加比赛的学生全都对结果感到满意。" }
+      ],
+      "answer": "B",
+      "explanation": "Not all 是部分否定，意思是「并非全部都」，不能译成「全都不」。B 项准确传达了部分否定。A 项和 C 项都是全部否定，把部分否定译成了完全否定；D 项漏掉了 not，变成全部肯定。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "vocabulary"],
+      "source": "自编·考试专项",
+      "pattern": "translation_en2cn"
+    }
+  ]
+}

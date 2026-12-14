@@ -1,0 +1,376 @@
+{
+  "chapter": {
+    "id": "c12",
+    "title": "主谓一致",
+    "subtitle": "三个原则决定谓语用单数还是复数",
+    "summary": "主谓一致是语法填空和改错题的高频失分点。本章按三个原则整理：语法一致看主语形式，意义一致看主语指整体还是个体，就近原则看离谓语最近的名词。the number of、each of、分数、there be 等考法逐条练到。",
+    "examNote": "the number of 与 a number of、each of 加复数名词、neither ... nor 的就近原则是三大命题点，选项中通常同时给出单数和复数两种谓语形式。",
+    "knowledgePoints": [
+      {
+        "id": "k1201",
+        "title": "语法一致：单复数主语与谓语形式",
+        "oneLiner": "先确定主语是单数还是复数，再决定谓语的形式。",
+        "content": {
+          "core": [
+            "语法一致的第一条规则是主语和谓语在数上保持一致：主语是第三人称单数，一般现在时的谓语动词就加 -s 或 -es。",
+            "不定式、动名词或从句作主语时，谓语一律用单数：Reading aloud helps a lot。",
+            "each、every、everyone、everybody、someone、nobody 等词作主语，或者 each of、every one of 加复数名词作主语时，谓语用单数。",
+            "the number of 加复数名词表示「……的数量」，中心词是 number，谓语用单数；a number of 加复数名词表示「许多」，谓语用复数。",
+            "主语后面带 together with、along with、as well as、with、besides 等短语时，这些短语只是插入成分，谓语仍与最前面的主语一致。",
+            "and 连接两个不同的主语时谓语用复数，但 every ... and every ...、each ... and each ... 这类结构仍按单数处理。"
+          ],
+          "structure": [
+            { "pattern": "The number of + 复数名词 + 单数谓语", "note": "中心词是 number，所以谓语用单数。" },
+            { "pattern": "A number of + 复数名词 + 复数谓语", "note": "a number of 相当于 many，谓语用复数。" },
+            { "pattern": "主语 + together with / as well as + 其他名词 + 谓语（看主语）", "note": "插入短语不改变谓语的数。" },
+            { "pattern": "Doing / To do / What 从句 + 单数谓语", "note": "非谓语或从句作主语时按单数处理。" }
+          ],
+          "usage": [
+            "判断谓语形式时先找到真正的主语，把介词短语、插入语和定语从句划掉再看。",
+            "主语是数量表达时，先确认中心词是 number 还是被数的名词。",
+            "主语后面跟了复数名词时，不要被最近的复数形式带偏。"
+          ],
+          "changes": [
+            "一般现在时第三人称单数：动词加 -s 或 -es，have 变成 has，be 动词用 is。",
+            "be 动词随主语的人称和数变化：am、is、are、was、were。"
+          ],
+          "pitfalls": [
+            "错：The number of students are increasing. 对：The number of students is increasing. —— 中心词是 number，谓语用单数。",
+            "错：A number of students is absent. 对：A number of students are absent. —— a number of 相当于 many，谓语用复数。",
+            "错：Each of the boys have a book. 对：Each of the boys has a book. —— each of 加复数名词作主语，谓语用单数。",
+            "错：The teacher, together with his students, are visiting the museum. 对：The teacher, together with his students, is visiting the museum. —— together with 短语不影响谓语的数。",
+            "错：Reading books every day help him a lot. 对：Reading books every day helps him a lot. —— 动名词短语作主语，谓语用单数。"
+          ],
+          "examples": [
+            { "en": "The number of cars in this city is growing fast.", "cn": "这座城市的汽车数量增长很快。", "note": "the number of 作主语，谓语用单数。" },
+            { "en": "A number of students have joined the English club.", "cn": "许多学生加入了英语俱乐部。", "note": "a number of 作主语，谓语用复数。" },
+            { "en": "Each of the plans has its own advantages.", "cn": "每个方案都有自己的优点。", "note": "each of 加复数名词，谓语用单数。" },
+            { "en": "Learning a foreign language takes patience and practice.", "cn": "学习一门外语需要耐心和练习。", "note": "动名词作主语，谓语用单数 takes。" },
+            { "en": "The manager, as well as his assistants, was invited to the meeting.", "cn": "经理以及他的助手们被邀请参加会议。", "note": "as well as 短语不影响谓语的数。" }
+          ],
+          "contrast": [
+            { "a": "the number of + 复数名词", "b": "a number of + 复数名词", "diff": "前者谓语用单数，后者谓语用复数，只差一个冠词。" },
+            { "a": "each / every + 单数名词", "b": "and 连接的两个主语", "diff": "前者谓语用单数，后者谓语用复数。" },
+            { "a": "主语 + together with + 其他名词", "b": "主语 + and + 另一个主语", "diff": "前者谓语只看第一个主语，后者谓语用复数。" }
+          ]
+        }
+      },
+      {
+        "id": "k1202",
+        "title": "意义一致与就近原则",
+        "oneLiner": "看主语指整体还是个体，再看离谓语最近的是谁。",
+        "content": {
+          "core": [
+            "意义一致：family、team、class、group 等集合名词强调整体时谓语用单数，强调里面的成员时用复数。",
+            "表示时间、距离、金钱、重量的复数名词作主语时被看作一个整体，谓语用单数。",
+            "分数、百分数、half、most、some、all 加 of 加名词作主语时，谓语与 of 后面那个名词的数一致。",
+            "there be 句型遵循就近原则，be 动词与离它最近的那个名词一致。",
+            "either ... or、neither ... nor、not only ... but also、or 连接主语时，谓语与最近的那个主语一致。"
+          ],
+          "structure": [
+            { "pattern": "There is + 单数名词 + and + 复数名词", "note": "there be 就近一致，只看最近的名词。" },
+            { "pattern": "分数 / 百分数 + of + 名词 + 谓语", "note": "of 后面是复数名词用复数谓语，是不可数名词用单数谓语。" },
+            { "pattern": "Either A or B + 谓语（就近）", "note": "谓语与 B 保持一致。" },
+            { "pattern": "复数名词（时间、金钱、距离）+ 单数谓语", "note": "这类主语被当作一个整体来看待。" }
+          ],
+          "usage": [
+            "主语是 family、team、class 等集合名词时，先判断句子说的是整体还是其中的成员。",
+            "主语是分数、百分数或 most、some、all of 结构时，去 of 后面找真正决定数的名词。",
+            "句中出现 there be 或 or、nor 连接的主语时，直接看离谓语最近的那个名词。"
+          ],
+          "changes": [
+            "there be 的 be 动词随最近的名词变化：There is a book / There are two books。",
+            "not only ... but also 连接主语时，谓语随 but also 后面的主语变化。"
+          ],
+          "pitfalls": [
+            "错：My family are a big one. 对：My family is a big one. —— 把家庭看作整体时谓语用单数。",
+            "错：Two thirds of the students is from the countryside. 对：Two thirds of the students are from the countryside. —— 分数加 of 加复数名词，谓语用复数。",
+            "错：There are a pen and two books on the desk. 对：There is a pen and two books on the desk. —— there be 就近一致，与 a pen 一致。",
+            "错：Neither the teacher nor the students is ready. 对：Neither the teacher nor the students are ready. —— 谓语与最近的 students 一致。",
+            "错：Ten years are a long time. 对：Ten years is a long time. —— 时间长度被看作整体，谓语用单数。"
+          ],
+          "examples": [
+            { "en": "The team is playing much better than last season.", "cn": "这支队伍比上赛季打得好多了。", "note": "把队伍看作整体，谓语用单数。" },
+            { "en": "The team are arguing among themselves about the plan.", "cn": "队员们正在为这个计划争论。", "note": "强调队员个体，谓语用复数。" },
+            { "en": "Eighty percent of the students have passed the test.", "cn": "百分之八十的学生通过了考试。", "note": "百分数加 of 加复数名词，谓语用复数。" },
+            { "en": "There is a small shop and two restaurants in this street.", "cn": "这条街上有一家小商店和两家餐馆。", "note": "there be 就近一致，与 a small shop 一致。" },
+            { "en": "Not only the students but also their teacher was moved by the story.", "cn": "不仅学生们，他们的老师也被这个故事感动了。", "note": "谓语与最近的主语 their teacher 一致。" }
+          ],
+          "contrast": [
+            { "a": "family 强调整体", "b": "family 强调成员", "diff": "前者谓语用单数，后者谓语用复数，取决于句子表达的重心。" },
+            { "a": "there be（就近原则）", "b": "普通句子（看主语中心词）", "diff": "there be 只看最近的名词，普通句子要看真正的主语。" },
+            { "a": "either ... or（就近）", "b": "both ... and（复数）", "diff": "前者谓语随最近的主语，后者两个主语都算，谓语用复数。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q120101",
+      "chapterId": "c12",
+      "kpId": "k1201",
+      "type": "single",
+      "stem": "The number of students in our school ______ about two thousand.",
+      "options": [
+        { "key": "A", "text": "is" },
+        { "key": "B", "text": "are" },
+        { "key": "C", "text": "were" },
+        { "key": "D", "text": "have been" }
+      ],
+      "answer": "A",
+      "explanation": "the number of 加复数名词表示「……的数量」，中心词是 number，属于单数，谓语用 is。B are 把后面的复数名词 students 误当成主语，是本题最主要的错项；C were 的时态与全句的一般现在时不一致；D have been 同样与单数主语不符。",
+      "difficulty": "easy",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120102",
+      "chapterId": "c12",
+      "kpId": "k1201",
+      "type": "single",
+      "stem": "Each of the students ______ an English dictionary and a notebook.",
+      "options": [
+        { "key": "A", "text": "have" },
+        { "key": "B", "text": "are having" },
+        { "key": "C", "text": "were having" },
+        { "key": "D", "text": "has" }
+      ],
+      "answer": "D",
+      "explanation": "each of 加复数名词作主语时，真正的主语是 each，视为单数，谓语用 has。A have 是被后面的 students 误导；B are having 既与单数主语不一致，have 表示「拥有」时一般也不用进行时；C were having 的时态和数都对不上。",
+      "difficulty": "easy",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120103",
+      "chapterId": "c12",
+      "kpId": "k1201",
+      "type": "single",
+      "stem": "A number of books ______ been sent to the village school.",
+      "options": [
+        { "key": "A", "text": "has" },
+        { "key": "B", "text": "have" },
+        { "key": "C", "text": "is" },
+        { "key": "D", "text": "was" }
+      ],
+      "answer": "B",
+      "explanation": "a number of 相当于 many，意思是「许多」，作主语时谓语用复数，所以是 have been sent。A has 是把它误当成 the number of 的典型错误；C is、D was 与后面的被动形式 been sent 也不能搭配，属于结构错误。",
+      "difficulty": "medium",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120104",
+      "chapterId": "c12",
+      "kpId": "k1201",
+      "type": "single",
+      "stem": "Reading English newspapers every day ______ him improve his writing.",
+      "options": [
+        { "key": "A", "text": "help" },
+        { "key": "B", "text": "helping" },
+        { "key": "C", "text": "are helping" },
+        { "key": "D", "text": "helps" }
+      ],
+      "answer": "D",
+      "explanation": "动名词短语 Reading English newspapers every day 作主语，谓语用单数，所以是 helps。A help 没有加 -s，与单数主语不一致；B helping 是分词，选它整个句子就没有谓语了；C are helping 与单数主语不一致。",
+      "difficulty": "medium",
+      "errorTypes": ["agreement", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120105",
+      "chapterId": "c12",
+      "kpId": "k1201",
+      "type": "single",
+      "stem": "A: “How many students are there in your class?” B: “The number of students ______ forty, and each of them ______ a different hobby.”",
+      "options": [
+        { "key": "A", "text": "are; have" },
+        { "key": "B", "text": "is; have" },
+        { "key": "C", "text": "is; has" },
+        { "key": "D", "text": "are; has" }
+      ],
+      "answer": "C",
+      "explanation": "the number of 的中心词是 number，谓语用单数 is；each of them 作主语也按单数处理，用 has，所以两处依次是 is 和 has。A、D 都被 students 和 them 的复数形式误导，第一个空就错了；B 前一个空对、后一个空错。",
+      "difficulty": "medium",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q120106",
+      "chapterId": "c12",
+      "kpId": "k1201",
+      "type": "single",
+      "stem": "Every boy and every girl in our class ______ interested in the new game.",
+      "options": [
+        { "key": "A", "text": "are" },
+        { "key": "B", "text": "is" },
+        { "key": "C", "text": "were" },
+        { "key": "D", "text": "have" }
+      ],
+      "answer": "B",
+      "explanation": "every ... and every ... 虽然用 and 连接，语法上仍视为单数，谓语用 is。A are、C were 是复数形式，属于被 and 误导的典型错误；D have 既与单数主语不一致，也不能和 interested 搭配，be interested in 才是完整结构。",
+      "difficulty": "hard",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120107",
+      "chapterId": "c12",
+      "kpId": "k1201",
+      "type": "single",
+      "stem": "The teacher, together with his students, ______ visiting the science museum now.",
+      "options": [
+        { "key": "A", "text": "is" },
+        { "key": "B", "text": "are" },
+        { "key": "C", "text": "were" },
+        { "key": "D", "text": "be" }
+      ],
+      "answer": "A",
+      "explanation": "together with his students 只是插入成分，不改变主语的数，真正的主语是 the teacher，所以谓语用 is。B are 是被 students 误导；C were 与句末 now 提示的现在进行时冲突；D be 不能单独作谓语。",
+      "difficulty": "hard",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120201",
+      "chapterId": "c12",
+      "kpId": "k1202",
+      "type": "single",
+      "stem": "His family ______ a big one, with six children and two grandparents.",
+      "options": [
+        { "key": "A", "text": "is" },
+        { "key": "B", "text": "are" },
+        { "key": "C", "text": "be" },
+        { "key": "D", "text": "were" }
+      ],
+      "answer": "A",
+      "explanation": "这里把家庭当作一个整体（a big one），谓语用单数 is。B are 只有在强调家庭里的成员个体时才用，而 a big one 说明讲的是整体；C be 不能单独作谓语；D were 与全句的一般现在时不一致。",
+      "difficulty": "easy",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120202",
+      "chapterId": "c12",
+      "kpId": "k1202",
+      "type": "single",
+      "stem": "A: “Where do most of your classmates come from?” B: “Two thirds of the students in our class ______ from Guangdong.”",
+      "options": [
+        { "key": "A", "text": "comes" },
+        { "key": "B", "text": "is" },
+        { "key": "C", "text": "was" },
+        { "key": "D", "text": "come" }
+      ],
+      "answer": "D",
+      "explanation": "分数加 of 加名词作主语时，谓语与 of 后面的名词一致；students 是复数，所以用 come。A comes 是把它当成单数处理；B is、C was 与复数主语不一致，也不能和 from 连用表示「来自」。",
+      "difficulty": "easy",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q120203",
+      "chapterId": "c12",
+      "kpId": "k1202",
+      "type": "single",
+      "stem": "Three quarters of the earth ______ covered with water.",
+      "options": [
+        { "key": "A", "text": "are" },
+        { "key": "B", "text": "is" },
+        { "key": "C", "text": "were" },
+        { "key": "D", "text": "have" }
+      ],
+      "answer": "B",
+      "explanation": "分数加 of 加名词作主语时，谓语与 of 后面的名词一致；the earth 是单数并且不可数，所以用 is covered。A are、C were 都是复数形式，与 the earth 不一致；D have 不能和 covered 构成被动语态。",
+      "difficulty": "medium",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120204",
+      "chapterId": "c12",
+      "kpId": "k1202",
+      "type": "single",
+      "stem": "There ______ a pen and two books on the desk.",
+      "options": [
+        { "key": "A", "text": "is" },
+        { "key": "B", "text": "are" },
+        { "key": "C", "text": "has" },
+        { "key": "D", "text": "have" }
+      ],
+      "answer": "A",
+      "explanation": "there be 句型遵循就近原则，be 动词与最近的名词 a pen 一致，所以用 is。B are 是按后面的 two books 判断的，属于最常见的误选；C has、D have 不能用于 there be 结构，there 后面只能接 be 动词。",
+      "difficulty": "medium",
+      "errorTypes": ["agreement", "be_verb"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120205",
+      "chapterId": "c12",
+      "kpId": "k1202",
+      "type": "single",
+      "stem": "Neither the teacher nor the students ______ ready for the sudden change.",
+      "options": [
+        { "key": "A", "text": "is" },
+        { "key": "B", "text": "has" },
+        { "key": "C", "text": "are" },
+        { "key": "D", "text": "was" }
+      ],
+      "answer": "C",
+      "explanation": "neither ... nor 连接主语时遵循就近原则，谓语与最近的主语 the students 一致，用 are。A is 是按前面的 the teacher 判断的，属于典型错误；B has 不能和 ready 搭配；D was 与复数主语不一致。",
+      "difficulty": "medium",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120206",
+      "chapterId": "c12",
+      "kpId": "k1202",
+      "type": "single",
+      "stem": "Not only the students but also the teacher ______ excited about the coming trip.",
+      "options": [
+        { "key": "A", "text": "are" },
+        { "key": "B", "text": "were" },
+        { "key": "C", "text": "is" },
+        { "key": "D", "text": "have been" }
+      ],
+      "answer": "C",
+      "explanation": "not only ... but also 连接主语时用就近原则，谓语与 but also 后面的 the teacher 一致，所以用 is。A are、B were 都是按 the students 判断的，属于本题最典型的误选；D have been 与单数主语不一致。",
+      "difficulty": "hard",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q120207",
+      "chapterId": "c12",
+      "kpId": "k1202",
+      "type": "single",
+      "stem": "Ten years ______ a long time to a person who is waiting for an answer.",
+      "options": [
+        { "key": "A", "text": "are" },
+        { "key": "B", "text": "is" },
+        { "key": "C", "text": "were" },
+        { "key": "D", "text": "have been" }
+      ],
+      "answer": "B",
+      "explanation": "表示时间、距离、金钱的复数名词作主语时被看作一个整体，谓语用单数，所以是 Ten years is a long time。A are、C were 只按复数形式判断，忽略了整体意义；D have been 既与单数主语不一致，也与句意不符。",
+      "difficulty": "hard",
+      "errorTypes": ["agreement"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    }
+  ]
+}

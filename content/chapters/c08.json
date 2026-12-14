@@ -1,0 +1,559 @@
+{
+  "chapter": {
+    "id": "c08",
+    "title": "be动词、助动词与情态动词",
+    "subtitle": "be、do、have 与情态动词各司其职",
+    "summary": "本章梳理 be 动词、助动词 do/have 与情态动词。be 既能作系动词，也能帮助构成进行时和被动语态；do/does/did 负责否定、疑问和强调；情态动词表达能力、许可、推测和义务，配合 have done 还能推测过去。这一章是单选题的固定考区，必须分清每个词的身份。",
+    "examNote": "常考情态动词的推测与义务：must/may/might/can't 的把握程度、must 与 have to 的差别、mustn't 与 needn't 的答语，以及 be/do/have 的助动词选择。",
+    "knowledgePoints": [
+      {
+        "id": "k0801",
+        "title": "be 动词与助动词 do / have 的功能",
+        "oneLiner": "分清 be 的系动词与助动词身份，掌握 do/have 的助动词功能。",
+        "content": {
+          "core": [
+            "be 动词有两种身份：作系动词时后面接表语，说明主语是什么或怎么样；作助动词时帮助构成进行时（be + doing）和被动语态（be + done）。",
+            "do/does/did 是助动词，用来帮助实义动词构成否定句和疑问句，后面的动词必须用原形。",
+            "do/does/did 还可以强调谓语动词，或代替前面的动词避免重复，如 So do I。",
+            "have/has/had 作助动词时和过去分词一起构成完成时，此时它本身没有「有」的意思。",
+            "have 作实义动词表示「有、吃、进行」，否定和疑问要用 do/does/did 帮助。"
+          ],
+          "structure": [
+            { "pattern": "主语 + be + 表语", "note": "be 作系动词，表语可以是名词、形容词或介词短语。" },
+            { "pattern": "主语 + be + 现在分词/过去分词", "note": "be 作助动词，构成进行时或被动语态。" },
+            { "pattern": "主语 + do/does/did + not + 动词原形", "note": "实义动词的否定式，不能用 be 代劳。" },
+            { "pattern": "Do/Does/Did + 主语 + 动词原形 ...?", "note": "实义动词的一般疑问句，助动词后用原形。" }
+          ],
+          "usage": [
+            "描述状态、身份、位置时用 be 动词，句子不需要另外的实义动词。",
+            "实义动词的否定和疑问用 do/does/did 帮助。",
+            "需要强调谓语时，在动词前加 do/does/did。",
+            "完成时的否定和疑问在 have/has 上变化，与 do 无关。"
+          ],
+          "changes": [
+            "be 动词现在时是 am/is/are，过去时是 was/were，过去分词是 been，现在分词是 being。",
+            "do 的第三人称单数是 does，过去式是 did，过去分词是 done。",
+            "have 的第三人称单数是 has，过去式和过去分词都是 had。"
+          ],
+          "pitfalls": [
+            "错：I am agree with you. 正确：I agree with you. be 动词不能直接与实义动词原形连用。",
+            "错：Did you went to the park yesterday? 正确：Did you go to the park yesterday? did 后面用动词原形。",
+            "错：She doesn't has any brothers. 正确：She doesn't have any brothers. does 后面用 have 原形。",
+            "错：Are you finish your homework? 正确：Have you finished your homework? 完成时的疑问用 have。",
+            "错：He is not like coffee. 正确：He does not like coffee. like 表示「喜欢」时是实义动词，否定要用 doesn't。"
+          ],
+          "examples": [
+            { "en": "She is a nurse, and she works in a large hospital.", "cn": "她是一名护士，在一家大医院工作。" },
+            { "en": "The children are playing football in the playground.", "cn": "孩子们正在操场上踢足球。", "note": "be 作助动词，构成现在进行时。" },
+            { "en": "I do hope you can come to my birthday party.", "cn": "我真心希望你能来参加我的生日聚会。", "note": "do 放在动词前表示强调。" },
+            { "en": "He has finished his homework, so he can go out now.", "cn": "他已经做完作业，所以现在可以出去了。", "note": "have 作助动词，构成现在完成时。" }
+          ],
+          "contrast": [
+            { "a": "be + doing", "b": "do + 动词原形", "diff": "前者是进行时的构成，后者是实义动词的否定或疑问形式。" },
+            { "a": "have 作助动词", "b": "have 作实义动词", "diff": "作助动词时后面接过去分词构成完成时；作实义动词时表示拥有，否定要用 don't have。" },
+            { "a": "be 动词", "b": "实义动词", "diff": "be 动词直接加 not 变否定、提到主语前变疑问；实义动词要靠 do/does/did 帮助。" }
+          ]
+        }
+      },
+      {
+        "id": "k0802",
+        "title": "情态动词表能力、许可、推测",
+        "oneLiner": "情态动词后接原形，按把握程度区分 must、may、might、can't。",
+        "content": {
+          "core": [
+            "can 表示能力或许可，could 表示过去的能力，也可以让请求更委婉。",
+            "may 表示许可或推测，might 表示可能性更小的推测。",
+            "must 表示很有把握的肯定推测，意思是「一定」，只用于肯定句。",
+            "表示「不可能」的否定推测用 can't，不能用 mustn't。",
+            "情态动词 + have done 表示对过去情况的推测：must have done 是「一定做过」，can't have done 是「不可能做过」，may/might have done 是「可能做过」。",
+            "could have done 还可以表示「本来能做却没做」，should have done 表示「本来应该做却没做」。"
+          ],
+          "structure": [
+            { "pattern": "主语 + can/could/may/might/must + 动词原形", "note": "情态动词后一律接动词原形，不加 to，也不加 -s。" },
+            { "pattern": "主语 + must/may/might/can't + have + 过去分词", "note": "对过去情况的推测，把握程度从 must 到 might 依次降低。" },
+            { "pattern": "Could you ...? / May I ...?", "note": "委婉请求或征求许可，回答时常用 can。" }
+          ],
+          "usage": [
+            "说能力或许可，如 I can swim / You may leave now。",
+            "根据线索作推测，把握大用 must，把握小用 may/might，否定用 can't。",
+            "推测过去发生的事，用情态动词 + have done。"
+          ],
+          "changes": [
+            "情态动词没有人称和数的变化，不加 -s，也不加 to。",
+            "否定形式在情态动词后加 not：can't、couldn't、may not、might not、mustn't。",
+            "推测过去时后面接 have done，不能接 did 或 to do。"
+          ],
+          "pitfalls": [
+            "错：He must be ill yesterday. 正确：He must have been ill yesterday. 推测过去要用 must have done。",
+            "错：He mustn't have finished the work. 正确：He can't have finished the work. 否定推测用 can't。",
+            "错：She can sings very well. 正确：She can sing very well. 情态动词后接原形。",
+            "错：I must to go now. 正确：I must go now. must 后面不加 to。",
+            "错：He can be at home now, but I am not sure. 正确：He may be at home now. 把握不大的肯定推测用 may/might，不用 can。"
+          ],
+          "examples": [
+            { "en": "She can speak three languages, and she is learning a fourth one.", "cn": "她会说三种语言，现在正在学第四种。" },
+            { "en": "The light is on, so he must be at home now.", "cn": "灯亮着，所以他现在一定在家。", "note": "must 表示很有把握的肯定推测。" },
+            { "en": "It can't be Tom in the office; he has gone abroad.", "cn": "办公室里的不可能是汤姆，他已经出国了。", "note": "否定推测用 can't。" },
+            { "en": "They may have missed the last bus last night.", "cn": "他们昨晚可能错过了末班车。", "note": "may have done 表示对过去的推测。" }
+          ],
+          "contrast": [
+            { "a": "must be", "b": "can't be", "diff": "前者是肯定的推测「一定是」，后者是否定的推测「不可能是」。" },
+            { "a": "must have done", "b": "should have done", "diff": "前者是对过去的肯定推测，后者是「本来应该做却没做」的责备。" },
+            { "a": "can", "b": "be able to", "diff": "can 只有现在和过去形式，其他时态要用 be able to。" }
+          ]
+        }
+      },
+      {
+        "id": "k0803",
+        "title": "情态动词表义务、建议与 shall/should",
+        "oneLiner": "辨清必须、禁止与不必，用好 must、have to、should、shall。",
+        "content": {
+          "core": [
+            "must 表示说话人主观认为必须做，have to 表示客观情况要求不得不做。",
+            "must 的否定 mustn't 是「禁止」，needn't 和 don't have to 是「不必」，两者意思完全不同。",
+            "对 Must I...? 的否定回答用 needn't 或 don't have to，不用 mustn't。",
+            "should 和 ought to 表示建议或义务，语气比 must 温和。",
+            "shall 用于 Shall I...? / Shall we...? 征求意见或提出建议。",
+            "情态动词后接动词原形，没有人称变化；have to 有人称和时态变化。"
+          ],
+          "structure": [
+            { "pattern": "主语 + must + 动词原形", "note": "主观上的必须，否定 mustn't 表示禁止。" },
+            { "pattern": "主语 + have/has/had to + 动词原形", "note": "客观需要，有人称和时态变化。" },
+            { "pattern": "主语 + needn't / don't have to + 动词原形", "note": "表示不必做某事。" },
+            { "pattern": "Shall I/we + 动词原形 ...?", "note": "征求对方意见或主动提供帮助。" }
+          ],
+          "usage": [
+            "表达规定、义务时用 must 或 have to。",
+            "提醒别人不要做某事用 mustn't，告诉别人不必做用 needn't。",
+            "提建议用 should/ought to，比 must 委婉。",
+            "主动帮忙或提议时用 Shall I/we...?。"
+          ],
+          "changes": [
+            "have to 的第三人称单数是 has to，过去式是 had to，将来用 will have to。",
+            "must 没有人称和时态变化，过去必须用 had to 代替。",
+            "ought to 后面要带 to，其余情态动词不带 to。"
+          ],
+          "pitfalls": [
+            "错：— Must I finish it now? — No, you mustn't. 正确：No, you needn't. mustn't 是禁止，不是不必。",
+            "错：You needn't smoke here. 正确：You mustn't smoke here. 禁止用 mustn't，needn't 表示不必。",
+            "错：She musts go to work on time. 正确：She must go to work on time. 情态动词不加 -s。",
+            "错：I must to leave now. 正确：I must leave now. must 后不加 to。",
+            "错：He ought to goes home now. 正确：He ought to go home now. ought to 后接动词原形。"
+          ],
+          "examples": [
+            { "en": "You mustn't smoke in the library, or you will be fined.", "cn": "你不能在图书馆吸烟，否则会被罚款。", "note": "mustn't 表示禁止。" },
+            { "en": "I had to walk to school because the bus broke down.", "cn": "因为公交车坏了，我只好步行去学校。", "note": "have to 的过去式表示客观上不得不。" },
+            { "en": "You should drink more water when you have a cold.", "cn": "感冒时你应该多喝水。", "note": "should 表示建议。" },
+            { "en": "Shall we meet at the school gate at eight tomorrow?", "cn": "我们明天八点在校门口见面好吗？", "note": "Shall we...? 用来提出建议。" }
+          ],
+          "contrast": [
+            { "a": "must", "b": "have to", "diff": "must 多表示说话人的主观要求，have to 多表示客观情况造成的必须。" },
+            { "a": "mustn't", "b": "needn't", "diff": "mustn't 是禁止做，needn't 是不必做。" },
+            { "a": "should", "b": "must", "diff": "should 是建议，语气较软；must 是必须，语气最强。" }
+          ]
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q080101",
+      "chapterId": "c08",
+      "kpId": "k0801",
+      "type": "single",
+      "stem": "She ______ not enjoy coffee at all.",
+      "options": [
+        { "key": "A", "text": "is" },
+        { "key": "B", "text": "does" },
+        { "key": "C", "text": "has" },
+        { "key": "D", "text": "do" }
+      ],
+      "answer": "B",
+      "explanation": "enjoy 是实义动词，第三人称单数主语的否定句要用 does not + 动词原形，所以填 does。A is 不能直接与实义动词原形连用；C has 是完成时助动词，后面要接过去分词；D do 与主语 she 不一致。",
+      "difficulty": "easy",
+      "errorTypes": ["be_verb", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q080102",
+      "chapterId": "c08",
+      "kpId": "k0801",
+      "type": "single",
+      "stem": "— ______ he play basketball every weekend? — Yes, he does.",
+      "options": [
+        { "key": "A", "text": "Is" },
+        { "key": "B", "text": "Does" },
+        { "key": "C", "text": "Has" },
+        { "key": "D", "text": "Do" }
+      ],
+      "answer": "B",
+      "explanation": "play 是实义动词，主语 he 是第三人称单数，一般疑问句要用 Does 开头，后面的动词保持原形。A Is 后不能直接接动词原形；C Has 构成完成时，后面要接过去分词；D Do 与第三人称单数主语不搭配。",
+      "difficulty": "easy",
+      "errorTypes": ["be_verb", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q080103",
+      "chapterId": "c08",
+      "kpId": "k0801",
+      "type": "single",
+      "stem": "— She sings very well. — So ______ her sister.",
+      "options": [
+        { "key": "A", "text": "does" },
+        { "key": "B", "text": "is" },
+        { "key": "C", "text": "has" },
+        { "key": "D", "text": "do" }
+      ],
+      "answer": "A",
+      "explanation": "So + 助动词 + 主语 表示「某人也一样」，前面的谓语 sings 是一般现在时实义动词，主语 her sister 是第三人称单数，所以用 does。B is 和 C has 与前句的动词形式不对应；D do 与单数主语 her sister 不一致。",
+      "difficulty": "medium",
+      "errorTypes": ["sentence_structure", "agreement"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q080104",
+      "chapterId": "c08",
+      "kpId": "k0801",
+      "type": "single",
+      "stem": "I ______ believe that practice makes perfect, so I practise every day.",
+      "options": [
+        { "key": "A", "text": "do" },
+        { "key": "B", "text": "am" },
+        { "key": "C", "text": "have" },
+        { "key": "D", "text": "did" }
+      ],
+      "answer": "A",
+      "explanation": "句子的谓语是实义动词 believe，这里用 do 放在动词前表示强调，意思是「我确实相信」。B am 不能直接与动词原形连用；C have 后面要接过去分词，不能接 believe；D did 表示过去的强调，与全句的现在时语境不符。",
+      "difficulty": "medium",
+      "errorTypes": ["be_verb", "sentence_structure"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q080105",
+      "chapterId": "c08",
+      "kpId": "k0801",
+      "type": "single",
+      "stem": "Which of the following sentences is correct?",
+      "options": [
+        { "key": "A", "text": "I am agree with you." },
+        { "key": "B", "text": "Did you went to the park yesterday?" },
+        { "key": "C", "text": "She doesn't has any brothers." },
+        { "key": "D", "text": "The students are waiting for their teacher." }
+      ],
+      "answer": "D",
+      "explanation": "D 中 are waiting 是现在进行时，be 作助动词，结构正确。A 把 be 动词和实义动词原形连用，应改为 I agree with you；B 在 Did 后用了过去式 went，应改为 go；C 在 doesn't 后用了 has，应改为 have。",
+      "difficulty": "medium",
+      "errorTypes": ["be_verb", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "error_spot"
+    },
+    {
+      "id": "q080106",
+      "chapterId": "c08",
+      "kpId": "k0801",
+      "type": "single",
+      "stem": "Not until he lost his health ______ he realize the value of it.",
+      "options": [
+        { "key": "A", "text": "did" },
+        { "key": "B", "text": "does" },
+        { "key": "C", "text": "was" },
+        { "key": "D", "text": "had" }
+      ],
+      "answer": "A",
+      "explanation": "Not until 置于句首时主句要部分倒装，从句 lost 是过去时，主句用助动词 did + 动词原形 realize，所以填 did。B does 与过去语境矛盾；C was 不能帮助实义动词构成倒装；D had 后应接过去分词，不能直接接 realize。",
+      "difficulty": "hard",
+      "errorTypes": ["sentence_structure", "verb_form"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q080107",
+      "chapterId": "c08",
+      "kpId": "k0801",
+      "type": "single",
+      "stem": "— You haven't seen my keys, have you? — No, I ______. I've been looking for them everywhere.",
+      "options": [
+        { "key": "A", "text": "haven't" },
+        { "key": "B", "text": "didn't" },
+        { "key": "C", "text": "don't" },
+        { "key": "D", "text": "am not" }
+      ],
+      "answer": "A",
+      "explanation": "反意疑问句的答语要与前句的助动词保持一致，前句用 haven't seen，答语用 No, I haven't。B didn't 和 C don't 的时态与前句不符；D am not 把 have 误当成 be 动词，不能构成完成时。",
+      "difficulty": "hard",
+      "errorTypes": ["be_verb", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q080201",
+      "chapterId": "c08",
+      "kpId": "k0802",
+      "type": "single",
+      "stem": "______ you swim when you were five years old?",
+      "options": [
+        { "key": "A", "text": "Can" },
+        { "key": "B", "text": "Could" },
+        { "key": "C", "text": "Must" },
+        { "key": "D", "text": "May" }
+      ],
+      "answer": "B",
+      "explanation": "when you were five years old 表示过去的时间，问过去的能力要用 could，所以选 Could。A Can 只能表示现在的能力；C Must 表示必须，与「会不会游泳」无关；D May 表示许可或推测，不能表示能力。",
+      "difficulty": "easy",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q080202",
+      "chapterId": "c08",
+      "kpId": "k0802",
+      "type": "single",
+      "stem": "— ______ I ask you a question, Mr. Smith? — Sure, go ahead.",
+      "options": [
+        { "key": "A", "text": "May" },
+        { "key": "B", "text": "Must" },
+        { "key": "C", "text": "Need" },
+        { "key": "D", "text": "Would" }
+      ],
+      "answer": "A",
+      "explanation": "向对方客气地请求许可时用 May I 开头的疑问句，答语 Sure, go ahead 也正是许可，所以选 May。B Must 表示必须，语气生硬；C Need 表示需要，不用于这种请求；D Would 不能用于请求许可的句式。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q080203",
+      "chapterId": "c08",
+      "kpId": "k0802",
+      "type": "single",
+      "stem": "The light in his room is still on. He ______ be at home now.",
+      "options": [
+        { "key": "A", "text": "can" },
+        { "key": "B", "text": "must" },
+        { "key": "C", "text": "can't" },
+        { "key": "D", "text": "needn't" }
+      ],
+      "answer": "B",
+      "explanation": "根据「房间的灯还亮着」这一线索，可以断定他一定在家，肯定推测用 must be。A can 一般不用于肯定的推测；C can't 表示「不可能」，与灯亮着的线索相反；D needn't 表示不必，不符合推测语境。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q080204",
+      "chapterId": "c08",
+      "kpId": "k0802",
+      "type": "single",
+      "stem": "The ground is wet everywhere. It ______ have rained last night.",
+      "options": [
+        { "key": "A", "text": "must" },
+        { "key": "B", "text": "can't" },
+        { "key": "C", "text": "needn't" },
+        { "key": "D", "text": "shouldn't" }
+      ],
+      "answer": "A",
+      "explanation": "地面到处都湿，说明昨晚一定下过雨，对过去的肯定推测用 must have done。B can't have rained 表示「不可能下过雨」，与湿地面矛盾；C needn't have done 表示本来不必做；D shouldn't have done 表示本来不该做，都不能表示推测。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q080205",
+      "chapterId": "c08",
+      "kpId": "k0802",
+      "type": "single",
+      "stem": "The man over there ______ be Mr. Wang; Mr. Wang has gone to Beijing.",
+      "options": [
+        { "key": "A", "text": "must" },
+        { "key": "B", "text": "can" },
+        { "key": "C", "text": "can't" },
+        { "key": "D", "text": "may" }
+      ],
+      "answer": "C",
+      "explanation": "后半句说王先生已经去北京了，所以那边的那个人不可能是他，否定推测用 can't be。A must be 表示一定是，与后半句矛盾；B can 不用于这种肯定推测；D may be 表示可能是，同样与「已经去北京」的事实冲突。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q080206",
+      "chapterId": "c08",
+      "kpId": "k0802",
+      "type": "single",
+      "stem": "He ______ have caught the train; otherwise he would be here by now.",
+      "options": [
+        { "key": "A", "text": "must" },
+        { "key": "B", "text": "can't" },
+        { "key": "C", "text": "may" },
+        { "key": "D", "text": "should" }
+      ],
+      "answer": "B",
+      "explanation": "otherwise he would be here by now 说明他现在还没到，因此他不可能赶上了火车，对过去的否定推测用 can't have done。A must have caught 表示一定赶上了，与后半句矛盾；C may have caught 与「否则他早该到了」的确定语气不符；D should have done 表示本来应该做，语义不通。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q080207",
+      "chapterId": "c08",
+      "kpId": "k0802",
+      "type": "single",
+      "stem": "You ______ have told me earlier; I would have helped you.",
+      "options": [
+        { "key": "A", "text": "must" },
+        { "key": "B", "text": "should" },
+        { "key": "C", "text": "can't" },
+        { "key": "D", "text": "needn't" }
+      ],
+      "answer": "B",
+      "explanation": "说话人是在责备对方「本来应该早点告诉我」，用 should have done 表示应该做而没做。A must have told 是对过去的肯定推测，不能表示责备；C can't have told 表示不可能告诉过；D needn't have told 表示本来不必告诉，都与 would have helped 的语境不符。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q080301",
+      "chapterId": "c08",
+      "kpId": "k0803",
+      "type": "single",
+      "stem": "You ______ be late for class again, or the teacher will be angry.",
+      "options": [
+        { "key": "A", "text": "mustn't" },
+        { "key": "B", "text": "needn't" },
+        { "key": "C", "text": "don't have to" },
+        { "key": "D", "text": "couldn't" }
+      ],
+      "answer": "A",
+      "explanation": "后半句说明迟到的后果，这里表示「禁止、不许」，用 mustn't。B needn't 和 C don't have to 都表示不必，语气和意思都不对；D couldn't 表示过去不能，与句意和时态都不符。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q080302",
+      "chapterId": "c08",
+      "kpId": "k0803",
+      "type": "single",
+      "stem": "______ I open the window for you? It's a bit hot in here.",
+      "options": [
+        { "key": "A", "text": "Shall" },
+        { "key": "B", "text": "Must" },
+        { "key": "C", "text": "Will" },
+        { "key": "D", "text": "Do" }
+      ],
+      "answer": "A",
+      "explanation": "主动为对方开窗、征求意见时用 Shall I 开头的疑问句，所以选 Shall。B Must I 是问「我必须吗」，语气生硬；C Will I 不能用于主动提议；D Do I 是一般疑问句，问的是事实或习惯，也不能表达主动提议。",
+      "difficulty": "easy",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q080303",
+      "chapterId": "c08",
+      "kpId": "k0803",
+      "type": "single",
+      "stem": "You ______ return the book today; tomorrow is also fine.",
+      "options": [
+        { "key": "A", "text": "mustn't" },
+        { "key": "B", "text": "needn't" },
+        { "key": "C", "text": "can't" },
+        { "key": "D", "text": "shouldn't" }
+      ],
+      "answer": "B",
+      "explanation": "后半句说明明天还也可以，因此今天「不必」还书，用 needn't。A mustn't 是禁止，意思变成不准还书；C can't 表示不能，与「明天也可以」矛盾；D shouldn't 表示不应该，语气和语义都不对。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q080304",
+      "chapterId": "c08",
+      "kpId": "k0803",
+      "type": "single",
+      "stem": "We ______ walk home last night because there were no buses.",
+      "options": [
+        { "key": "A", "text": "must" },
+        { "key": "B", "text": "had to" },
+        { "key": "C", "text": "have to" },
+        { "key": "D", "text": "should" }
+      ],
+      "answer": "B",
+      "explanation": "last night 是过去时间，客观情况迫使「不得不」步行回家，要用 have to 的过去式 had to。A must 没有过去式，不能用于过去；C have to 是现在时，与 last night 矛盾；D should 表示应该，不能表达被迫。",
+      "difficulty": "medium",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "cloze_single"
+    },
+    {
+      "id": "q080305",
+      "chapterId": "c08",
+      "kpId": "k0803",
+      "type": "single",
+      "stem": "It's already midnight. You ______ go to bed now.",
+      "options": [
+        { "key": "A", "text": "should" },
+        { "key": "B", "text": "needn't" },
+        { "key": "C", "text": "mustn't" },
+        { "key": "D", "text": "can't" }
+      ],
+      "answer": "A",
+      "explanation": "已经半夜了，说话人是在提建议「你应该去睡觉了」，用 should。B needn't 表示不必，与关心对方休息的语气相反；C mustn't 表示禁止；D can't 表示不能，都不符合建议的语境。",
+      "difficulty": "medium",
+      "errorTypes": ["rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "sentence_choice"
+    },
+    {
+      "id": "q080306",
+      "chapterId": "c08",
+      "kpId": "k0803",
+      "type": "single",
+      "stem": "— Must I hand in the paper now? — No, you ______. But you ______ hand it in before Friday.",
+      "options": [
+        { "key": "A", "text": "needn't; must" },
+        { "key": "B", "text": "mustn't; must" },
+        { "key": "C", "text": "needn't; mustn't" },
+        { "key": "D", "text": "mustn't; needn't" }
+      ],
+      "answer": "A",
+      "explanation": "对 Must I 开头的问句，否定回答用 needn't，表示「不必」；第二空表示周五前必须交，用 must。B 和 D 用 mustn't 回答，意思变成「禁止」，不符合语境；C 第二空用 mustn't，与「周五前必须交」矛盾。",
+      "difficulty": "hard",
+      "errorTypes": ["rule_confusion", "careless"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    },
+    {
+      "id": "q080307",
+      "chapterId": "c08",
+      "kpId": "k0803",
+      "type": "single",
+      "stem": "— I watered the flowers this morning. — You ______ have done that; it rained heavily last night.",
+      "options": [
+        { "key": "A", "text": "mustn't" },
+        { "key": "B", "text": "needn't" },
+        { "key": "C", "text": "can't" },
+        { "key": "D", "text": "must" }
+      ],
+      "answer": "B",
+      "explanation": "对方已经浇过花，而昨晚下了大雨，所以说话人认为「本来不必浇」，用 needn't have done。A mustn't have done 不是标准的过去推测形式；C can't have done 表示不可能做过，与对方已经浇花的事实矛盾；D must have done 表示一定做过，同样与「雨很大」的语境矛盾。",
+      "difficulty": "hard",
+      "errorTypes": ["tense", "rule_confusion"],
+      "source": "自编·基础语法",
+      "pattern": "dialogue_choice"
+    }
+  ]
+}
