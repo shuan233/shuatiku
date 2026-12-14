@@ -184,8 +184,8 @@ export function PlanPage() {
                         background: day.status === 'future'
                           ? undefined
                           : day.status === 'today'
-                            ? 'linear-gradient(180deg, var(--violet), var(--accent))'
-                            : 'linear-gradient(180deg, color-mix(in srgb, var(--accent) 55%, transparent), color-mix(in srgb, var(--accent) 35%, transparent))',
+                            ? 'var(--primary)'
+                            : 'color-mix(in srgb, var(--primary) 45%, transparent)',
                       }}
                     />
                     <span className={`text-[9.5px] ${day.status === 'today' ? 'font-semibold text-accent' : 'text-ink-3'}`}>{day.label}</span>
@@ -255,8 +255,7 @@ export function PlanPage() {
             <div className="mt-3 rounded-lg border border-dashed border-line px-3 py-2 text-[11px] text-ink-3">{plan.note}</div>
           </section>
 
-          <section className="relative overflow-hidden rounded-[24px] bg-[linear-gradient(135deg,#24234a_0%,#4540a8_100%)] p-5 text-white shadow-[0_28px_60px_-36px_rgba(56,50,168,.85)]">
-            <div className="pointer-events-none absolute -right-10 -top-12 h-32 w-32 rounded-full bg-[#65b9ff]/25 blur-3xl" />
+          <section className="relative overflow-hidden rounded-[24px] bg-[#24234a] p-5 text-white shadow-[0_28px_60px_-36px_rgba(32,32,51,.55)]">
             <div className="relative">
               <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/50">考试倒计时</div>
               <div className="mt-2 flex items-baseline gap-2">

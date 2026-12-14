@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#f5f6fc" />
+    <meta name="theme-color" content="#f7f8fc" />
     <meta name="description" content="广东普通专升本英语离线刷题库：语法课程、单选刷题、错题本与间隔复习，断网可用。" />
     <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
     <link rel="icon" href="%BASE_URL%icons/icon-192.png" />
@@ -50,7 +50,7 @@
     <script>
       try {
         var stored = localStorage.getItem('gd-english-theme');
-        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var dark = stored === 'dark' || ((!stored || stored === 'system') && window.matchMedia('(prefers-color-scheme: dark)').matches);
         if (dark) document.documentElement.classList.add('dark');
       } catch (e) {}
     </script>

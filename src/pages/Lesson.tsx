@@ -205,7 +205,7 @@ export function Lesson() {
         <div className="min-w-0">
           {tab === 'read' ? (
             <article className="card relative overflow-hidden p-5 md:p-7">
-              <div className="absolute inset-x-8 top-0 h-[2px] rounded-full bg-[linear-gradient(90deg,#65b9ff,#8b5cf6,#625bff)] opacity-70" />
+              <div className="absolute inset-x-8 top-0 h-[2px] rounded-full bg-primary/20" />
               <div className="space-y-7">
                 <Section index="01 / 核心规则" title="先记住这几条" icon="book">
                   <ol className="space-y-2.5">
@@ -267,8 +267,8 @@ export function Lesson() {
                   <div className="divide-line">
                     {kp.content.examples.map((item, i) => (
                       <div key={i} className="border-l-2 border-l-accent/25 py-3 pl-4 first:pt-0 last:pb-0">
-                        <div className="text-[15px] font-medium leading-relaxed text-ink">{item.en}</div>
-                        <div className="mt-1 text-[12.5px] text-ink-2">{item.cn}</div>
+                        <div className="text-[19px] font-medium leading-[1.65] text-ink">{item.en}</div>
+                        <div className="mt-1.5 text-[14.5px] leading-relaxed text-ink-2">{item.cn}</div>
                         {item.note ? <div className="mt-1 text-[11.5px] text-ink-3">{item.note}</div> : null}
                       </div>
                     ))}

@@ -12,6 +12,7 @@ import { Review } from './pages/Review.tsx';
 import { ProgressPage } from './pages/ProgressPage.tsx';
 import { PlanPage } from './pages/PlanPage.tsx';
 import { SettingsPage } from './pages/SettingsPage.tsx';
+import { Vocabulary } from './pages/Vocabulary.tsx';
 import { NotFound } from './pages/NotFound.tsx';
 
 export default function App() {
@@ -29,6 +30,7 @@ export default function App() {
         <Route path="/progress" element={<ProgressPage />} />
         <Route path="/plan" element={<PlanPage />} />
         <Route path="/settings" element={<SettingsPage />} />
+        <Route path="/vocabulary" element={<Vocabulary />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <ToastHost />

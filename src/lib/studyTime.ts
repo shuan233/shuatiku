@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { apiPost } from './api.ts';
+import { addStudyDuration } from './db.ts';
 
 /**
  * 学习时长心跳：页面可见时每 45 秒上报一次，切到后台立即补报。
@@ -18,6 +19,7 @@ export function useStudyHeartbeat(): void {
       apiPost('/api/study/heartbeat', { seconds: Math.min(seconds, 120) }).catch(() => {
         /* 心跳失败不打扰学习 */
       });
+      void addStudyDuration(Math.min(seconds, 120)).catch(() => undefined);
     };
 
     const timer = window.setInterval(() => {
@@ -33,6 +35,7 @@ export function useStudyHeartbeat(): void {
       const seconds = Math.floor((Date.now() - last) / 1000);
       if (seconds >= 5 && navigator.sendBeacon) {
         last = Date.now();
+        void addStudyDuration(Math.min(seconds, 120)).catch(() => undefined);
         navigator.sendBeacon('/api/study/heartbeat', JSON.stringify({ seconds: Math.min(seconds, 120) }));
       }
     };

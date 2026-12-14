@@ -212,6 +212,74 @@ export function ScoreBars({ data }: {
   );
 }
 
+/** 近 14 天刷题量（柱）与正确率（折线）放在同一张图里，减少统计页的图表数量。 */
+export function PracticeTrendChart({ data, height = 180 }: {
+  data: { day: string; attempts: number; accuracy: number | null }[];
+  height?: number;
+}) {
+  const n = data.length;
+  const maxAttempts = Math.max(1, ...data.map((item) => item.attempts));
+  const pts = data
+    .map((item, i) => (item.accuracy === null ? null : {
+      x: n === 1 ? 50 : (i / (n - 1)) * 100,
+      y: 100 - Math.max(0, Math.min(1, item.accuracy)) * 100,
+      item,
+    }))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item));
+  const line = pts.map((point, i) => `${i === 0 ? 'M' : 'L'}${point.x.toFixed(2)},${point.y.toFixed(2)}`).join(' ');
+  if (!n) return <div className="flex h-32 items-center justify-center text-[12.5px] text-ink-3">还没有学习记录</div>;
+  return (
+    <div>
+      <div className="flex flex-wrap items-center gap-4 text-[12px] text-ink-2">
+        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-primary/50" />刷题量</span>
+        <span className="flex items-center gap-1.5"><span className="h-0.5 w-4 rounded-full bg-primary" />正确率</span>
+      </div>
+      <div className="mt-3 flex gap-2">
+        <div className="flex w-7 shrink-0 flex-col justify-between py-0.5 text-right text-[10.5px] tabular-nums text-ink-3">
+          <span>100%</span><span>50%</span><span>0%</span>
+        </div>
+        <div className="min-w-0 flex-1">
+          <div className="relative" style={{ height }}>
+            <div className="absolute inset-0 flex flex-col justify-between">
+              <div className="border-t border-dashed border-line" />
+              <div className="border-t border-dashed border-line" />
+              <div className="border-t border-line-strong" />
+            </div>
+            <div className="absolute inset-0 flex items-end gap-1">
+              {data.map((item) => (
+                <div key={item.day} className="flex h-full flex-1 items-end" title={`${formatDayLabel(item.day)} · ${item.attempts} 题${item.accuracy !== null ? ` · ${Math.round(item.accuracy * 100)}%` : ''}`}>
+                  <div
+                    className="w-full rounded-t-[4px] bg-primary/25"
+                    style={{ height: `${Math.max(2, (item.attempts / maxAttempts) * 100)}%` }}
+                  />
+                </div>
+              ))}
+            </div>
+            <svg className="pointer-events-none absolute inset-0 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              {line ? <path d={line} fill="none" stroke="var(--primary)" strokeWidth="2" vectorEffect="non-scaling-stroke" strokeLinecap="round" strokeLinejoin="round" /> : null}
+            </svg>
+            {pts.map((point, i) => (
+              <span
+                key={i}
+                className="absolute h-[7px] w-[7px] -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-surface bg-primary"
+                style={{ left: `${point.x}%`, top: `${point.y}%` }}
+              />
+            ))}
+            {pts.length === 0 ? (
+              <div className="absolute inset-0 flex items-center justify-center text-[12.5px] text-ink-3">还没有完成过练习</div>
+            ) : null}
+          </div>
+          <div className="mt-2 flex justify-between text-[11px] tabular-nums text-ink-3">
+            <span>{formatDayLabel(data[0].day)}</span>
+            <span>{formatDayLabel(data[Math.floor(n / 2)].day)}</span>
+            <span>{formatDayLabel(data[n - 1].day)}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function MiniSpark({ values, color = 'var(--accent)' }: { values: (number | null)[]; color?: string }) {
   const pts = pointsGeometry(values);
   if (!pts.length) return <div className="h-8" />;

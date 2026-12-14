@@ -1,11 +1,13 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { HashRouter } from 'react-router-dom';
-import { registerSW } from 'virtual:pwa-register';
 import '@fontsource-variable/inter';
 import App from './App.tsx';
 import './index.css';
 import { startOffline } from './offline/boot.ts';
+import { initializeShuaTiKu } from './lib/db.ts';
+import { initPwa } from './lib/pwa.ts';
+import { initInstallCapture } from './lib/install.ts';
 
 declare global {
   interface Window {
@@ -13,21 +15,16 @@ declare global {
   }
 }
 
-registerSW({
-  immediate: true,
-  onOfflineReady() {
-    window.__GD_OFFLINE_READY__ = true;
-    window.dispatchEvent(new Event('gd-offline-ready'));
-  },
-  onRegisteredSW(_swUrl, registration) {
-    if (!registration) return;
-    // 每隔一段时间检查一次更新，避免长期停留在旧版本
-    window.setInterval(() => { void registration.update().catch(() => undefined); }, 60 * 60 * 1000);
-  },
-});
+initInstallCapture();
+initPwa();
 
 startOffline()
-  .then(() => {
+  .then(async () => {
+    try {
+      await initializeShuaTiKu();
+    } catch (error) {
+      console.warn('本地学习数据库初始化失败，继续启动应用', error);
+    }
     createRoot(document.getElementById('root')!).render(
       <StrictMode>
         <HashRouter>

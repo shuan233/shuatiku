@@ -41,6 +41,10 @@ const paths: Record<string, ReactNode> = {
   crown: <><path d="m3 7 4.5 4L12 5l4.5 6L21 7l-2 12H5z" /></>,
   compass: <><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></>,
   phone: <><rect x="7" y="2.5" width="10" height="19" rx="2.5" /><path d="M10.5 18.5h3" /><path d="M11 5.5h2" /></>,
+  volume: <><path d="M4 9.5h3l4-3.5v12l-4-3.5H4z" /><path d="M15 9a4.5 4.5 0 0 1 0 6" /><path d="M18 6.5a8 8 0 0 1 0 11" /></>,
+  bookmark: <><path d="M6 4h12v17l-6-4-6 4z" /></>,
+  user: <><circle cx="12" cy="8" r="4" /><path d="M4.5 21a7.5 7.5 0 0 1 15 0" /></>,
+  award: <><circle cx="12" cy="9" r="5.5" /><path d="m8.5 13.5-1.2 7 4.7-2.6 4.7 2.6-1.2-7" /></>,
 };
 
 export type IconName = keyof typeof paths;

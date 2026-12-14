@@ -1,28 +1,52 @@
 import { useCallback, useEffect, useState } from 'react';
 
-export type Theme = 'light' | 'dark';
+export type Theme = 'light' | 'dark' | 'system';
 const KEY = 'gd-english-theme';
 
-function currentTheme(): Theme {
-  return document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+function storedTheme(): Theme {
+  try {
+    const value = localStorage.getItem(KEY);
+    if (value === 'light' || value === 'dark' || value === 'system') return value;
+  } catch { /* ignore */ }
+  return 'system';
+}
+
+function effectiveTheme(theme: Theme): 'light' | 'dark' {
+  if (theme === 'system') {
+    return typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  return theme;
+}
+
+function applyTheme(theme: Theme): void {
+  const effective = effectiveTheme(theme);
+  document.documentElement.classList.toggle('dark', effective === 'dark');
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', effective === 'dark' ? '#111321' : '#f7f8fc');
 }
 
 export function useTheme() {
-  const [theme, setTheme] = useState<Theme>(currentTheme);
+  const [theme, setThemeState] = useState<Theme>(storedTheme);
+  const [resolved, setResolved] = useState<'light' | 'dark'>(() => effectiveTheme(storedTheme()));
 
   useEffect(() => {
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b0d1a' : '#f5f6fc');
+    applyTheme(theme);
+    setResolved(effectiveTheme(theme));
+    try { localStorage.setItem(KEY, theme); } catch { /* ignore */ }
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = () => {
+      if (theme !== 'system') return;
+      applyTheme('system');
+      setResolved(effectiveTheme('system'));
+    };
+    media.addEventListener?.('change', onChange);
+    return () => media.removeEventListener?.('change', onChange);
   }, [theme]);
 
+  const setTheme = useCallback((next: Theme) => setThemeState(next), []);
   const toggle = useCallback(() => {
-    setTheme((prev) => {
-      const next: Theme = prev === 'dark' ? 'light' : 'dark';
-      document.documentElement.classList.toggle('dark', next === 'dark');
-      try { localStorage.setItem(KEY, next); } catch { /* ignore */ }
-      return next;
-    });
+    setThemeState((prev) => (effectiveTheme(prev) === 'dark' ? 'light' : 'dark'));
   }, []);
 
-  return { theme, toggle };
+  return { theme, resolved, setTheme, toggle };
 }

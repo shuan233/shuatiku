@@ -95,6 +95,7 @@ export interface ChapterSummary {
   estMinutes: number;
   examWeight: number;
   kpCount: number;
+  questionCount: number;
   studiedCount: number;
   initialCount: number;
   masteredCount: number;

@@ -20,7 +20,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
       injectRegister: false,
       includeAssets: [
         'icons/icon-192.png',
@@ -29,12 +29,12 @@ export default defineConfig({
       ],
       manifest: {
         id: BASE,
-        name: '广东专升本英语 · 刷题库',
-        short_name: '专升本英语',
+        name: '专升本英语',
+        short_name: '升本英语',
         description: '广东专升本英语语法课程、单选刷题、错题本与间隔复习，断网可用。',
         lang: 'zh-CN',
-        theme_color: '#625bff',
-        background_color: '#f5f6fc',
+        theme_color: '#6257e8',
+        background_color: '#f7f8fc',
         display: 'standalone',
         orientation: 'portrait',
         start_url: BASE,
@@ -46,11 +46,9 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2,wasm,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2,wasm,webmanifest,url}'],
         navigateFallback: `${BASE}index.html`,
         cleanupOutdatedCaches: true,
-        clientsClaim: true,
-        skipWaiting: true,
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),

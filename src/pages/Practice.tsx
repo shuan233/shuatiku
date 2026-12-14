@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import type {
   AttemptResult, CatalogData, ChapterDetail, ChapterSummary, KpDetail, PracticeMode, PublicQuestion, StudyStats,
@@ -12,7 +12,9 @@ import {
 import { apiPost, qs } from '../lib/api.ts';
 import { toast } from '../lib/toast.ts';
 import { notifyStudyChanged, useApi, useDocumentTitle } from '../lib/useApi.ts';
-import { formatMinutes } from '../lib/format.ts';
+import { formatMinutes, percent } from '../lib/format.ts';
+import { newId, recordAnswer, recordAnswers, saveAppSettings, syncWrongbookMirror } from '../lib/db.ts';
+import { useAppSettings, useDailyState } from '../lib/useStudyDb.ts';
 
 interface QuestionsResponse {
   mode: PracticeMode;
@@ -83,7 +85,7 @@ function SetupScreen() {
       <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
         <button type="button" onClick={() => start('daily', 20)} className="card-achievement card-interactive group p-5 text-left">
           <div className="flex items-start justify-between">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[linear-gradient(135deg,#625bff,#8b5cf6)] text-white"><Icon name="zap" size={18} /></span>
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-white"><Icon name="zap" size={18} /></span>
             <Icon name="arrowRight" size={16} className="text-ink-3 transition-transform group-hover:translate-x-1" />
           </div>
           <h3 className="mt-3 text-[15px] font-semibold text-ink">每日练习</h3>
@@ -207,17 +209,21 @@ function ResultScreen({
     }
   }
   const accuracy = answered > 0 ? correct / answered : null;
+  const daily = useDailyState();
+  const completedToday = Boolean(
+    daily && daily.vocabularyGoal > 0 && daily.questionGoal > 0
+    && daily.vocabularyDone >= daily.vocabularyGoal && daily.questionDone >= daily.questionGoal,
+  );
 
   return (
     <div className="page-enter mx-auto max-w-3xl">
       <div className="card overflow-hidden">
-        <div className="flex flex-col items-center gap-5 border-b border-line bg-[linear-gradient(135deg,var(--accent-soft),var(--violet-soft))] p-7 sm:flex-row sm:items-center dark:bg-[linear-gradient(135deg,var(--accent-soft),var(--violet-soft))]">
+        <div className="flex flex-col items-center gap-5 border-b border-line bg-primary-soft p-7 sm:flex-row sm:items-center">
           <Ring
             value={accuracy === null ? 0 : Math.round(accuracy * 100)}
             size={96}
             stroke={7}
-            gradient
-            track="rgba(255,255,255,.5)"
+            track="var(--line)"
             label={accuracy === null ? '—' : `${Math.round(accuracy * 100)}%`}
             sub="正确率"
           />
@@ -231,6 +237,20 @@ function ResultScreen({
             </div>
           </div>
         </div>
+
+        {completedToday && daily ? (
+          <div className="border-b border-line bg-green-soft px-6 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="text-[14px] font-semibold text-ink">今天完成了</div>
+                <div className="mt-1 text-[13px] text-ink-2">
+                  {daily.vocabularyDone} 个单词 · {daily.questionDone} 道练习题 · 正确率 {percent(daily.accuracy)}
+                </div>
+              </div>
+              <span className="text-[13px] font-medium text-green">明天继续保持</span>
+            </div>
+          </div>
+        ) : null}
 
         {wrongKps.size > 0 ? (
           <div className="border-b border-line bg-amber-soft/40 px-6 py-4">
@@ -323,11 +343,16 @@ export function Practice() {
   const [favorites, setFavorites] = useState<Record<string, boolean>>({});
   const [skipped, setSkipped] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
+  const submittingRef = useRef(false);
   const [showResult, setShowResult] = useState(false);
   const [startedAt, setStartedAt] = useState(Date.now());
   const [now, setNow] = useState(Date.now());
   const [confirmSubmit, setConfirmSubmit] = useState(false);
   const [questionTimer, setQuestionTimer] = useState(Date.now());
+  const settings = useAppSettings();
+  const [focus, setFocus] = useState(false);
+  const [focusInitialized, setFocusInitialized] = useState(false);
+  const [sessionId, setSessionId] = useState(() => newId('practice'));
 
   useDocumentTitle(mode ? PRACTICE_MODE_LABEL[mode] ?? '刷题' : '刷题训练');
 
@@ -341,7 +366,19 @@ export function Practice() {
     setShowResult(false);
     setStartedAt(Date.now());
     setQuestionTimer(Date.now());
+    setSessionId(newId('practice'));
   }, [questionsPath]);
+
+  useEffect(() => {
+    if (!settings || focusInitialized) return;
+    setFocus(settings.focusMode);
+    setFocusInitialized(true);
+  }, [settings, focusInitialized]);
+
+  useEffect(() => {
+    document.body.classList.toggle('focus-mode', focus);
+    return () => { document.body.classList.remove('focus-mode'); };
+  }, [focus]);
 
   useEffect(() => {
     if (!questionsPath || showResult) return;
@@ -431,24 +468,46 @@ export function Practice() {
     );
   }
 
-  async function submit(): Promise<void> {
-    if (!current || !currentSelection || busy || currentAnswer) return;
+  async function submit(key: string): Promise<void> {
+    if (!current || !key || busy || currentAnswer || submittingRef.current) return;
     if (isTestLike) return;
+    submittingRef.current = true;
     setBusy(true);
+    setSelected((prev) => ({ ...prev, [current.id]: key }));
     try {
       const result = await apiPost<AttemptResult>('/api/attempts', {
         questionId: current.id,
-        selected: currentSelection,
+        selected: key,
         mode,
         elapsedMs: Date.now() - questionTimer,
       });
       setAnswers((prev) => ({ ...prev, [current.id]: result }));
+      try {
+        await recordAnswer({
+          questionId: result.question.id,
+          userAnswer: result.selected,
+          correctAnswer: result.answer,
+          isCorrect: result.correct,
+          sessionId,
+          mode,
+          kpId: result.question.kpId,
+          chapterId: result.question.chapterId,
+          wrong: {
+            itemId: result.wrong.itemId,
+            wrongCount: result.wrong.wrongCount,
+            nextReviewAt: result.wrong.nextReviewAt,
+          },
+        });
+      } catch (dbError) {
+        console.warn('答题记录写入 ShuaTiKuDB 失败', dbError);
+      }
       notifyStudyChanged();
       if (!result.correct) toast('回答错误，已加入错题本', 'info');
     } catch (e) {
       toast(e instanceof Error ? e.message : '提交失败', 'error');
     } finally {
       setBusy(false);
+      submittingRef.current = false;
     }
   }
 
@@ -496,6 +555,8 @@ export function Practice() {
       return;
     }
     setConfirmSubmit(false);
+    if (submittingRef.current) return;
+    submittingRef.current = true;
     setBusy(true);
     try {
       if (mode === 'test' && chapterId) {
@@ -504,6 +565,22 @@ export function Practice() {
           durationMs: Date.now() - startedAt,
         });
         setTestResult(res);
+        try {
+          await recordAnswers(res.details.filter((detail) => detail.selected).map((detail) => ({
+            questionId: detail.questionId,
+            userAnswer: detail.selected,
+            correctAnswer: detail.answer,
+            isCorrect: detail.correct,
+            sessionId,
+            mode,
+            kpId: detail.kpId,
+            chapterId: chapterId || undefined,
+            wrong: detail.correct ? undefined : { itemId: null, wrongCount: 0, nextReviewAt: null },
+          })));
+          await syncWrongbookMirror();
+        } catch (dbError) {
+          console.warn('测试答题记录写入 ShuaTiKuDB 失败', dbError);
+        }
       } else {
         const collected: AttemptResult[] = [];
         for (const q of questions) {
@@ -518,6 +595,26 @@ export function Practice() {
           collected.push(result);
         }
         setAnswers(Object.fromEntries(collected.map((r) => [r.question.id, r])));
+        try {
+          await recordAnswers(collected.map((result) => ({
+            questionId: result.question.id,
+            userAnswer: result.selected,
+            correctAnswer: result.answer,
+            isCorrect: result.correct,
+            sessionId,
+            mode,
+            kpId: result.question.kpId,
+            chapterId: result.question.chapterId,
+            wrong: {
+              itemId: result.wrong.itemId,
+              wrongCount: result.wrong.wrongCount,
+              nextReviewAt: result.wrong.nextReviewAt,
+            },
+          })));
+          await syncWrongbookMirror();
+        } catch (dbError) {
+          console.warn('测试答题记录写入 ShuaTiKuDB 失败', dbError);
+        }
       }
       notifyStudyChanged();
       setShowResult(true);
@@ -526,6 +623,7 @@ export function Practice() {
       toast(e instanceof Error ? e.message : '交卷失败', 'error');
     } finally {
       setBusy(false);
+      submittingRef.current = false;
     }
   }
 
@@ -534,20 +632,34 @@ export function Practice() {
     : (answeredCount / questions.length) * 100;
 
   return (
-    <div className="practice-stage page-enter mx-auto max-w-3xl">
-      <div className="card-glass mb-4 flex flex-wrap items-center justify-between gap-3 px-3.5 py-2.5">
+    <div className="practice-page practice-stage page-enter">
+      <div className="practice-top mb-4">
         <div className="flex items-center gap-2">
           <Link to="/practice" className="btn btn-ghost btn-sm px-2" aria-label="退出练习">
             <Icon name="arrowLeft" size={15} />
           </Link>
           <div>
-            <div className="text-[10.5px] uppercase tracking-[0.14em] text-ink-3">{PRACTICE_MODE_LABEL[mode] ?? '练习'}</div>
-            <h1 className="text-[15px] font-semibold tracking-[-0.01em] text-ink">{contextTitle}</h1>
+            <div className="text-[12px] text-ink-3">{PRACTICE_MODE_LABEL[mode] ?? '练习'}</div>
+            <h1 className="text-[17px] font-semibold tracking-[-0.01em] text-ink">{contextTitle}</h1>
           </div>
         </div>
-        <div className="flex items-center gap-3 text-[11.5px] tabular-nums text-ink-3">
+        <div className="flex items-center gap-2 text-[12.5px] tabular-nums text-ink-3">
           <span className="flex items-center gap-1"><Icon name="clock" size={12} /> {Math.floor(elapsedSeconds / 60)}:{String(elapsedSeconds % 60).padStart(2, '0')}</span>
           <span>{isTestLike ? testAnsweredCount : answeredCount} / {questions.length}</span>
+          <button
+            type="button"
+            className={`btn btn-ghost btn-sm px-2 ${focus ? 'text-primary' : ''}`}
+            onClick={() => {
+              const nextFocus = !focus;
+              setFocus(nextFocus);
+              void saveAppSettings({ focusMode: nextFocus });
+            }}
+            title={focus ? '退出专注模式' : '专注模式'}
+            aria-label={focus ? '退出专注模式' : '开启专注模式'}
+          >
+            <Icon name="eye" size={16} />
+            <span className="hidden sm:inline">{focus ? '退出专注' : '专注'}</span>
+          </button>
         </div>
       </div>
 
@@ -556,7 +668,7 @@ export function Practice() {
       </div>
 
       {isTestLike ? (
-        <div className="card-glass mb-4 flex flex-wrap gap-1.5 p-3">
+        <div className="card-flat mb-4 flex flex-wrap gap-1.5 p-3">
           {questions.map((q, i) => (
             <button
               key={q.id}
@@ -580,18 +692,17 @@ export function Practice() {
       ) : null}
 
       {current ? (
-        <div className="card relative overflow-hidden p-5 md:p-6">
-          <div className="absolute inset-x-6 top-0 h-[2px] rounded-full bg-[linear-gradient(90deg,#65b9ff,#8b5cf6,#625bff)] opacity-70" />
+        <div className="pt-2">
           <QuestionView
             question={current}
             selected={currentSelection}
             onSelect={(key) => {
-              if (currentAnswer) return;
+              if (currentAnswer || busy) return;
               if (isTestLike) setTestAnswers((prev) => ({ ...prev, [current.id]: key }));
-              else setSelected((prev) => ({ ...prev, [current.id]: key }));
+              else void submit(key);
             }}
             result={currentAnswer ?? null}
-            disabled={isTestLike || Boolean(currentAnswer)}
+            disabled={isTestLike ? busy : Boolean(currentAnswer) || busy}
             favorited={favorites[current.id] ?? current.favorited}
             onToggleFavorite={() => toggleFavorite(current.id)}
             index={index + 1}
@@ -600,16 +711,14 @@ export function Practice() {
             {!isTestLike ? (
               currentAnswer ? (
                 <button type="button" className="btn btn-primary btn-sm" onClick={next}>
-                  {index < questions.length - 1 ? '下一题' : '查看结果'} <Icon name="arrowRight" size={13} />
+                  {index < questions.length - 1 ? '下一题' : '查看练习结果'} <Icon name="arrowRight" size={13} />
                 </button>
               ) : (
-                <button type="button" className="btn btn-primary btn-sm" onClick={submit} disabled={!currentSelection || busy}>
-                  {busy ? '批改中…' : '提交答案'}
-                </button>
+                <span className="text-[13px] text-ink-3">{busy ? '正在判题…' : '选择答案后立即判题'}</span>
               )
             ) : (
-              <span className="text-[12px] text-ink-3">
-                {testAnswers[current.id] ? '已选择，交卷后统一批改' : '请选择答案'}
+              <span className="text-[13px] text-ink-3">
+                {testAnswers[current.id] ? '已选择，可以继续修改，交卷后统一批改' : '请选择答案'}
               </span>
             )}
           </QuestionView>

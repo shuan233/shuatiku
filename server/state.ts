@@ -132,6 +132,9 @@ export function buildSnapshot(db: DB, now: Date = new Date()): Snapshot {
   const testRows = db.prepare(`SELECT chapter_id, correct, total, taken_at FROM chapter_tests ORDER BY id ASC`)
     .all() as unknown as TestRow[];
   const favRows = db.prepare(`SELECT question_id FROM favorites`).all() as unknown as { question_id: string }[];
+  const questionCountRows = db.prepare(`SELECT chapter_id, COUNT(*) AS count FROM questions GROUP BY chapter_id`)
+    .all() as unknown as { chapter_id: string; count: number }[];
+  const questionCountByChapter = new Map(questionCountRows.map((row) => [row.chapter_id, row.count]));
 
   const chapterById = new Map(chapters.map((c) => [c.id, c]));
   const kpById = new Map(kps.map((k) => [k.id, k]));
@@ -282,7 +285,8 @@ export function buildSnapshot(db: DB, now: Date = new Date()): Snapshot {
     return {
       id: ch.id, seq: ch.seq, stage: ch.stage, title: ch.title, subtitle: ch.subtitle,
       summary: ch.summary, examNote: ch.exam_note, estMinutes: ch.est_minutes, examWeight: ch.exam_weight,
-      kpCount: own.length, studiedCount: studied, initialCount: initial, masteredCount: mastered,
+      kpCount: own.length, questionCount: questionCountByChapter.get(ch.id) ?? 0,
+      studiedCount: studied, initialCount: initial, masteredCount: mastered,
       reviewCount: review,
       accuracy: agg && agg.attempts > 0 ? agg.correct / agg.attempts : null,
       attempts: agg?.attempts ?? 0,

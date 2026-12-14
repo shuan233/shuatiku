@@ -7,35 +7,45 @@
 - 构建产物：`dist-offline/`
 - Vite base：`/shuatiku/`
 - 路由：HashRouter（`/shuatiku/#/course`），静态托管不需要 404 兜底
-- 数据：纯前端，题库在构建时打包，学习记录在浏览器 IndexedDB
+- 数据：纯前端；题库/词表构建时打包，学习记录在 IndexedDB 的 `ShuaTiKuDB`（Dexie），旧 sql.js/SQLite 数据保留并迁移
+- PWA：manifest + Workbox Service Worker；`registerType: 'prompt'`，由页面内的「发现新版本」提示控制更新
 
 ## 2. 本地构建
 
 ```bash
 npm ci
 npm run validate:content
+npm test
 npm run build
 npm run preview
 ```
 
 打开 <http://localhost:4173/shuatiku/>。
 
-`npm run build` 等价于 `vite build --mode offline`，会读取 `.env.offline`（`VITE_OFFLINE=1`），输出到 `dist-offline/`。
+`npm run build` 等价于 `vite build --mode offline`，会读取 `.env.offline`（`VITE_OFFLINE=1`），输出到 `dist-offline/`。GitHub Actions 中实际执行 `npm run build:pages`（同样是 offline 构建）。
 
-## 3. 题库数据与修改方式
+Windows 本地构建如遇到 esbuild 临时目录权限问题：
 
-题库全部在源码中：
+```powershell
+$env:TEMP=(Resolve-Path .tmp).Path
+$env:TMP=$env:TEMP
+```
+
+## 3. 题库、单词与修改方式
+
+题库与词表全部在源码中：
 
 - `content/plan.json`：章节顺序、知识点顺序、计划元数据
 - `content/chapters/c01.json … c29.json`：知识点讲解 + 单选题
+- `content/vocabulary.json`：专升本高频词（V4.0 新增 100 个词）
 - `content/_SCHEMA.md`：字段规范
 
-打包入口：`src/offline/boot.ts`。它使用 `import.meta.glob('../../content/chapters/*.json', { eager: true })`，构建时把全部 JSON 打进 JS bundle；运行时用 sql.js 在浏览器建库，IndexedDB 保存学习记录。**没有后端接口**。
+打包入口：`src/offline/boot.ts`。它使用 `import.meta.glob('../../content/chapters/*.json', { eager: true })` 和词表导入，构建时把全部 JSON 打进 JS bundle；运行时用 sql.js 在浏览器建库，IndexedDB 保存学习记录。**没有后端接口**。
 
-新增/修改题目：
+修改后：
 
 ```bash
-# 1. 修改 content/plan.json 或 content/chapters/*.json
+# 1. 修改 content/plan.json、content/chapters/*.json 或 content/vocabulary.json
 # 2. 校验
 npm run validate:content
 
@@ -45,7 +55,7 @@ npm run preview
 
 # 4. 提交并推送
 git add content
-git commit -m "content: 更新题库"
+git commit -m "content: 更新题库/单词"
 git push origin main
 ```
 
@@ -60,75 +70,23 @@ git push origin main
 - push 到 `main`
 - 手动 `workflow_dispatch`
 
-流程：
+步骤：checkout → Node.js 24 + npm 缓存 → `npm ci` → `npm run validate:content` → `npm run build:pages` → configure-pages → upload `dist-offline` → deploy-pages。
 
-1. `actions/checkout@v4`
-2. `actions/setup-node@v4`（Node 24，npm 缓存）
-3. `npm ci`
-4. `npm run validate:content`（严格校验题库）
-5. `npm run build:pages` → `dist-offline`
-6. `actions/configure-pages@v5`（`enablement: true`）
-7. `actions/upload-pages-artifact@v3`（上传 `dist-offline`）
-8. `actions/deploy-pages@v4`（部署到 Pages）
+Pages 仓库设置已经启用 `build_type=workflow`；`configure-pages@v5` 的 `enablement: true` 在已启用状态下可以正常运行。
 
-权限与并发：
+## 5. 发布后验证
 
-```yaml
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
-```
+- 首页：<https://shuan233.github.io/shuatiku/>，标题「今天也向目标前进一步」
+- 单词：`/#/vocabulary`
+- 章测：`/#/practice?mode=test&chapterId=c01`，选项应可选择，交卷后统一批改
+- 设置：`/#/settings`，检查版本、离线题库、导出/导入、`专升本英语.url` 链接
+- 资源路径：`manifest.webmanifest`、`sw.js`、`assets/index-*.js` 均在 `/shuatiku/` 下
+- PWA：首次联网打开等待离线缓存完成；断网刷新仍可进入；SHA 变更后应出现「发现新版本」
+- 旧数据：`ShuaTiKuDB` 首次创建后应自动把旧 SQLite 的答题/错题/日统计映射进来，旧数据不删除
 
-## 5. 首次部署设置
+## 6. 数据兼容与回滚
 
-1. 把本仓库推到 `main`；
-2. 打开仓库 **Settings → Pages**；
-3. **Build and deployment → Source** 选择 **GitHub Actions**；
-4. 等待 Actions 的 `Deploy to GitHub Pages` 变绿；
-5. 打开 <https://shuan233.github.io/shuatiku/>。
-
-如果 `configure-pages` 的 `enablement: true` 无法自动开启 Pages，手动完成第 3 步后重新运行 workflow。
-
-## 6. 路径与重命名
-
-当前仓库名是 `shuatiku`，所以：
-
-- `vite.config.js`：`const BASE = '/shuatiku/'`
-- manifest：`start_url` / `scope` / 图标都以 `BASE` 拼接
-- Service Worker：`navigateFallback = '/shuatiku/index.html'`
-
-如果仓库改名，必须同步修改 `BASE`、manifest 和 `navigateFallback`，否则资源会 404。
-
-## 7. 推送后验证
-
-1. **Actions**：`build` 和 `deploy` 都成功；
-2. **首页**：`https://shuan233.github.io/shuatiku/` 返回 200，能看到驾驶舱；
-3. **资源**：Network 中所有 JS/CSS/字体/WASM 都在 `/shuatiku/assets/` 下，无 404；
-4. **路由**：点击课程/刷题/错题本，URL 为 `#/course` 等，刷新不 404；
-5. **PWA**：DevTools → Application：
-   - Manifest 的 `start_url`、`scope` 为 `/shuatiku/`；
-   - Service Worker 已激活，scope 为 `/shuatiku/`；
-6. **离线**：先在线打开一次，等 Service Worker 就绪，切离线后刷新仍能进入；
-7. **题库更新**：
-   - 修改 `content/` 中某道题的题干；
-   - `npm run validate:content && npm run build` 本地确认；
-   - push 后等 Actions 完成；
-   - 线上刷新（必要时关闭再打开 PWA）看到新题干，原学习记录仍在。
-
-## 8. 常见问题
-
-**Q：为什么用 HashRouter？**  
-GitHub Pages 是纯静态托管，直接访问 `/shuatiku/course` 会 404。HashRouter 把路由放在 `#` 后，任何深链接都从同一个 `index.html` 进入，无需服务端回退。
-
-**Q：构建时为什么要 `--mode offline`？**  
-它加载 `.env.offline` 的 `VITE_OFFLINE=1`，让 UI 切换到离线版（隐藏服务端 AI / 手机访问入口），并确保 `IS_OFFLINE` 为真。
-
-**Q：题库数据会丢吗？**  
-题库是源码，部署时打包；学习记录在浏览器 IndexedDB。更新题库不会清除 IndexedDB；清理浏览器数据或卸载 PWA 才会丢记录。
-
-**Q：新增章节要改哪里？**  
-同时改 `content/plan.json`（章节/知识点顺序）和新增 `content/chapters/cXX.json`，然后运行 `npm run validate:content`。校验器会检查 ID、题量、选项和解析。
+- V4.0 没有删除旧的 sql.js/SQLite 数据库；Dexie 只承载新核心数据并做镜像。首次迁移读取旧数据后写入 `answerHistory`、`wrongQuestions`、`studySessions`/`dailyGoals`，并用 `migratedAt` 标记。
+- 备份导出文件包含新旧两部分；导入同时写入两边。旧版 `gd-english-backup` 仍支持合并/覆盖导入。
+- 若需排查，可在浏览器 DevTools → Application → IndexedDB 查看 `ShuaTiKuDB` 的六张表：`vocabulary`、`wrongQuestions`、`answerHistory`、`studySessions`、`userSettings`、`dailyGoals`。
+- 清除学习数据需要输入 `RESET` 二次确认，且只清学习记录，不清题库、语言词表和 Service Worker 缓存。

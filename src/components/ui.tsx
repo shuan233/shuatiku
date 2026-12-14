@@ -21,11 +21,11 @@ export function Progress({ value, tone = 'accent', className = '' }: {
   className?: string;
 }) {
   const color = {
-    accent: 'linear-gradient(90deg, var(--accent) 0%, var(--violet) 100%)',
-    green: 'linear-gradient(90deg, var(--green) 0%, #32c7a5 100%)',
-    amber: 'linear-gradient(90deg, var(--amber) 0%, #f4b860 100%)',
-    rose: 'linear-gradient(90deg, var(--rose) 0%, #f16b8b 100%)',
-    sky: 'linear-gradient(90deg, var(--sky) 0%, var(--aurora) 100%)',
+    accent: 'var(--primary)',
+    green: 'var(--green)',
+    amber: 'var(--amber)',
+    rose: 'var(--rose)',
+    sky: 'var(--sky)',
   }[tone];
   const clamped = Math.max(0, Math.min(100, value));
   return (
@@ -38,7 +38,7 @@ export function Progress({ value, tone = 'accent', className = '' }: {
   );
 }
 
-export function Ring({ value, size = 76, stroke = 6, label, sub, tone = 'var(--accent)', gradient = false, track = 'var(--line)' }: {
+export function Ring({ value, size = 76, stroke = 6, label, sub, tone = 'var(--primary)', gradient = false, track = 'var(--line)' }: {
   value: number;
   size?: number;
   stroke?: number;
@@ -48,23 +48,13 @@ export function Ring({ value, size = 76, stroke = 6, label, sub, tone = 'var(--a
   gradient?: boolean;
   track?: string;
 }) {
-  const rawId = useId();
-  const gradientId = `ring-${rawId.replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  void gradient;
   const clamped = Math.max(0, Math.min(100, value));
   const radius = (size - stroke) / 2;
   const circ = 2 * Math.PI * radius;
   return (
     <div className="relative inline-flex items-center justify-center" style={{ width: size, height: size }}>
       <svg width={size} height={size} className="-rotate-90">
-        {gradient ? (
-          <defs>
-            <linearGradient id={gradientId} x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#65b9ff" />
-              <stop offset="52%" stopColor="#8b5cf6" />
-              <stop offset="100%" stopColor="#625bff" />
-            </linearGradient>
-          </defs>
-        ) : null}
         <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke={track} strokeWidth={stroke} />
         <circle
           className="ring-fill"
@@ -72,7 +62,7 @@ export function Ring({ value, size = 76, stroke = 6, label, sub, tone = 'var(--a
           cy={size / 2}
           r={radius}
           fill="none"
-          stroke={gradient ? `url(#${gradientId})` : tone}
+          stroke={tone}
           strokeWidth={stroke}
           strokeLinecap="round"
           strokeDasharray={circ}
@@ -101,7 +91,7 @@ export function Stat({ label, value, suffix, hint, icon }: {
         <span className="truncate">{label}</span>
       </div>
       <div className="flex items-baseline gap-1">
-        <span className="stat-num text-[27px] font-semibold text-ink">{value}</span>
+        <span className="stat-num text-[28px] font-semibold text-ink">{value}</span>
         {suffix ? <span className="text-[12px] text-ink-3">{suffix}</span> : null}
       </div>
       {hint ? <div className="text-[11.5px] text-ink-3">{hint}</div> : null}
@@ -139,7 +129,7 @@ export function PageHeader({ eyebrow, title, desc, actions, meta }: {
     <header className="mb-7 flex flex-col gap-4 md:mb-8 md:flex-row md:items-end md:justify-between">
       <div className="min-w-0">
         {eyebrow ? <div className="eyebrow mb-2 flex items-center gap-2">{eyebrow}</div> : null}
-        <h1 className="text-[27px] font-semibold leading-[1.15] tracking-[-0.03em] text-ink md:text-[34px]">{title}</h1>
+        <h1 className="text-[26px] font-semibold leading-[1.2] tracking-[-0.03em] text-ink md:text-[28px]">{title}</h1>
         {desc ? <p className="mt-2.5 max-w-2xl text-[13.5px] leading-[1.75] text-ink-2">{desc}</p> : null}
         {meta ? <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[12.5px] text-ink-3">{meta}</div> : null}
       </div>

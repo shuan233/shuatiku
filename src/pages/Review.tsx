@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import type { ReviewResult, ReviewSessionData, WrongItem } from '../../shared/types.ts';
 import { REVIEW_INTERVALS } from '../../shared/domain.ts';
@@ -6,6 +6,7 @@ import { Icon } from '../components/icons.tsx';
 import { QuestionView } from '../components/QuestionView.tsx';
 import { Chip, Empty, ErrorState, PageHeader, Progress, Ring, SectionHead, Skeleton } from '../components/ui.tsx';
 import { apiPost } from '../lib/api.ts';
+import { newId, recordAnswer, syncWrongbookMirror } from '../lib/db.ts';
 import { toast } from '../lib/toast.ts';
 import { notifyStudyChanged, useApi, useDocumentTitle } from '../lib/useApi.ts';
 import { formatDayLabel, formatNextReview, formatWhen, percent } from '../lib/format.ts';
@@ -25,6 +26,8 @@ export function Review() {
   const [results, setResults] = useState<Record<number, ReviewResult>>({});
   const [busy, setBusy] = useState(false);
   const [finished, setFinished] = useState(false);
+  const [sessionId] = useState(() => newId('review'));
+  const submittingRef = useRef(false);
 
   useEffect(() => {
     if (data && session === null) setSession(data.items);
@@ -137,12 +140,34 @@ export function Review() {
     );
   }
 
-  async function submit(): Promise<void> {
-    if (!current || !currentSelected || busy || currentResult) return;
+  async function submit(key: string): Promise<void> {
+    if (!current || !key || busy || currentResult || submittingRef.current) return;
+    submittingRef.current = true;
+    setSelected((prev) => ({ ...prev, [current.id]: key }));
     setBusy(true);
     try {
-      const result = await apiPost<ReviewResult>(`/api/wrongbook/${current.id}/review`, { selected: currentSelected });
+      const result = await apiPost<ReviewResult>(`/api/wrongbook/${current.id}/review`, { selected: key });
       setResults((prev) => ({ ...prev, [current.id]: result }));
+      try {
+        await recordAnswer({
+          questionId: result.question.id,
+          userAnswer: result.selected,
+          correctAnswer: result.answer,
+          isCorrect: result.correct,
+          sessionId,
+          mode: 'review',
+          kpId: result.question.kpId,
+          chapterId: result.question.chapterId,
+          wrong: {
+            itemId: result.item.id,
+            wrongCount: result.item.wrongCount,
+            nextReviewAt: result.item.nextReviewAt,
+          },
+        });
+        await syncWrongbookMirror();
+      } catch (dbError) {
+        console.warn('复习记录写入 ShuaTiKuDB 失败', dbError);
+      }
       notifyStudyChanged();
       if (result.weaknessTriggered) {
         toast('连续答错 3 次，该知识点已进入补弱任务', 'error');
@@ -155,6 +180,7 @@ export function Review() {
       toast(e instanceof Error ? e.message : '提交失败', 'error');
     } finally {
       setBusy(false);
+      submittingRef.current = false;
     }
   }
 
@@ -190,7 +216,7 @@ export function Review() {
 
       <div className="grid gap-4 xl:grid-cols-[1fr_278px]">
         <div className="card relative overflow-hidden p-5 md:p-6">
-          <div className="absolute inset-x-6 top-0 h-[2px] rounded-full bg-[linear-gradient(90deg,#65b9ff,#8b5cf6,#625bff)] opacity-70" />
+          <div className="absolute inset-x-6 top-0 h-[2px] rounded-full bg-primary/20" />
           <div className="mb-3 flex flex-wrap items-center gap-2 text-[11px] text-ink-3">
             <Chip tone="amber">到期复习</Chip>
             <span>{current.chapterTitle}</span>
@@ -204,18 +230,16 @@ export function Review() {
             selected={currentSelected}
             onSelect={(key) => {
               if (currentResult) return;
-              setSelected((prev) => ({ ...prev, [current.id]: key }));
+              void submit(key);
             }}
             result={currentResult ?? null}
-            disabled={Boolean(currentResult)}
+            disabled={Boolean(currentResult) || busy}
             hideMeta
             index={index + 1}
             total={items.length}
           >
             {!currentResult ? (
-              <button type="button" className="btn btn-primary btn-sm" onClick={submit} disabled={!currentSelected || busy}>
-                {busy ? '批改中…' : '提交答案'}
-              </button>
+              <span className="text-[13px] text-ink-3">{busy ? '正在判题…' : '选择答案后立即判题'}</span>
             ) : (
               <button type="button" className="btn btn-primary btn-sm" onClick={next}>
                 {index < items.length - 1 ? '下一题' : '查看本轮结果'} <Icon name="arrowRight" size={13} />

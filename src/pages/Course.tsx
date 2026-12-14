@@ -15,10 +15,10 @@ const STAGE_COLOR: Record<number, string> = {
   3: 'var(--aurora)',
 };
 const STAGE_TONE = { 1: 'primary', 2: 'violet', 3: 'sky' } as const;
-const STAGE_WASH: Record<number, string> = {
-  1: 'linear-gradient(135deg, color-mix(in srgb, var(--accent) 11%, transparent) 0%, transparent 52%)',
-  2: 'linear-gradient(135deg, color-mix(in srgb, var(--violet) 12%, transparent) 0%, transparent 52%)',
-  3: 'linear-gradient(135deg, color-mix(in srgb, var(--aurora) 13%, transparent) 0%, transparent 52%)',
+const STAGE_BG: Record<number, string> = {
+  1: 'color-mix(in srgb, var(--accent) 4%, var(--surface))',
+  2: 'color-mix(in srgb, var(--violet) 4%, var(--surface))',
+  3: 'color-mix(in srgb, var(--aurora) 5%, var(--surface))',
 };
 const STAGE_BORDER: Record<number, string> = {
   1: 'color-mix(in srgb, var(--accent) 15%, var(--line))',
@@ -38,14 +38,14 @@ function ChapterCard({ chapter }: { chapter: ChapterSummary }) {
     <Link
       to={`/course/${chapter.id}`}
       className="card card-interactive group flex flex-col p-4"
-      style={{ backgroundImage: STAGE_WASH[chapter.stage], borderColor: STAGE_BORDER[chapter.stage] }}
+      style={{ backgroundColor: STAGE_BG[chapter.stage], borderColor: STAGE_BORDER[chapter.stage] }}
     >
       <div className="flex items-center justify-between gap-2">
         <span className="flex items-center gap-2 text-[11px] tabular-nums text-ink-3">
           <span className="h-3 w-1 rounded-full" style={{ background: STAGE_COLOR[chapter.stage] }} />
           <span className="text-[15px] font-semibold tabular-nums text-ink-2">{String(chapter.seq).padStart(2, '0')}</span>
           <span className="h-3 w-px bg-line-strong" />
-          <span>{chapter.kpCount} 个知识点</span>
+          <span>{chapter.kpCount} 个知识点 · {chapter.questionCount} 道题</span>
         </span>
         <StatusBadge status={chapter.status} kind="chapter" />
       </div>

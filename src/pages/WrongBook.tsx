@@ -172,7 +172,7 @@ export function WrongBook() {
         ))}
       </section>
 
-      <div className="mb-4 grid gap-4 lg:grid-cols-[1.6fr_1fr]">
+      <div className="mb-4">
         {/* 高频薄弱 */}
         <section className="card-soft p-5">
           <SectionHead
@@ -207,37 +207,12 @@ export function WrongBook() {
           )}
         </section>
 
-        {/* 复习趋势 */}
-        <section className="card p-5">
-          <SectionHead eyebrow="复习趋势" title="近 14 天错题变化" />
-          <div className="mt-4 flex h-[104px] items-end gap-1">
-            {data.reviewTrend.map((d) => {
-              const max = Math.max(4, ...data.reviewTrend.map((x) => Math.max(x.newWrong, x.reviewed)));
-              return (
-                <div key={d.day} className="group flex h-full flex-1 items-end gap-[2px]" title={`${d.day} 新增 ${d.newWrong} · 复习 ${d.reviewed}`}>
-                  <div className="flex-1 rounded-t-sm" style={{ height: `${Math.max(5, (d.newWrong / max) * 100)}%`, background: 'linear-gradient(180deg, var(--rose), #f16b8b)' }} />
-                  <div className="flex-1 rounded-t-sm" style={{ height: `${Math.max(5, (d.reviewed / max) * 100)}%`, background: 'linear-gradient(180deg, var(--violet), var(--accent))' }} />
-                </div>
-              );
-            })}
-          </div>
-          <div className="mt-3 flex items-center justify-between text-[10px] text-ink-3">
-            <span>{formatDayLabel(data.reviewTrend[0]?.day ?? '')}</span>
-            <span className="flex items-center gap-3">
-              <span className="flex items-center gap-1"><span className="h-1.5 w-1.5 rounded-full bg-rose/70" />新增</span>
-            <span className="flex items-center gap-1"><span className="h-1.5 w-1.5 rounded-full bg-accent/80" />复习</span>
-            </span>
-            <span>{formatDayLabel(data.reviewTrend.at(-1)?.day ?? '')}</span>
-          </div>
-          <div className="mt-3 flex items-center justify-between border-t border-line pt-2.5 text-[11px] text-ink-3">
-            <span>近 14 天新增 {data.reviewTrend.reduce((s, d) => s + d.newWrong, 0)} 道</span>
-            <span>完成复习 {data.reviewTrend.reduce((s, d) => s + d.reviewed, 0)} 道</span>
-          </div>
-        </section>
       </div>
 
       {/* 筛选 */}
-      <section className="card mb-4 p-4">
+      <details className="card mb-4 p-4">
+        <summary className="cursor-pointer list-none text-[14px] font-semibold text-ink">筛选、搜索与排序</summary>
+        <div className="mt-3">
         <div className="flex flex-wrap items-center gap-2">
           <div className="mr-1 flex flex-wrap gap-1">
             {([
@@ -309,7 +284,8 @@ export function WrongBook() {
           共筛选出 <b className="text-ink-2">{data.total}</b> 条错题
           {status === 'active' && data.stats.due > 0 ? ` · 其中 ${data.stats.due} 条已到复习时间` : ''}
         </div>
-      </section>
+        </div>
+      </details>
 
       {/* 列表 */}
       {data.items.length === 0 ? (

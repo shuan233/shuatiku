@@ -305,6 +305,17 @@ export function createApi(deps: ApiDeps): Router {
     return buildProgress(db, snap) satisfies OverallProgress;
   });
 
+  router.add('GET', '/api/progress/kps', () => {
+    const snap = buildSnapshot(db);
+    return snap.kpProgress.map((kp) => ({
+      kpId: kp.kpId,
+      title: kp.title,
+      chapterId: kp.chapterId,
+      status: kp.status,
+      mastery: kp.mastery,
+    }));
+  });
+
   router.add('GET', '/api/plan', () => {
     const snap = buildSnapshot(db);
     return buildDailyPlan(db, snap, getSettings(db)) satisfies PlanData;
